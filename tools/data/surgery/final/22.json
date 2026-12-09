@@ -16,7 +16,10 @@
   "explanation": "Renal agenesis results from absence of the ureteric bud or its failure to induce the metanephric blastema. On prenatal ultrasound bilateral agenesis shows severe oligohydramnios (not polyhydramnios) with no kidneys or bladder seen.",
   "key_note": "Not marked in the source paper; answer by reviewer. The question is flawed: B describes the embryological cause rather than an ultrasound sign, but it is the only correct statement offered.",
   "figure": "",
-  "qid": "22-1"
+  "qid": "22-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "The left adrenal vein runs inferomedially to drain into the upper border of the left renal vein, so injury while dissecting the upper pole and renal hilum produces a haematoma tracking superiorly and medially. The left gonadal vein enters the lower border of the renal vein, so its bleeding lies inferiorly.",
   "key_note": "",
   "figure": "",
-  "qid": "22-2"
+  "qid": "22-2",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,10 @@
   "explanation": "High fever with rigors, loin pain and marked loin tenderness is acute pyelonephritis. Uncomplicated stones or hydronephrosis do not cause rigors, though an obstructed infected kidney must be excluded by imaging.",
   "key_note": "",
   "figure": "",
-  "qid": "22-3"
+  "qid": "22-3",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -73,7 +82,10 @@
   "explanation": "In an infant with a proven febrile UTI and bilateral dilatation of the pelvicalyceal systems and ureters, vesicoureteric reflux must be excluded, and the investigation of choice is a micturating cystourethrogram. A MAG3 or DMSA scan follows to assess drainage and scarring.",
   "key_note": "",
   "figure": "",
-  "qid": "22-4"
+  "qid": "22-4",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -92,7 +104,10 @@
   "explanation": "MCUG shows reflux of contrast from the bladder up the ureters during voiding and grades vesicoureteric reflux (I to V). It also shows posterior urethral valves in boys.",
   "key_note": "",
   "figure": "",
-  "qid": "22-5"
+  "qid": "22-5",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -113,7 +128,10 @@
   "explanation": "Calcium oxalate (alone or mixed with phosphate) makes up about 70-80% of urinary stones in Pakistan, as worldwide. Dehydration (hot climate of the 'stone belt', long-distance running) raises stone risk, but the stone is still most likely calcium oxalate.",
   "key_note": "",
   "figure": "",
-  "qid": "22-6"
+  "qid": "22-6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -132,7 +150,11 @@
   "explanation": "Most calcium stones form in people with no identifiable metabolic disease (idiopathic calcium urolithiasis, often with idiopathic hypercalciuria). Hypercalcaemic states, renal tubular acidosis, enzyme defects and uric acid stones are much less common causes.",
   "key_note": "",
   "figure": "",
-  "qid": "22-7"
+  "qid": "22-7",
+  "years": [
+   "2016",
+   "2019"
+  ]
  },
  {
   "cids": [
@@ -152,7 +174,10 @@
   "explanation": "Gout causes hyperuricosuria and persistently acid urine, which precipitate uric acid stones. These are radiolucent on plain X-ray and can be dissolved by alkalinising the urine.",
   "key_note": "The printed key marked D (renal tubular syndrome); correct is E: gout is the classic cause of uric acid stones (the recalled version of this question with different options was keyed E).",
   "figure": "",
-  "qid": "22-8"
+  "qid": "22-8",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -171,7 +196,10 @@
   "explanation": "Arthritis treated long-term in an elderly woman with recurrent stones is intended to suggest gout, the classic cause of uric acid lithiasis through hyperuricosuria and acid urine.",
   "key_note": "The stem is vague (arthritis on NSAIDs); answer as marked, on the basis that the arthritis is gouty.",
   "figure": "",
-  "qid": "22-9"
+  "qid": "22-9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -190,7 +218,12 @@
   "explanation": "After extensive small bowel resection (short gut, Crohn's), unabsorbed fat binds calcium in the gut lumen, leaving free oxalate to be absorbed in the colon. This enteric hyperoxaluria produces calcium oxalate stones.",
   "key_note": "",
   "figure": "",
-  "qid": "22-10"
+  "qid": "22-10",
+  "years": [
+   "2015",
+   "2016",
+   "2019"
+  ]
  },
  {
   "cids": [
@@ -209,7 +242,10 @@
   "explanation": "Pure uric acid stones are radiolucent on plain X-ray but clearly seen on non-contrast CT. Calcium stones are densely opaque, struvite moderately opaque and cystine faintly opaque.",
   "key_note": "",
   "figure": "",
-  "qid": "22-11"
+  "qid": "22-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -228,7 +264,10 @@
   "explanation": "Urease-splitting organisms (Proteus, Klebsiella) split urea to ammonia, making the urine alkaline and precipitating magnesium ammonium phosphate (struvite). These stones grow rapidly into staghorn calculi.",
   "key_note": "",
   "figure": "",
-  "qid": "22-12"
+  "qid": "22-12",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -247,7 +286,10 @@
   "explanation": "Severe colicky loin-to-groin pain with restlessness (unable to lie still), nausea and microscopic haematuria, without fever, is classic ureteric (renal) colic. Pyelonephritis causes fever and constant loin pain, and peritonitis makes patients lie still.",
   "key_note": "Option E was cut off in the source and supplied by an annotation.",
   "figure": "",
-  "qid": "22-13"
+  "qid": "22-13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -266,7 +308,10 @@
   "explanation": "Non-contrast CT KUB is the gold standard for suspected stones, but of the options given ultrasound KUB is most informative: it detects radiopaque and radiolucent stones and shows hydronephrosis. A plain X-ray misses radiolucent and small stones, while urine and blood tests are supportive only.",
   "key_note": "The source printed A (X-ray KUB); ultrasound KUB is the better answer as it shows both stones and obstruction. Both are first-line, and NCCT would be best if offered.",
   "figure": "",
-  "qid": "22-14"
+  "qid": "22-14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -285,7 +330,10 @@
   "explanation": "On a KUB film the ureter runs along the tips of the transverse processes of the lumbar vertebrae (L2 to L5), crosses the sacroiliac joint, then curves out to the ischial spine before turning medially to the bladder. Stones are looked for along this line, especially at the PUJ, pelvic brim and VUJ.",
   "key_note": "Not marked in the source; the compiled key gave E (pubic crest). The question is flawed: the intended landmark is the tips of the lumbar (L2 to L5) transverse processes, and 'T10-L1' as printed is anatomically wrong; learn the correct ureteric line described in the explanation.",
   "figure": "",
-  "qid": "22-15"
+  "qid": "22-15",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -304,7 +352,10 @@
   "explanation": "CT is the most accurate imaging for urinary calculi: it shows stone size, number, site, density and any obstruction, and the urographic phase defines the anatomy for planning. Ultrasound and plain X-ray are less sensitive, and IVP is now largely obsolete.",
   "key_note": "Non-contrast CT KUB is the standard for stones; among the options CT urogram is the best answer.",
   "figure": "",
-  "qid": "22-16"
+  "qid": "22-16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -323,7 +374,10 @@
   "explanation": "In pregnancy ultrasound is first-line, and if it is inconclusive, non-contrast MR urography is the second-line test as it avoids ionising radiation. Low-dose CT is reserved for third-line use, and IVU and plain X-ray expose the fetus to radiation.",
   "key_note": "",
   "figure": "",
-  "qid": "22-17"
+  "qid": "22-17",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -342,7 +396,10 @@
   "explanation": "An infected obstructed kidney with sepsis is a urological emergency: give IV antibiotics and urgently decompress the collecting system by ureteric (JJ) stent or percutaneous nephrostomy. Definitive stone treatment (ESWL, ureteroscopy) is deferred until the infection has settled.",
   "key_note": "",
   "figure": "",
-  "qid": "22-18"
+  "qid": "22-18",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -362,7 +419,10 @@
   "explanation": "Percutaneous nephrolithotomy (PCNL) is the first-line treatment for staghorn and large (over 2 cm) renal stones, giving the best stone-free rate with least morbidity. Struvite stones must be removed completely, as residual fragments harbour infection and regrow; ESWL monotherapy cannot clear a staghorn, and open pyelolithotomy is now reserved for failures.",
   "key_note": "Merged variant: An older version of this question (options: ESWL, nephrolithotomy, pyelolithotomy, nephrectomy, nephrostomy) had a printed key of pyelolithotomy, reflecting older open-surgery teaching; one marker also highlighted pyelolithotomy here. Current standard is PCNL.",
   "figure": "",
-  "qid": "22-19"
+  "qid": "22-19",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -381,7 +441,10 @@
   "explanation": "A massively hydronephrotic kidney with thinned parenchyma, no perfusion and 0% function on isotope scan cannot be salvaged, so nephrectomy is indicated to prevent infection, pain and hypertension. Pyeloplasty or stenting is only worthwhile if the split function is meaningful (generally above 10-15%).",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "22-20"
+  "qid": "22-20",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -400,7 +463,11 @@
   "explanation": "A haemodynamically stable patient with suspected renal injury (flank pain, gross haematuria) is staged with contrast-enhanced CT, including delayed phase images. Most renal injuries are then managed conservatively, and laparotomy is reserved for instability.",
   "key_note": "",
   "figure": "",
-  "qid": "22-21"
+  "qid": "22-21",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -419,7 +486,10 @@
   "explanation": "An unstable trauma patient needs a midline laparotomy, which allows control of the renal pedicle (vascular control before opening Gerota's fascia) and assessment of associated intra-abdominal injuries. A flank incision does not allow this.",
   "key_note": "",
   "figure": "",
-  "qid": "22-22"
+  "qid": "22-22",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -438,7 +508,10 @@
   "explanation": "AAST ureteric injury grading: I haematoma only, II laceration under 50% of circumference, III laceration over 50%, IV complete transection with under 2 cm devascularisation, V avulsion with over 2 cm devascularisation.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "22-23"
+  "qid": "22-23",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -457,7 +530,10 @@
   "explanation": "Painless haematuria with weight loss, weakness and pallor (anaemia) in an elderly man points to renal cell carcinoma, which commonly causes systemic paraneoplastic features. A bladder papilloma is benign and does not cause weight loss.",
   "key_note": "Bladder cancer is the commonest cause of painless haematuria overall; RCC is the expected answer here because of the systemic features and normal prostate.",
   "figure": "",
-  "qid": "22-24"
+  "qid": "22-24",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -476,7 +552,10 @@
   "explanation": "Contrast-enhanced CT of the chest, abdomen and pelvis is the standard investigation to characterise and stage RCC (tumour size, renal vein and IVC involvement, nodes, metastases). Clear cell is the commonest subtype (about 75%), RCC is commoner in men, and surgery (radical or partial nephrectomy) is the mainstay.",
   "key_note": "",
   "figure": "",
-  "qid": "22-25"
+  "qid": "22-25",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -495,7 +574,10 @@
   "explanation": "Localised renal adenocarcinoma (RCC) is treated by radical nephrectomy: removing the kidney within Gerota's fascia, with or without the adrenal and regional nodes. Partial nephrectomy is used for small (T1) tumours, and RCC is relatively resistant to chemotherapy and radiotherapy.",
   "key_note": "",
   "figure": "",
-  "qid": "22-26"
+  "qid": "22-26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -514,7 +596,10 @@
   "explanation": "A 4.2 cm tumour is T1b (4-7 cm), and current guidelines (EAU/AUA) recommend nephron-sparing partial nephrectomy for all T1 tumours where technically feasible. It gives equivalent cancer control and better preservation of renal function than radical nephrectomy.",
   "key_note": "One paper marked C, while the solved version marked B (radical nephrectomy); C is correct by current guidelines, and radical nephrectomy is reserved for tumours where partial is not feasible.",
   "figure": "",
-  "qid": "22-27"
+  "qid": "22-27",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -533,7 +618,10 @@
   "explanation": "Grade 1 is a contusion or non-expanding subcapsular haematoma without laceration. A cortical laceration >1 cm without extravasation is grade 3, main vessel injury with contained haemorrhage is grade 4 and hilar avulsion or shattered kidney is grade 5.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N1"
+  "qid": "22-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -551,7 +639,10 @@
   "explanation": "AAST grade IV is a laceration through the parenchyma into the collecting system (urinary extravasation) or segmental/main vessel injury with contained haemorrhage. A shattered kidney and pedicle avulsion are grade V; subcapsular haematoma is grade I and a superficial laceration <1 cm is grade II.",
   "key_note": "Bank marked A (avulsion of renal pedicle); correct is C because pedicle avulsion is grade V. The source's two 'laceration of upper/lower pole' options did not define a grade, so the options were rewritten to make the question answerable.",
   "_new": true,
-  "qid": "22-N2"
+  "qid": "22-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -569,7 +660,10 @@
   "explanation": "Haematuria may be absent when the kidney is devascularised, as in pedicle avulsion or renal artery thrombosis (intimal tear in deceleration injury), so its absence does not exclude a major renal injury. Urethral injury typically causes blood at the meatus.",
   "key_note": "Bank marked B; correct is E because renal pedicle disruption, like renal artery thrombosis, classically presents without haematuria.",
   "_new": true,
-  "qid": "22-N3"
+  "qid": "22-N3",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -587,7 +681,10 @@
   "explanation": "The ureter has three physiological narrowings where stones impact: the pelviureteric junction, the crossing of the iliac vessels at the pelvic brim, and the vesicoureteric junction (the narrowest and commonest site).",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "22-N4"
+  "qid": "22-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -605,7 +702,10 @@
   "explanation": "Painful visible haematuria is most commonly due to urinary calculi (renal or ureteric colic). Painless haematuria suggests malignancy, and trauma is a relatively uncommon cause in routine practice.",
   "key_note": "Bank marked B; correct is D because calculi, not trauma, are the commonest cause of haematuria with pain.",
   "_new": true,
-  "qid": "22-N5"
+  "qid": "22-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -623,7 +723,10 @@
   "explanation": "A thin-walled anechoic cortical lesion on ultrasound is a simple (Bosniak I) cyst, which is benign and needs no follow-up unless symptomatic. Pyonephrosis gives an infected, dilated collecting system with fever, and RCC is solid.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N6"
+  "qid": "22-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -641,7 +744,10 @@
   "explanation": "An echogenic focus with posterior acoustic shadowing in the renal pelvis causing hydronephrosis is a calculus. RCC is a solid parenchymal mass and does not cast an acoustic shadow.",
   "key_note": "Bank marked A; correct is E because an echogenic shadowing lesion in the pelvis with hydronephrosis is a stone, not renal cell carcinoma.",
   "_new": true,
-  "qid": "22-N7"
+  "qid": "22-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -660,7 +766,10 @@
   "explanation": "Wilms tumour typically presents as a large, smooth flank mass in a well child (often found by a parent during bathing) that does not cross the midline. Neuroblastoma usually crosses the midline, is irregular and the child is often unwell.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N8"
+  "qid": "22-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -678,7 +787,10 @@
   "explanation": "For a renal pelvic or PUJ stone of 2 cm or more, PCNL gives the best stone-free rate; ESWL is less effective for large stones and open pyelolithotomy is reserved for when endourology is unavailable or has failed. Pyeloplasty is only added for a true congenital PUJ obstruction.",
   "key_note": "Bank marked B; correct is D because percutaneous nephrolithotomy has replaced open pyelolithotomy as first-line treatment for stones of 2 cm or more.",
   "_new": true,
-  "qid": "22-N9"
+  "qid": "22-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -696,7 +808,10 @@
   "explanation": "Nephron-sparing surgery is ideal for small (T1, especially <4 cm) peripheral or polar tumours. Central/hilar location, multifocality, whole-kidney involvement or renal vein thrombus favour radical nephrectomy.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N10"
+  "qid": "22-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -714,7 +829,10 @@
   "explanation": "Urease-producing organisms such as Proteus split urea to ammonia, alkalinising the urine and precipitating magnesium ammonium phosphate (struvite), which grows to fill the collecting system as a staghorn calculus.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N11"
+  "qid": "22-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -732,7 +850,10 @@
   "explanation": "A solid renal mass is presumed renal cell carcinoma until proven otherwise, and contrast-enhanced CT of the abdomen and pelvis (with chest) characterises and stages it. The gallbladder is normal, so biliary tests are not needed.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N12"
+  "qid": "22-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -750,7 +871,10 @@
   "explanation": "The classic triad occurs in only about 10-15% of patients and indicates advanced disease; most RCCs are now found incidentally on imaging.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N13"
+  "qid": "22-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -768,7 +892,10 @@
   "explanation": "This is a T3a tumour (perinephric fat invasion within Gerota's fascia), which is treated by radical nephrectomy removing the kidney within Gerota's fascia. RCC is resistant to chemotherapy and radiotherapy, and a 12 cm tumour is unsuitable for partial nephrectomy.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N14"
+  "qid": "22-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -786,7 +913,10 @@
   "explanation": "Worm-like clots are casts of the ureter and point to upper tract bleeding. Ultrasound is the first-line, non-invasive test to look for a renal mass or hydronephrosis, followed by CT urography and cystoscopy for definitive evaluation.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N15"
+  "qid": "22-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -804,7 +934,10 @@
   "explanation": "A 1 cm distal ureteric stone is unlikely to pass spontaneously and is best treated by ureteroscopy with laser lithotripsy, which has the highest stone-free rate for distal stones. Blind Dormia basketing is obsolete and open surgery is rarely needed.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N16"
+  "qid": "22-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -822,7 +955,10 @@
   "explanation": "For proximal ureteric stones up to about 1 cm, ESWL is a non-invasive first-line option with good results, with ureteroscopy as the alternative. Stones larger than 1 cm or failed ESWL go to ureteroscopy.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N17"
+  "qid": "22-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -840,7 +976,10 @@
   "explanation": "RCC peaks in the sixth and seventh decades and is about twice as common in men. Wilms tumour is the renal tumour of childhood.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N18"
+  "qid": "22-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -858,7 +997,10 @@
   "explanation": "RCC characteristically invades the renal vein and IVC and spreads by the blood to lungs (cannonball secondaries), bone, liver and brain.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N19"
+  "qid": "22-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -876,7 +1018,10 @@
   "explanation": "Calcium-containing stones are radio-opaque and visible on plain KUB X-ray. Calcium oxalate monohydrate stones are hard and relatively ESWL-resistant, while dihydrate stones fragment more easily, so neither ESWL statement holds universally.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N20"
+  "qid": "22-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -894,7 +1039,10 @@
   "explanation": "Pyelolithotomy removes a stone through an incision in the renal pelvis; nephrolithotomy goes through the parenchyma.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N21"
+  "qid": "22-N21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -912,7 +1060,10 @@
   "explanation": "Immobilisation causes bone resorption with hypercalciuria, predisposing to calcium stones; urinary stasis and infection add to the risk.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N22"
+  "qid": "22-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -930,7 +1081,10 @@
   "explanation": "The vesicoureteric junction (intramural ureter) is the narrowest part of the ureter and the commonest site of impaction.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N23"
+  "qid": "22-N23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -948,7 +1102,10 @@
   "explanation": "A double J stent is an indwelling ureteric stent with a coil in the renal pelvis and one in the bladder, used to relieve or prevent ureteric obstruction.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N24"
+  "qid": "22-N24",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -966,7 +1123,10 @@
   "explanation": "Pre-renal failure results from reduced renal perfusion (hypovolaemia, haemorrhage, sepsis, cardiac failure). Acute glomerulonephritis is intrinsic renal disease.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N25"
+  "qid": "22-N25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -984,7 +1144,10 @@
   "explanation": "Post-renal failure is due to obstruction of urine flow (stones, malignancy, iatrogenic ureteric injury, crystal obstruction). Prolonged hypoxia causes acute tubular necrosis, an intrinsic renal cause.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N26"
+  "qid": "22-N26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1002,6 +1165,9 @@
   "explanation": "Infantile polycystic kidney disease is autosomal recessive (PKHD1 gene); the adult form is autosomal dominant.",
   "key_note": "",
   "_new": true,
-  "qid": "22-N27"
+  "qid": "22-N27",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

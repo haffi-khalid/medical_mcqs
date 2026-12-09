@@ -16,7 +16,10 @@
   "explanation": "Greenstick fractures occur in the soft, springy bones of children: one cortex breaks while the opposite cortex bends or buckles but stays intact. Most are treated closed (reduction if angulated, then cast).",
   "key_note": "",
   "figure": "",
-  "qid": "1-1"
+  "qid": "1-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,11 @@
   "explanation": "MRI is the most sensitive and specific test for a stress fracture: it shows marrow oedema and the fracture line within days, when plain films are usually normal. Isotope bone scan is sensitive but non-specific and has been superseded by MRI.",
   "key_note": "One paper key marked C (Bone scan); the compiled key and current teaching favour D: MRI is now the investigation of choice, with bone scan as an older alternative.",
   "figure": "",
-  "qid": "1-2"
+  "qid": "1-2",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -52,7 +59,10 @@
   "explanation": "ORIF allows anatomical (accurate) reduction under direct vision and rigid, stable fixation that permits early movement of adjacent joints. The price is the risk of infection and surgical soft-tissue damage.",
   "key_note": "",
   "figure": "",
-  "qid": "1-3"
+  "qid": "1-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -71,7 +81,10 @@
   "explanation": "Pain out of proportion and pain on passive stretch of the muscles are the earliest and most reliable signs of compartment syndrome; paraesthesia follows. Tibial fractures are the commonest cause, and pulses are often still present.",
   "key_note": "Option order differs between papers; all marked answers point to Compartment syndrome.",
   "figure": "",
-  "qid": "1-4"
+  "qid": "1-4",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -91,7 +104,10 @@
   "explanation": "Tense, tender compartments after trauma, even without a fracture, mean compartment syndrome, and the treatment is urgent fasciotomy of all four leg compartments after removing any tight dressings or casts. Keep the limb at heart level (elevation reduces arterial inflow) and do not wait for pulses to disappear: they are lost late, after muscle is already dying.",
   "key_note": "",
   "figure": "",
-  "qid": "1-5"
+  "qid": "1-5",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -111,7 +127,10 @@
   "explanation": "Fat embolism syndrome typically appears 24-72 hours after a long-bone (especially femoral) fracture with the triad of respiratory distress and hypoxaemia, cerebral signs (confusion) and a petechial rash over the upper trunk, axillae and conjunctivae. The normal initial conscious level makes head injury unlikely, and petechiae are not a feature of pulmonary thromboembolism.",
   "key_note": "A variant (45-year-old woman, dyspnoea with petechiae 48 hours after femoral fixation) had no paper key; same answer.",
   "figure": "",
-  "qid": "1-6"
+  "qid": "1-6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -130,7 +149,10 @@
   "explanation": "Multiple long-bone fractures and intramedullary manipulation release marrow fat into the circulation; cerebral fat embolism causes confusion, drowsiness or coma, usually with hypoxaemia and petechiae. Spinal anaesthesia does not cause loss of consciousness postoperatively.",
   "key_note": "",
   "figure": "",
-  "qid": "1-7"
+  "qid": "1-7",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -148,7 +170,10 @@
   "explanation": "Diaphyseal cortical bone has a poorer blood supply and less cancellous bone than the metaphysis, so shaft fractures (classically the distal third of the tibia) are most prone to delayed union and nonunion. Metaphyseal cancellous bone is well vascularised and unites readily.",
   "key_note": "",
   "_new": true,
-  "qid": "1-N1"
+  "qid": "1-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -166,7 +191,10 @@
   "explanation": "Closed locked intramedullary nailing is the treatment of choice for adult femoral and tibial shaft fractures: it is load-sharing, preserves the fracture haematoma and periosteal blood supply, and allows early mobilisation. Plating needs open exposure, and external fixators are mainly for open or contaminated fractures.",
   "key_note": "",
   "_new": true,
-  "qid": "1-N2"
+  "qid": "1-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -185,7 +213,10 @@
   "explanation": "The leg (especially the anterior compartment after tibial fractures) is the commonest site of compartment syndrome; the forearm is the second commonest, typically after supracondylar or forearm fractures.",
   "key_note": "One source copy marked B (forearm) with * but highlighted E; correct is E because the leg is the commonest site, the forearm second.",
   "_new": true,
-  "qid": "1-N3"
+  "qid": "1-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -203,7 +234,10 @@
   "explanation": "The common peroneal nerve winds around the fibular neck, where it is injured by fractures and tight casts, giving foot drop and loss of sensation over the dorsum of the foot. Tibial nerve injury causes loss of plantar flexion and sole sensation.",
   "key_note": "",
   "_new": true,
-  "qid": "1-N4"
+  "qid": "1-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -221,7 +255,10 @@
   "explanation": "Pain out of proportion to the injury, worsened by passive stretch of the compartment muscles, is the earliest and most important sign. It is a surgical emergency needing fasciotomy; untreated it causes muscle and nerve necrosis, and abdominal compartment syndrome is well recognised.",
   "key_note": "",
   "_new": true,
-  "qid": "1-N5"
+  "qid": "1-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -239,7 +276,10 @@
   "explanation": "External fixators are applied to limb bones (and the pelvis), particularly in open fractures with soft tissue damage, infected fractures and damage control orthopaedics. Cervical spine injuries use a halo or internal fixation, not a standard external fixator.",
   "key_note": "",
   "_new": true,
-  "qid": "1-N6"
+  "qid": "1-N6",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -257,7 +297,10 @@
   "explanation": "Open reduction is indicated when closed reduction fails or cannot be held (unstable fractures), and for displaced intra-articular fractures (including physeal and articular fractures in children) where anatomical reduction of the joint surface is needed.",
   "key_note": "",
   "_new": true,
-  "qid": "1-N7"
+  "qid": "1-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -275,7 +318,10 @@
   "explanation": "Healing time depends on age, the type and site of fracture, blood supply, adequate immobilisation and apposition of the fragments. A high protein diet is not a major determinant of fracture healing time.",
   "key_note": "",
   "_new": true,
-  "qid": "1-N8"
+  "qid": "1-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -293,6 +339,9 @@
   "explanation": "Osteomyelitis (especially after open fractures), fat embolism, nonunion and malunion are recognised complications of long bone fractures. Hypocalcaemia is not; immobilisation tends to cause hypercalcaemia if anything.",
   "key_note": "",
   "_new": true,
-  "qid": "1-N9"
+  "qid": "1-N9",
+  "years": [
+   "2016"
+  ]
  }
 ]

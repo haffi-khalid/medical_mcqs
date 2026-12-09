@@ -16,7 +16,13 @@
   "explanation": "Non-contact pivoting and twisting on a planted foot, typical of football, tears the ACL; the patient feels a pop and develops a rapid haemarthrosis. In general populations the MCL is often quoted as the most frequently injured knee ligament, but for footballers and in exams the ACL is the expected answer.",
   "key_note": "",
   "figure": "",
-  "qid": "7-1"
+  "qid": "7-1",
+  "years": [
+   "2021",
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -35,7 +41,11 @@
   "explanation": "Excess anterior translation of the tibia on the femur (anterior drawer at 90 degrees, Lachman at 20-30 degrees, the more sensitive test) indicates ACL deficiency. A positive posterior drawer or posterior sag indicates PCL injury.",
   "key_note": "",
   "figure": "",
-  "qid": "7-2"
+  "qid": "7-2",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -54,7 +64,10 @@
   "explanation": "Positive Lachman and anterior drawer mean ACL tear; medial joint line tenderness with a positive McMurray's test indicates a medial meniscal tear. Immediate swelling suggests haemarthrosis from the ACL.",
   "key_note": "",
   "figure": "",
-  "qid": "7-3"
+  "qid": "7-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -73,7 +86,10 @@
   "explanation": "A positive posterior drawer (posterior translation of the tibia, with posterior sag) indicates a posterior cruciate ligament tear. A normal straight-leg raise excludes extensor mechanism disruption and normal X-rays exclude fracture.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees).",
   "figure": "",
-  "qid": "7-4"
+  "qid": "7-4",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -92,7 +108,10 @@
   "explanation": "Locking (a mechanical block to full extension) after a twisting injury suggests a bucket-handle meniscal tear, and the medial meniscus is torn far more often than the lateral because it is less mobile and attached to the MCL. Negative Lachman and drawer tests exclude ACL instability.",
   "key_note": "",
   "figure": "",
-  "qid": "7-5"
+  "qid": "7-5",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -111,7 +130,10 @@
   "explanation": "Rotation of the femur on the tibia with the knee flexed and weight bearing, combined with valgus stress, traps and tears the medial meniscus; the same valgus-external rotation force produces the 'unhappy triad' of MCL, ACL and medial meniscus injury.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees). ACL is a tempting alternative, but the classic answer for this mechanism is medial meniscus.",
   "figure": "",
-  "qid": "7-6"
+  "qid": "7-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -130,7 +152,10 @@
   "explanation": "Iliotibial band syndrome is an overuse injury of runners and cyclists in which the tight band rubs over the lateral femoral epicondyle at about 30 degrees of flexion; Ober's test demonstrates ITB tightness. Jumper's knee is patellar tendinopathy and chondromalacia gives anterior knee pain.",
   "key_note": "One copy had E (chondromalacia patellae) circled in pen; the paper key A is correct.",
   "figure": "",
-  "qid": "7-7"
+  "qid": "7-7",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -149,7 +174,11 @@
   "explanation": "Lateral epicondylitis (tennis elbow) is a degenerative tendinopathy of the common extensor origin, especially extensor carpi radialis brevis, from repetitive wrist extension such as backhand strokes. Medial epicondylitis is golfer's elbow.",
   "key_note": "",
   "figure": "",
-  "qid": "7-8"
+  "qid": "7-8",
+  "years": [
+   "2016",
+   "2019"
+  ]
  },
  {
   "cids": [
@@ -168,7 +197,10 @@
   "explanation": "Olecranon bursitis is called student's (or miner's) elbow from repeated leaning on the elbow. Clergyman's knee is infrapatellar bursitis and housemaid's knee is prepatellar bursitis.",
   "key_note": "",
   "figure": "",
-  "qid": "7-9"
+  "qid": "7-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -187,7 +219,10 @@
   "explanation": "Jersey finger is avulsion of the FDP from the distal phalanx when a flexed finger is forcibly extended, typically the ring finger when grabbing a shirt; the DIP cannot be actively flexed. Early surgical reattachment is needed.",
   "key_note": "",
   "figure": "",
-  "qid": "7-10"
+  "qid": "7-10",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -207,7 +242,11 @@
   "explanation": "An ankle sprain without fracture is treated conservatively with rest, ice, compression and elevation, analgesia, early mobilisation and physiotherapy. Casting and surgery are for fractures or unstable ligament injuries.",
   "key_note": "",
   "figure": "",
-  "qid": "7-11"
+  "qid": "7-11",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -225,7 +264,10 @@
   "explanation": "Most ankle sprains are inversion injuries, and the anterior talofibular ligament (the weakest part of the lateral ligament complex) is the first and most commonly torn.",
   "key_note": "",
   "_new": true,
-  "qid": "7-N1"
+  "qid": "7-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -243,7 +285,10 @@
   "explanation": "The sensation of being kicked in the heel during push-off, with a palpable gap about 5 cm above the insertion, is classic for Achilles tendon rupture; Simmonds (Thompson) calf-squeeze test is positive.",
   "key_note": "",
   "_new": true,
-  "qid": "7-N2"
+  "qid": "7-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -261,7 +306,10 @@
   "explanation": "Pain, swelling and painful movement after a fall with a normal X-ray indicates a ligamentous (soft tissue) injury, i.e. an ankle sprain. There is no gap or loss of plantarflexion to suggest Achilles rupture.",
   "key_note": "",
   "_new": true,
-  "qid": "7-N3"
+  "qid": "7-N3",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -279,6 +327,9 @@
   "explanation": "Rotator cuff disease (impingement, tendinopathy and tears) is the commonest cause of shoulder pain, and the supraspinatus tendon, which passes under the coracoacromial arch, is most often affected.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "7-N4"
+  "qid": "7-N4",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

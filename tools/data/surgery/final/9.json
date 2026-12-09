@@ -16,7 +16,10 @@
   "explanation": "Primary knee OA most often affects the medial compartment, so medial joint space loss produces a varus (bow-legged) deformity, usually with a fixed flexion contracture. Valgus deformity is more typical of rheumatoid arthritis.",
   "key_note": "",
   "figure": "",
-  "qid": "9-1"
+  "qid": "9-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,10 @@
   "explanation": "First-line management of knee OA is non-operative: offloading with a stick in the opposite hand, activity modification, weight loss and quadriceps strengthening. Bed rest and casting cause stiffness and wasting, and a warm swollen knee must be aspirated to exclude infection or crystals before any steroid injection.",
   "key_note": "The paper key marked C (steroid injection with bed rest); the compiled key's B is the better answer since bed rest is not advised in OA. Intra-articular steroid is reasonable for a flare only after infection is excluded.",
   "figure": "",
-  "qid": "9-2"
+  "qid": "9-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -53,7 +59,10 @@
   "explanation": "Primary osteoporosis in older women is mainly postmenopausal (type 1), caused by oestrogen deficiency accelerating osteoclastic bone resorption. Steroids, hyperparathyroidism and CKD cause secondary osteoporosis.",
   "key_note": "",
   "figure": "",
-  "qid": "9-3"
+  "qid": "9-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -71,7 +80,11 @@
   "explanation": "DEXA is the gold standard for measuring bone mineral density at the lumbar spine and hip; osteoporosis is a T-score of -2.5 or below.",
   "key_note": "",
   "figure": "",
-  "qid": "9-4"
+  "qid": "9-4",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -89,7 +102,10 @@
   "explanation": "Acute monoarthritis of the first metatarsophalangeal joint (podagra) of sudden nocturnal onset in a middle-aged man is classic acute gout from monosodium urate crystals; joint aspiration shows needle-shaped negatively birefringent crystals.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees).",
   "figure": "",
-  "qid": "9-5"
+  "qid": "9-5",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -108,7 +124,10 @@
   "explanation": "Inflammatory back pain with morning stiffness and hip involvement in a young man suggests ankylosing spondylitis; HLA-B27 is present in about 90% and supports the diagnosis when X-rays are still normal. MRI of the sacroiliac joints is the most sensitive imaging test, but it is not among the options.",
   "key_note": "One paper key marked B (MRI lumbosacral spine); the other key and compiled key give D. The age was partly illegible in two copies; another copy gave 22 years.",
   "figure": "",
-  "qid": "9-6"
+  "qid": "9-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -126,7 +145,10 @@
   "explanation": "The knee is the most commonly affected large weight-bearing joint in osteoarthritis, typically the medial tibiofemoral and patellofemoral compartments, followed by the hip.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "9-N1"
+  "qid": "9-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -143,7 +165,10 @@
   "explanation": "Heberden's nodes are osteophytes at the distal interphalangeal joints; Bouchard's nodes are at the proximal interphalangeal joints.",
   "key_note": "",
   "_new": true,
-  "qid": "9-N2"
+  "qid": "9-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -161,6 +186,9 @@
   "explanation": "Calcium pyrophosphate dihydrate crystals (pseudogout) are rhomboid and weakly positively birefringent, whereas monosodium urate crystals of gout are needle-shaped and strongly negatively birefringent.",
   "key_note": "",
   "_new": true,
-  "qid": "9-N3"
+  "qid": "9-N3",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

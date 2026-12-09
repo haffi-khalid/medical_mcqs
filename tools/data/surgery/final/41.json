@@ -16,7 +16,10 @@
   "key_note": "",
   "answer_text": "",
   "figure": "",
-  "qid": "41-1"
+  "qid": "41-1",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "key_note": "",
   "answer_text": "",
   "figure": "",
-  "qid": "41-2"
+  "qid": "41-2",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,11 @@
   "key_note": "",
   "answer_text": "",
   "figure": "",
-  "qid": "41-3"
+  "qid": "41-3",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -72,7 +82,11 @@
   "key_note": "",
   "answer_text": "",
   "figure": "",
-  "qid": "41-4"
+  "qid": "41-4",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -90,6 +104,9 @@
   "explanation": "Bailey & Love gives cleft lip repair at about 3 months (the 'rule of 10s': 10 weeks, 10 lb, Hb 10 g/dl), with the palate repaired at 6 to 12 months. Neonatal repair offers no advantage and carries more anaesthetic risk.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "41-N1"
+  "qid": "41-N1",
+  "years": [
+   "2016"
+  ]
  }
 ]

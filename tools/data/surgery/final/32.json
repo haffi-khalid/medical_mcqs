@@ -16,7 +16,10 @@
   "explanation": "Cigarette smoking causes about 85-90% of lung cancers, with risk related to pack-years; other risk factors include asbestos, radon and occupational carcinogens.",
   "key_note": "",
   "figure": "",
-  "qid": "32-1"
+  "qid": "32-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "Adenocarcinoma is now the most common histological type of lung cancer, including in non-smokers and women; squamous cell carcinoma was formerly the commonest. Non-small cell carcinoma is a group, not a single type.",
   "key_note": "The compiled key listed B (Squamous cell carcinoma) and E (Non-small cell carcinoma); the correct single type is A: adenocarcinoma.",
   "figure": "",
-  "qid": "32-2"
+  "qid": "32-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,10 @@
   "explanation": "An elderly smoker with cough, haemoptysis and marked weight loss over 3 months has lung carcinoma until proven otherwise; TB is the main differential in Pakistan and must be excluded, but the risk profile points to cancer.",
   "key_note": "",
   "figure": "",
-  "qid": "32-3"
+  "qid": "32-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -73,7 +82,10 @@
   "explanation": "Hoarseness in lung cancer is due to involvement of the left recurrent laryngeal nerve (hooking under the aortic arch) by tumour or mediastinal nodes, causing vocal cord palsy; this usually indicates inoperability.",
   "key_note": "",
   "figure": "",
-  "qid": "32-4"
+  "qid": "32-4",
+  "years": [
+   "2014"
+  ]
  },
  {
   "cids": [
@@ -92,7 +104,10 @@
   "explanation": "Small cell lung cancer is the classic source of paraneoplastic syndromes: SIADH (hyponatraemia, confusion), ectopic ACTH (weakness, muscle wasting) and Lambert-Eaton myasthenic syndrome. Hypercalcaemia from PTHrP is typical of squamous cell carcinoma.",
   "key_note": "",
   "figure": "",
-  "qid": "32-5"
+  "qid": "32-5",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -111,7 +126,11 @@
   "explanation": "Bronchoscopy with biopsy gives the tissue diagnosis for a central tumour involving a main bronchus; CT stages but does not give histology.",
   "key_note": "Not marked in the source paper; answer by reviewer. Compiled key agrees.",
   "figure": "",
-  "qid": "32-6"
+  "qid": "32-6",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -130,7 +149,10 @@
   "explanation": "FDG uptake in the primary and mediastinal (N2) nodes means locally advanced (stage III) disease; distant metastasis would need uptake outside the thorax. PET findings in nodes are confirmed by EBUS or mediastinoscopy because of false positives.",
   "key_note": "",
   "figure": "",
-  "qid": "32-7"
+  "qid": "32-7",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -149,7 +171,10 @@
   "explanation": "A malignant pleural effusion is classified as M1a in the TNM system, making the disease stage IV regardless of the T and N status; it is not treated by resection.",
   "key_note": "",
   "figure": "",
-  "qid": "32-8"
+  "qid": "32-8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -168,7 +193,12 @@
   "explanation": "BTS guidance: a patient is fit for lobectomy if the post-bronchodilator FEV1 is over 1.5 L, and for pneumonectomy if over 2 L, without further testing.",
   "key_note": "",
   "figure": "",
-  "qid": "32-9"
+  "qid": "32-9",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -187,7 +217,10 @@
   "explanation": "For stage I NSCLC (3 cm, node negative, no metastases) in a fit patient, the standard is anatomical lobectomy with systematic mediastinal lymph node dissection; SBRT is for patients unfit for surgery, and pneumonectomy is unnecessary.",
   "key_note": "",
   "figure": "",
-  "qid": "32-10"
+  "qid": "32-10",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -206,7 +239,10 @@
   "explanation": "After resection of NSCLC, lymph node (N) status is the most important prognostic factor for survival.",
   "key_note": "",
   "figure": "",
-  "qid": "32-11"
+  "qid": "32-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -225,7 +261,10 @@
   "explanation": "An activating EGFR mutation (commonest in adenocarcinoma, non-smokers and Asian women) predicts response to EGFR tyrosine kinase inhibitors such as osimertinib or gefitinib, which are first-line targeted therapy in advanced disease.",
   "key_note": "",
   "figure": "",
-  "qid": "32-12"
+  "qid": "32-12",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -244,7 +283,10 @@
   "explanation": "A solitary pulmonary nodule is managed by risk: small low-risk nodules are followed with serial CT, while suspicious nodules in fit patients are excised, which is both diagnostic and therapeutic. Classical surgical teaching treats a solitary nodule in an adult as malignant until proven otherwise, which favours excision.",
   "key_note": "One paper marked B (Surgery) and the compiled key marked D (Watchful waiting); the question is ambiguous as management depends on nodule size and risk. B follows the classical teaching to excise a suspicious nodule.",
   "figure": "",
-  "qid": "32-13"
+  "qid": "32-13",
+  "years": [
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -262,7 +304,10 @@
   "explanation": "Pancoast's syndrome results from direct invasion of the lower brachial plexus and sympathetic chain by an apical tumour. Hypercalcaemia (PTHrP), Cushing-like syndrome (ectopic ACTH), gynaecomastia and SIADH are paraneoplastic endocrine effects, not evidence of spread.",
   "key_note": "Stem repaired: the source asked which feature 'indicates distant spread', which none of the options does; Pancoast's syndrome (bank answer E) is local invasion, so the stem was reworded to fit the keyed answer.",
   "_new": true,
-  "qid": "32-N1"
+  "qid": "32-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -280,7 +325,10 @@
   "explanation": "Enlarged mediastinal nodes on CT must be sampled (mediastinoscopy or EBUS) before deciding on resection, because N2 disease changes management and CT enlargement may be reactive. Oesophagoscopy is not part of standard staging.",
   "key_note": "Bank marked A; correct is D because enlarged paratracheal nodes need tissue staging by mediastinoscopy before any treatment decision.",
   "_new": true,
-  "qid": "32-N2"
+  "qid": "32-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -298,7 +346,10 @@
   "explanation": "This is superior vena cava obstruction, and in a smoker the commonest cause by far is bronchogenic carcinoma (especially small cell) or its mediastinal nodes. Benign causes such as fibrosing mediastinitis or goitre are much rarer.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "32-N3"
+  "qid": "32-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -316,7 +367,10 @@
   "explanation": "Small cell lung cancer is usually disseminated at diagnosis and is treated primarily with combination chemotherapy (with radiotherapy for limited disease), to which it is highly responsive initially. A central main bronchus tumour is not a candidate for surgery.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "32-N4"
+  "qid": "32-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -334,6 +388,9 @@
   "explanation": "Smoking accounts for about 85 to 90% of lung cancers, making bronchogenic carcinoma the tumour most strongly associated with it. Smoking raises the risk of oesophageal and gastric cancer too, but far less strongly.",
   "key_note": "",
   "_new": true,
-  "qid": "32-N5"
+  "qid": "32-N5",
+  "years": [
+   "2016"
+  ]
  }
 ]

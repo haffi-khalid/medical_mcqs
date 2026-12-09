@@ -16,7 +16,10 @@
   "explanation": "ACTH-dependent Cushing's in a young woman is most often a pituitary adenoma (Cushing's disease, about 70% of endogenous cases). Adrenal tumours and exogenous steroids suppress ACTH; ectopic ACTH is usually in older smokers with marked hypokalaemia.",
   "key_note": "",
   "figure": "",
-  "qid": "29-1"
+  "qid": "29-1",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "Primary hyperaldosteronism (Conn's) gives high aldosterone with suppressed renin. Secondary hyperaldosteronism has high renin, and Liddle's syndrome has both renin and aldosterone low.",
   "key_note": "",
   "figure": "",
-  "qid": "29-2"
+  "qid": "29-2",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -53,7 +59,10 @@
   "explanation": "Adrenal masses over 6 cm are highly suspicious for adrenocortical carcinoma, which is often functional (cortisol and/or aldosterone excess causing hypertension and hypokalaemia). Conn's adenomas are typically small (under 2 cm).",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "29-3"
+  "qid": "29-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -72,7 +81,10 @@
   "explanation": "Primary adrenal failure (Addison's) gives low cortisol with high ACTH; the ACTH/POMC excess causes pigmentation, and aldosterone loss causes hyperkalaemia. Secondary insufficiency has low ACTH and no pigmentation.",
   "key_note": "",
   "figure": "",
-  "qid": "29-4"
+  "qid": "29-4",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -91,7 +103,10 @@
   "explanation": "Long-term exogenous steroids suppress the hypothalamic-pituitary axis, so abrupt withdrawal produces secondary adrenal insufficiency with low ACTH and no pigmentation. The other options are primary adrenal causes with high ACTH.",
   "key_note": "",
   "figure": "",
-  "qid": "29-5"
+  "qid": "29-5",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -110,7 +125,10 @@
   "explanation": "Suspected adrenal crisis from steroid withdrawal is treated immediately with IV hydrocortisone (100 mg) alongside fluid resuscitation; treatment must not wait for a cortisol result.",
   "key_note": "",
   "figure": "",
-  "qid": "29-6"
+  "qid": "29-6",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -129,7 +147,10 @@
   "explanation": "Fluid-refractory hypotension with hyponatraemia and hyperkalaemia after retroperitoneal surgery suggests acute adrenal insufficiency (adrenal removal or injury, or unrecognised suppression); treat with IV hydrocortisone. Haemorrhage would not cause hyperkalaemia with hyponatraemia.",
   "key_note": "",
   "figure": "",
-  "qid": "29-7"
+  "qid": "29-7",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -148,7 +169,10 @@
   "explanation": "Waterhouse-Friderichsen syndrome is acute bilateral adrenal haemorrhagic infarction in fulminant sepsis, classically meningococcal, causing acute adrenal failure.",
   "key_note": "",
   "figure": "",
-  "qid": "29-8"
+  "qid": "29-8",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -167,7 +191,10 @@
   "explanation": "21-hydroxylase deficiency (over 90% of congenital adrenal hyperplasia) blocks cortisol and aldosterone, shunting precursors to androgens: virilised girls and salt-wasting crisis. 11-beta-hydroxylase deficiency causes hypertension instead.",
   "key_note": "",
   "figure": "",
-  "qid": "29-9"
+  "qid": "29-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -186,7 +213,11 @@
   "explanation": "Paroxysmal symptoms with a family history of thyroid (medullary) cancer suggest MEN 2 with phaeochromocytoma, so catecholamines/metanephrines are measured first; a phaeochromocytoma must be excluded before any thyroid surgery. 5-HIAA is for carcinoid.",
   "key_note": "",
   "figure": "",
-  "qid": "29-10"
+  "qid": "29-10",
+  "years": [
+   "2016",
+   "2019"
+  ]
  },
  {
   "cids": [
@@ -206,7 +237,10 @@
   "explanation": "Phaeochromocytoma is prepared with alpha-blockade (phenoxybenzamine or doxazosin) for 2-3 weeks with volume expansion; beta-blockers are added only after alpha-blockade to avoid unopposed alpha vasoconstriction. Biopsy can precipitate a crisis and is contraindicated.",
   "key_note": "",
   "figure": "",
-  "qid": "29-11"
+  "qid": "29-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -225,7 +259,10 @@
   "explanation": "Every adrenal incidentaloma needs functional work-up: metanephrines (to exclude phaeochromocytoma), overnight dexamethasone suppression test, and aldosterone/renin if hypertensive. FNA is avoided as it can provoke a phaeochromocytoma crisis.",
   "key_note": "",
   "figure": "",
-  "qid": "29-12"
+  "qid": "29-12",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -243,7 +280,10 @@
   "explanation": "Once biochemistry is positive, cross-sectional imaging localises the tumour; MRI is highly sensitive (bright on T2) and avoids contrast and radiation. MIBG or DOTATATE functional imaging is used for extra-adrenal, multiple or metastatic disease or when CT/MRI is negative.",
   "key_note": "",
   "_new": true,
-  "qid": "29-N1"
+  "qid": "29-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -261,7 +301,10 @@
   "explanation": "123I-MIBG is taken up specifically by chromaffin tissue, so it confirms that a mass is a catecholamine-secreting phaeochromocytoma and detects extra-adrenal or metastatic disease. Sestamibi is for parathyroid localisation; biochemistry (metanephrines) is the first diagnostic test.",
   "key_note": "",
   "_new": true,
-  "qid": "29-N2"
+  "qid": "29-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -279,7 +322,10 @@
   "explanation": "Alpha-blockade (phenoxybenzamine) with volume expansion must come first; a beta-blocker is added afterwards to control tachycardia, then the tumour is resected. Beta-blockade before alpha-blockade leaves unopposed alpha vasoconstriction and can precipitate a hypertensive crisis.",
   "key_note": "",
   "_new": true,
-  "qid": "29-N3"
+  "qid": "29-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -297,7 +343,10 @@
   "explanation": "Neuroblastoma arises from neural crest cells of the sympathetic system, most commonly in the adrenal medulla (about half of cases), followed by the paravertebral sympathetic chain.",
   "key_note": "",
   "_new": true,
-  "qid": "29-N4"
+  "qid": "29-N4",
+  "years": [
+   "2014"
+  ]
  },
  {
   "ncids": [
@@ -314,7 +363,10 @@
   "explanation": "Bilateral adrenal (zona glomerulosa) hyperplasia accounts for about 60% of primary hyperaldosteronism and an aldosterone-producing adenoma (Conn's) for about 35%. Aldosterone excess causes renal potassium wasting, and mineralocorticoid antagonists are the medical treatment.",
   "key_note": "Bank keyed B, worded as 'most cases are due to hyperplasia of the zona glomerulosa', which is actually true on current data. Option B has been reworded to the adenoma statement so that it is genuinely the wrong one.",
   "_new": true,
-  "qid": "29-N5"
+  "qid": "29-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -331,7 +383,10 @@
   "explanation": "Most extra-adrenal paragangliomas arise along the abdominal para-aortic sympathetic chain, particularly the organ of Zuckerkandl near the aortic bifurcation. The bladder is a recognised but less common site.",
   "key_note": "Bank keyed D but highlighted B; correct is B because the abdominal para-aortic region (organ of Zuckerkandl) is the commonest extra-adrenal site.",
   "_new": true,
-  "qid": "29-N6"
+  "qid": "29-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -349,7 +404,10 @@
   "explanation": "Waterhouse-Friderichsen syndrome is acute adrenal failure from bilateral adrenal haemorrhage in fulminant meningococcal sepsis, mostly in young children, and is rapidly fatal without steroids and antibiotics. Pituitary apoplexy is a separate condition.",
   "key_note": "",
   "_new": true,
-  "qid": "29-N7"
+  "qid": "29-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -366,7 +424,10 @@
   "explanation": "Neuroblastoma is by definition a malignant embryonal tumour, although some in infancy regress spontaneously. It mostly affects young children, about half arise in the adrenal, and stippled calcification is characteristic.",
   "key_note": "",
   "_new": true,
-  "qid": "29-N8"
+  "qid": "29-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -384,7 +445,10 @@
   "explanation": "In pregnancy, after biochemical confirmation, imaging should avoid ionising radiation: ultrasound or non-contrast MRI is used to localise the adrenal mass. CT and angiography expose the fetus to radiation.",
   "key_note": "",
   "_new": true,
-  "qid": "29-N9"
+  "qid": "29-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -402,6 +466,9 @@
   "explanation": "Loss of aldosterone causes rapid renal sodium and water loss with hyperkalaemia, leading to circulatory collapse within days, which is why mineralocorticoid (or salt) replacement is life-saving. Cortisol deficiency kills more slowly unless the patient is stressed.",
   "key_note": "",
   "_new": true,
-  "qid": "29-N10"
+  "qid": "29-N10",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

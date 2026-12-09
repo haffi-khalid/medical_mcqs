@@ -16,7 +16,10 @@
   "explanation": "The lower ribs overlie the liver, spleen and kidneys, so chest injuries are frequently associated with upper abdominal organ injury. The other statements are standard principles of assessing blunt trauma.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-1"
+  "qid": "G1-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,12 @@
   "explanation": "Kinetic energy is 1/2 mv squared, so velocity is the dominant determinant of energy transfer and temporary cavitation. High-velocity missiles cause damage far beyond the visible track.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-2"
+  "qid": "G1-2",
+  "years": [
+   "2016",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -53,7 +61,10 @@
   "explanation": "Deceleration produces shearing between mobile and fixed structures, classically tearing the mesentery (bucket-handle injury) and the aorta at the ligamentum arteriosum. Splenic rupture and liver laceration are more typically compression or direct-blow injuries.",
   "key_note": "Not marked in the source paper; the compiled answer book gave E (Splenic rupture), but the classic deceleration (shearing) injury among these options is mesenteric avulsion.",
   "figure": "",
-  "qid": "G1-3"
+  "qid": "G1-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -73,7 +84,10 @@
   "explanation": "ATLS runs primary survey with simultaneous resuscitation, then secondary survey, then definitive care. Investigations are adjuncts and never take priority over identifying and treating immediate threats to life.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-4"
+  "qid": "G1-4",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -92,7 +106,10 @@
   "explanation": "In austere and mass-casualty settings, damage control surgery (control haemorrhage and contamination, abbreviated operation, then ICU correction of the lethal triad) saves the most lives. Definitive repair is deferred until physiology is restored.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-5"
+  "qid": "G1-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -111,7 +128,10 @@
   "explanation": "An unconscious trauma patient with no limb movement must be assumed to have a spinal injury: immobilise the cervical spine, move by log roll and control external bleeding with a dressing. Wound suturing and a full secondary survey are hospital tasks.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-6"
+  "qid": "G1-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -131,7 +151,10 @@
   "explanation": "Airway obstruction by blood, vomitus or the tongue is the quickest killer of an unconscious trauma patient, so clearing the airway is the life-saving step. Cervical spine protection is applied at the same time (airway with c-spine control) but by itself does not save life.",
   "key_note": "Source papers keyed C (Cervical collar) and, in a variant, E (Feel the pulse); correct is clearing the airway (A): c-spine restriction accompanies airway management, but clearing blood, vomitus or the tongue from the airway is the life-saving manoeuvre.",
   "figure": "",
-  "qid": "G1-7"
+  "qid": "G1-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -150,7 +173,10 @@
   "explanation": "He is conscious and talking, so the airway is currently patent; the immediate priority in respiratory distress is high-flow oxygen via a non-rebreather mask while the breathing assessment continues. Suction is used only if blood is obstructing the airway, and X-ray is an adjunct.",
   "key_note": "The source paper marked A (Check his vital signs); correct is D because ATLS gives high-flow oxygen immediately to a trauma patient in respiratory distress, and 'check vital signs' is not a primary survey intervention.",
   "figure": "",
-  "qid": "G1-8"
+  "qid": "G1-8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -169,7 +195,10 @@
   "explanation": "Airway management begins with assessment: look, listen and feel for patency (a patient who talks normally has a patent airway). Interventions follow from what the assessment finds.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-9"
+  "qid": "G1-9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -189,7 +218,10 @@
   "explanation": "A GCS of 8 or less means the patient cannot protect the airway, which is an indication for a definitive airway: a cuffed tube in the trachea, usually orotracheal intubation by RSI with in-line cervical stabilisation. LMA and oro/nasopharyngeal airways are not definitive airways.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-10"
+  "qid": "G1-10",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -208,7 +240,10 @@
   "explanation": "GCS 9-12 is a moderate head injury: once ABCs are secured, a CT head is mandatory to look for a surgical lesion. Intubation is indicated at GCS 8 or less, not routinely at GCS 10.",
   "key_note": "Variants disagree: one paper marked A, another marked C (Intubation); correct is A since a GCS of 10 is not itself an indication for a definitive airway.",
   "figure": "",
-  "qid": "G1-11"
+  "qid": "G1-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -227,7 +262,10 @@
   "explanation": "Severe head injury (GCS 8 or less) is the commonest indication for a definitive airway in trauma, to protect against aspiration and to prevent hypoxia and hypercarbia that worsen secondary brain injury.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-12"
+  "qid": "G1-12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -246,7 +284,10 @@
   "explanation": "An oropharyngeal (Guedel) airway is tolerated only by patients without a gag reflex; in a semi-conscious, head-injured patient whose gag reflex is preserved it provokes gagging, vomiting and aspiration. Option A is the actual indication for an OPA.",
   "key_note": "Question is loosely worded (the true contraindication is an intact gag reflex), but B is the intended best answer.",
   "figure": "",
-  "qid": "G1-13"
+  "qid": "G1-13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -264,7 +305,10 @@
   "explanation": "Severe maxillofacial fractures threaten the airway through bleeding, swelling and loss of bony support of the tongue, and are a recognised indication for a definitive airway.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-14"
+  "qid": "G1-14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -283,7 +327,10 @@
   "explanation": "In class III/IV haemorrhagic shock, start warmed isotonic crystalloid (no more than about 1 L) through two large-bore cannulae while sending cross-match and obtaining uncrossmatched O-negative blood, moving early to blood and blood products. Waiting for cross-matched blood or giving dextrose is wrong.",
   "key_note": "Source printed six options (A-F) because option A was split across two lines; merged and relabelled A-E, so the marked answer C becomes B.",
   "figure": "",
-  "qid": "G1-15"
+  "qid": "G1-15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -302,7 +349,10 @@
   "explanation": "In a haemodynamically unstable patient with suspected pelvic fracture, a pelvic binder at the level of the greater trochanters reduces pelvic volume and tamponades venous bleeding. Repeated pelvic springing dislodges clot, and catheterisation risks a urethral injury.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-16"
+  "qid": "G1-16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -315,7 +365,10 @@
   "explanation": "Unstable pelvic ring fractures can tear the iliac vessels and the presacral venous plexus, causing life-threatening retroperitoneal haemorrhage and hypovolaemic shock.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G1-17"
+  "qid": "G1-17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -334,7 +387,11 @@
   "explanation": "A crush injury causes rhabdomyolysis, releasing myoglobin that causes myoglobinuria and acute kidney injury (crush syndrome). Haemorrhagic/hypovolaemic shock occurs with any femoral fracture and is not specific to crushing.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-18"
+  "qid": "G1-18",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -353,7 +410,10 @@
   "explanation": "Early aggressive isotonic saline, ideally started before extrication, maintains a high urine output that flushes myoglobin and prevents acute kidney injury. Potassium-containing fluids such as Ringer's lactate are avoided because of hyperkalaemia.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-19"
+  "qid": "G1-19",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -372,7 +432,10 @@
   "explanation": "Thoracic injury contributes directly or indirectly to about half of trauma deaths, yet most chest injuries (about 85-90%) are managed without thoracotomy, mainly by airway care, oxygen, analgesia and a chest drain.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-20"
+  "qid": "G1-20",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -391,7 +454,10 @@
   "explanation": "Immediately life-threatening injuries sought in the primary survey are airway obstruction, tracheobronchial injury, tension pneumothorax, open pneumothorax, massive haemothorax and cardiac tamponade. Aortic, diaphragmatic, pulmonary and myocardial injuries are potentially life-threatening and found in the secondary survey.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-21"
+  "qid": "G1-21",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -410,7 +476,10 @@
   "explanation": "A sucking chest wound (open pneumothorax) is one of the classic immediately life-threatening chest injuries. Blunt aortic rupture that reaches hospital alive is a contained haematoma and is classed as potentially life-threatening (secondary survey).",
   "key_note": "One paper marked A (Thoracic aorta rupture); correct is C. Note ATLS 10 also lists tracheobronchial injury among primary survey airway threats, so D is arguable, but C is the classic intended answer.",
   "figure": "",
-  "qid": "G1-22"
+  "qid": "G1-22",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -429,7 +498,12 @@
   "explanation": "Traumatic diaphragmatic rupture is a potentially life-threatening injury identified in the secondary survey. Tamponade, tension pneumothorax, massive haemothorax and flail chest with pulmonary contusion are the classic immediately life-threatening injuries.",
   "key_note": "Under ATLS 10 flail chest with pulmonary contusion is also a secondary survey injury, so strictly both A and E qualify; A (diaphragmatic rupture) is the keyed and classic answer.",
   "figure": "",
-  "qid": "G1-23"
+  "qid": "G1-23",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -448,7 +522,10 @@
   "explanation": "ATLS 10 lists airway obstruction, tracheobronchial injury, tension pneumothorax, open pneumothorax, massive haemothorax and cardiac tamponade in the primary survey; flail chest with pulmonary contusion was moved to the secondary survey. Bronchial obstruction is an airway problem.",
   "key_note": "Older (ATLS 9 and Bailey) lists include flail chest among immediate threats, so this question relies on the ATLS 10 classification.",
   "figure": "",
-  "qid": "G1-24"
+  "qid": "G1-24",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -467,7 +544,10 @@
   "explanation": "Massive haemothorax from injury to intercostal, internal mammary, hilar or great vessels causes rapid exsanguination and is a leading early cause of death. Oesophageal rupture and chylothorax kill late through sepsis and nutritional loss.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-25"
+  "qid": "G1-25",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -486,7 +566,10 @@
   "explanation": "External chest wall signs may be trivial while the underlying lung, heart, great vessels or upper abdominal organs are severely injured; the priority is to identify these internal injuries.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-26"
+  "qid": "G1-26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -505,7 +588,10 @@
   "explanation": "Penetrating chest trauma kills by hypoxia and haemorrhage, so management aims to restore oxygenation and circulating volume (decompress the pleura, control bleeding). Analgesia and infection prevention are secondary.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-27"
+  "qid": "G1-27",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -524,7 +610,10 @@
   "explanation": "Hypoxia is the main early threat after blunt chest injury, so maintaining a patent airway and adequate oxygenation comes first. A chest tube is needed only for a specific indication.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-28"
+  "qid": "G1-28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -543,7 +632,11 @@
   "explanation": "A supine portable chest X-ray is the first-line imaging adjunct to the primary survey: quick, at the bedside and shows haemothorax, pneumothorax, rib fractures and a widened mediastinum. CT follows in stable patients.",
   "key_note": "One paper marked A (CT chest); correct is B, as other papers and the compiled key agree.",
   "figure": "",
-  "qid": "G1-29"
+  "qid": "G1-29",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -562,7 +655,10 @@
   "explanation": "Once the patient is stable, contrast CT of the chest defines the extent of injury (pulmonary contusion, occult pneumothorax, aortic injury, fractures) far better than plain film. Chest X-ray is the screening adjunct, not the tool for defining extent.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-30"
+  "qid": "G1-30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -582,7 +678,10 @@
   "explanation": "A one-way (flap) valve lets air into the pleural space on inspiration but not out on expiration, so pressure builds, collapsing the lung and shifting the mediastinum. A blocked drain can contribute, but the defining mechanism is the one-way valve leak.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-31"
+  "qid": "G1-31",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -601,7 +700,10 @@
   "explanation": "Raised intrathoracic pressure and mediastinal shift kink the venae cavae and impair venous return, so preload and cardiac output fall, giving obstructive shock.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-32"
+  "qid": "G1-32",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -620,7 +722,10 @@
   "explanation": "Rising pressure on the affected side pushes the mediastinum and trachea to the opposite side. The affected side is hyper-resonant and may be over-expanded, and neck veins are usually distended.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-33"
+  "qid": "G1-33",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -639,7 +744,10 @@
   "explanation": "Tension pneumothorax causes obstructive shock with tachycardia and hypotension; it is the haemodynamic compromise that distinguishes it from a simple pneumothorax. Cyanosis is a late sign.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-34"
+  "qid": "G1-34",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -658,7 +766,10 @@
   "explanation": "Haemodynamic instability (hypotension, tachycardia) is what turns a pneumothorax into a tension pneumothorax. Decreased breath sounds occur in any pneumothorax, the trachea shifts away from the affected side, and it is the neck veins (not arteries) that are distended.",
   "key_note": "The source paper marked E (Prominent neck arteries); correct is D, matching the compiled key, since neck veins rather than arteries distend.",
   "figure": "",
-  "qid": "G1-35"
+  "qid": "G1-35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -679,7 +790,10 @@
   "explanation": "Engorged neck veins plus a hyper-resonant hemithorax with absent breath sounds is tension pneumothorax. Massive haemothorax gives a dull note with flat neck veins.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-36"
+  "qid": "G1-36",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -698,7 +812,10 @@
   "explanation": "Needle decompression releases trapped air under pressure, converting a tension pneumothorax into a simple pneumothorax and restoring venous return. It must be followed by a chest drain.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-37"
+  "qid": "G1-37",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -718,7 +835,10 @@
   "explanation": "ATLS 10 recommends needle decompression in adults at the 4th/5th intercostal space just anterior to the mid-axillary line, because the chest wall is thinner there and the needle reaches the pleura more reliably; the 2nd ICS midclavicular line is retained for children. Never wait for an X-ray.",
   "key_note": "The source paper marked A (2nd ICS midclavicular line), the traditional site still accepted in many local keys; per ATLS 10 the preferred adult site is B. If an exam offers only the 2nd ICS MCL, choose it.",
   "figure": "",
-  "qid": "G1-38"
+  "qid": "G1-38",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -744,7 +864,11 @@
   "explanation": "Distended neck veins with hypotension occur in both tension pneumothorax and tamponade; absent breath sounds on one side point to tension pneumothorax, a clinical diagnosis decompressed at once with a wide-bore needle (adults 4th/5th ICS just anterior to the mid-axillary line per ATLS 10, children 2nd ICS midclavicular line) without waiting for X-ray. A chest tube follows, and intubating first worsens the tension.",
   "key_note": "Merged with several variants (including a child run over by a donkey cart and items offering a cannula in the 2nd ICS midclavicular line); in every version the answer is immediate needle decompression before chest tube, X-ray or intubation.",
   "figure": "",
-  "qid": "G1-39"
+  "qid": "G1-39",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -763,7 +887,10 @@
   "explanation": "A needle is only a temporising measure and often kinks, blocks or dislodges; definitive treatment is a tube thoracostomy in the 5th ICS just anterior to the mid-axillary line.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-40"
+  "qid": "G1-40",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -782,7 +909,10 @@
   "explanation": "A chest wall defect through which air moves (sucking wound) is an open pneumothorax; if the defect exceeds about two-thirds of the tracheal diameter, air preferentially enters through the wound.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-41"
+  "qid": "G1-41",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -803,7 +933,11 @@
   "explanation": "A rushing (sucking) sound means an open pneumothorax: the immediate step is a sterile occlusive dressing taped on three sides (flutter valve), followed by a chest tube through a separate incision, never through the wound. Primary closure without a drain risks tension pneumothorax, and a 7th ICS wound may later need laparotomy.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-42"
+  "qid": "G1-42",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -822,7 +956,10 @@
   "explanation": "In blunt trauma a fractured rib end lacerating the lung is the usual mechanism of pneumothorax. ATLS phrases the cause as lung laceration with air leak, which is usually produced by the rib fracture.",
   "key_note": "Defensible as keyed; note ATLS words the commonest cause as lung laceration (B), typically from a fractured rib, so read the options carefully if the wording changes.",
   "figure": "",
-  "qid": "G1-43"
+  "qid": "G1-43",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -841,7 +978,10 @@
   "explanation": "Decreased movement and breath sounds with a dull percussion note means fluid (blood) in the pleural cavity. Pneumothorax would be hyper-resonant.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-44"
+  "qid": "G1-44",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -861,7 +1001,10 @@
   "explanation": "Shock with a dull, silent hemithorax is massive haemothorax (more than 1500 mL of blood). Tension pneumothorax gives the same silent chest but with hyper-resonance and distended neck veins.",
   "key_note": "A merged variant gave no percussion note and two keys disagreed (Haemothorax vs Tension pneumothorax); the dull note here makes massive haemothorax unambiguous.",
   "figure": "",
-  "qid": "G1-45"
+  "qid": "G1-45",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -884,7 +1027,10 @@
   "explanation": "Haemothorax (dull, silent hemithorax) is managed by a large-bore chest drain (28-32 Fr, 5th ICS just anterior to the mid-axillary line) alongside volume and blood resuscitation; needle thoracostomy is for tension pneumothorax (hyper-resonant). Thoracotomy is reserved for initial drainage of 1500 mL or more, or continuing loss of 200 mL/hour for 2-4 hours.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-46"
+  "qid": "G1-46",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -903,7 +1049,10 @@
   "explanation": "A chest drain is indicated for pneumothorax or haemothorax causing respiratory compromise. Tamponade is treated by pericardial drainage or surgery, not a chest tube.",
   "key_note": "Loosely worded question; C is the best of the options.",
   "figure": "",
-  "qid": "G1-47"
+  "qid": "G1-47",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -923,7 +1072,10 @@
   "explanation": "Immediate drainage of 1500 mL or more of blood (or ongoing loss of 200 mL/hour for 2-4 hours, or persistent need for transfusion) is an indication for thoracotomy.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-48"
+  "qid": "G1-48",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -942,7 +1094,10 @@
   "explanation": "Continuing brisk haemorrhage after a massive haemothorax implies a systemic or high-flow source such as hilar vessels, intercostal or internal mammary arteries. Bleeding from lung parenchyma is low pressure and usually stops once the lung re-expands.",
   "key_note": "The compiled answer book gave A (Left lung); the paper's key D is correct, since parenchymal bleeding is usually self-limiting.",
   "figure": "",
-  "qid": "G1-49"
+  "qid": "G1-49",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -962,7 +1117,12 @@
   "explanation": "Flail chest occurs when two or more adjacent ribs are fractured in two or more places, so a segment loses continuity with the chest wall and moves paradoxically. The hypoxia is mainly due to the underlying pulmonary contusion.",
   "key_note": "Another paper asked 'A flail segment occurs when' with the answer 'multiple ribs broken'; that is the same point, but the precise definition is fractures at two sites in each of two or more adjacent ribs.",
   "figure": "",
-  "qid": "G1-50"
+  "qid": "G1-50",
+  "years": [
+   "2016",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -983,7 +1143,10 @@
   "explanation": "Paradoxical movement (the segment sinks on inspiration and bulges on expiration) is pathognomonic of a flail segment.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-51"
+  "qid": "G1-51",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1002,7 +1165,10 @@
   "explanation": "Flail chest care rests on effective analgesia (epidural or regional block), chest physiotherapy and incentive spirometry, early mobilisation and avoiding fluid overload, which worsens the underlying pulmonary contusion.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-52"
+  "qid": "G1-52",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1021,7 +1187,10 @@
   "explanation": "Flail chest with severe hypoxia despite treatment needs intubation and positive-pressure ventilation (internal pneumatic stabilisation). Oxygen alone is not enough when saturation is 80%.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-53"
+  "qid": "G1-53",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1041,7 +1210,10 @@
   "explanation": "Beck's triad is hypotension, muffled (distant) heart sounds and raised JVP. It is present in only a minority of cases; pulsus paradoxus and Kussmaul's sign support the diagnosis, and FAST/echo confirms it.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-54"
+  "qid": "G1-54",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1060,7 +1232,10 @@
   "explanation": "The non-distensible pericardium means even 50-100 mL of blood raises intrapericardial pressure, which restricts diastolic filling (right heart first), so stroke volume and cardiac output fall.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-55"
+  "qid": "G1-55",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1079,7 +1254,10 @@
   "explanation": "Tracheal shift is a feature of tension pneumothorax. Tamponade has Beck's triad with normal, equal breath sounds, which is the key bedside distinction.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-56"
+  "qid": "G1-56",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -1098,7 +1276,12 @@
   "explanation": "Tamponade narrows the pulse pressure because stroke volume falls; it also causes pulsus paradoxus. Removing as little as 15-20 mL of blood can dramatically improve output.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-57"
+  "qid": "G1-57",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1122,7 +1305,10 @@
   "explanation": "Equal air entry excludes tension pneumothorax and haemothorax; engorged neck veins exclude haemorrhagic and neurogenic shock. Beck's triad remains: tamponade.",
   "key_note": "Merged with several variants (stab wound, steering wheel, cricket bat, run-over with bilateral parasternal rib fractures, left stab with dull chest and bradycardia). In the run-over variant a stove-in chest was offered, and in the stab variant a dull chest suggested haemothorax; muffled heart sounds keyed tamponade in every version.",
   "figure": "",
-  "qid": "G1-58"
+  "qid": "G1-58",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1141,7 +1327,12 @@
   "explanation": "Inaudible heart sounds with persistent shock after a precordial stab wound suggest tamponade; where immediate surgery is not available, pericardiocentesis (ideally ultrasound-guided) is the temporising step before thoracotomy or sternotomy.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-59"
+  "qid": "G1-59",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1160,7 +1351,10 @@
   "explanation": "ATLS 10: definitive treatment of traumatic tamponade is operative (thoracotomy or median sternotomy) to repair the cardiac wound; pericardiocentesis is only a temporising measure when a surgeon is not available.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-60"
+  "qid": "G1-60",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1179,7 +1373,10 @@
   "explanation": "Pulmonary contusion causes alveolar haemorrhage and oedema that can progress over 24-72 hours to respiratory failure and ARDS; careful fluid balance and ventilatory support are central to management.",
   "key_note": "Pneumonia is also a very frequent complication of pulmonary contusion, so B is arguable; A is the keyed answer and the classic teaching.",
   "figure": "",
-  "qid": "G1-61"
+  "qid": "G1-61",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1198,7 +1395,10 @@
   "explanation": "Sternal fractures are most often accompanied by rib fractures and pulmonary contusion, and they also raise suspicion of blunt cardiac (myocardial) injury. Tamponade is uncommon after sternal fracture.",
   "key_note": "The source paper marked A (Cardiac tamponade); correct is B, as the compiled key also states.",
   "figure": "",
-  "qid": "G1-62"
+  "qid": "G1-62",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1217,7 +1417,10 @@
   "explanation": "Screening for blunt cardiac injury is an admission 12-lead ECG plus troponin: if both are normal, significant injury is excluded. Echo is reserved for an abnormal ECG/troponin or haemodynamic instability.",
   "key_note": "The source paper marked E; correct is D per ATLS and EAST guidance, which use ECG plus troponin as the screen and echo only selectively.",
   "figure": "",
-  "qid": "G1-63"
+  "qid": "G1-63",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1236,7 +1439,10 @@
   "explanation": "In posterior sternoclavicular dislocation the medial clavicle is displaced into the superior mediastinum, where it can compress the trachea (dyspnoea, stridor), oesophagus (dysphagia) and great vessels. The shoulder joint itself is not deformed.",
   "key_note": "The source paper marked A (Deformity of the shoulder joint); correct is B, because posterior SCJ dislocation threatens the mediastinal structures, not the shoulder. Venous congestion (C) can occur but is less typical.",
   "figure": "",
-  "qid": "G1-64"
+  "qid": "G1-64",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1256,7 +1462,10 @@
   "explanation": "Bowel loops or the stomach in the chest after trauma indicates diaphragmatic rupture, which is more common on the left because the liver protects the right hemidiaphragm. A nasogastric tube seen curling in the chest confirms it.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-65"
+  "qid": "G1-65",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1275,7 +1484,10 @@
   "explanation": "Acute penetrating diaphragmatic injuries are repaired through the abdomen (laparotomy or laparoscopy), because associated intra-abdominal injuries are common and must be dealt with. Thoracotomy is preferred for chronic hernias with adhesions.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-66"
+  "qid": "G1-66",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1294,7 +1506,10 @@
   "explanation": "With a systolic BP of 60 mmHg, two large-bore IV lines and immediate volume (moving quickly to blood) are started, and the right chest is drained at the same time; ATLS manages massive haemothorax by simultaneously restoring volume and decompressing the chest. The patient then needs laparotomy for peritonitis.",
   "key_note": "The compiled answer book gave A (chest tube); the paper's key D is defensible since IV access and chest drainage proceed simultaneously, with circulation support urgent at SBP 60.",
   "figure": "",
-  "qid": "G1-67"
+  "qid": "G1-67",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1313,7 +1528,10 @@
   "explanation": "Any missile track crossing from the chest to the abdomen must traverse the diaphragm, so a diaphragmatic injury is certain and must be repaired. Liver injury is also likely on this path.",
   "key_note": "Original stem referred to 'the scenario above'; rewritten to stand alone. Liver laceration (B) is also very likely, but A is the keyed answer.",
   "figure": "",
-  "qid": "G1-68"
+  "qid": "G1-68",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1332,7 +1550,10 @@
   "explanation": "Traumatic diaphragmatic defects never heal and carry a lifelong risk of visceral strangulation, so all should be repaired even if asymptomatic. Late (chronic) hernias are usually approached through the chest because of adhesions.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-69"
+  "qid": "G1-69",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1351,7 +1572,10 @@
   "explanation": "FAST is a rapid, repeatable bedside scan looking for free fluid (presumed blood) in the peritoneum and pericardium, mainly to decide whether an unstable patient needs laparotomy.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-70"
+  "qid": "G1-70",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1371,7 +1595,10 @@
   "explanation": "The four standard FAST windows are pericardial (subxiphoid), right upper quadrant (hepatorenal, Morison's pouch), left upper quadrant (splenorenal) and pelvis (pouch of Douglas/rectovesical). Paracolic gutters are not a standard window.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-71"
+  "qid": "G1-71",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1390,7 +1617,10 @@
   "explanation": "FAST detects free fluid; it is poor at detecting hollow viscus perforation (little fluid early, free gas obscures views) and retroperitoneal injury. Solid organ bleeding is shown indirectly by free fluid.",
   "key_note": "Question is loosely worded (FAST also does not grade solid organ or renal injuries well), but bowel perforation is the classic blind spot.",
   "figure": "",
-  "qid": "G1-72"
+  "qid": "G1-72",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1409,7 +1639,10 @@
   "explanation": "A positive abdominal FAST shows free intraperitoneal fluid in the hepatorenal, splenorenal (perisplenic) or pelvic (perivesical) windows. Fluid around the heart is a positive pericardial view, not abdominal, and FAST cannot assess the retroperitoneum.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-73"
+  "qid": "G1-73",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1429,7 +1662,11 @@
   "explanation": "An unstable patient must not go to the CT scanner; FAST in the resuscitation bay identifies haemoperitoneum and directs him straight to laparotomy.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-74"
+  "qid": "G1-74",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1448,7 +1685,10 @@
   "explanation": "DPL is positive with aspiration of 10 mL or more of frank blood, gastrointestinal contents (food, bile, faeces), RBC over 100,000/mm3, WBC over 500/mm3 or a positive Gram stain. Food particles indicate hollow viscus perforation.",
   "key_note": "The source printed the RBC and WBC values with bracketed corrections (100,000 and 500); if those corrected thresholds are used, A and B would also be positive, so C is the only unambiguous answer.",
   "figure": "",
-  "qid": "G1-75"
+  "qid": "G1-75",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1461,7 +1701,10 @@
   "explanation": "DPL is extremely sensitive to even small amounts of blood, so a positive result in a stable patient (for example a minor liver or splenic injury) does not automatically mandate laparotomy.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G1-76"
+  "qid": "G1-76",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1481,7 +1724,10 @@
   "explanation": "Unstable penetrating abdominal trauma with a positive FAST goes straight to laparotomy; CT and embolisation are only for haemodynamically stable patients.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-77"
+  "qid": "G1-77",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1500,7 +1746,10 @@
   "explanation": "Flank and back stab wounds may injure retroperitoneal structures (colon, kidney) that FAST and DPL miss; in a stable patient contrast-enhanced (ideally triple-contrast) CT is the investigation of choice.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-78"
+  "qid": "G1-78",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1519,7 +1768,10 @@
   "explanation": "A seat belt sign is strongly associated with hollow viscus (small bowel and mesentery) injury and with Chance fracture of the lumbar spine. These injuries are easily missed on early CT, so serial examination is needed.",
   "key_note": "Not marked in the source paper; one compiled answer book gave A (Liver and spleen injury), but hollow viscus injury is the recognised seat belt sign association.",
   "figure": "",
-  "qid": "G1-79"
+  "qid": "G1-79",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1540,7 +1792,10 @@
   "explanation": "Left lower rib fractures (9th to 11th) with shock and peritonism indicate splenic rupture; the boggy anterior rectal wall reflects blood collecting in the rectovesical pouch.",
   "key_note": "Not marked in the source paper; compiled answer book entries were contradictory (one pointed to diaphragm rupture), but splenic rupture fits the findings.",
   "figure": "",
-  "qid": "G1-80"
+  "qid": "G1-80",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -1559,7 +1814,10 @@
   "explanation": "A grade V (shattered or hilar devascularised) spleen in a shocked patient needs immediate laparotomy and splenectomy; splenic salvage is not feasible. Post-splenectomy vaccination against pneumococcus, Haemophilus and meningococcus follows.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-81"
+  "qid": "G1-81",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1578,7 +1836,10 @@
   "explanation": "Haemodynamically stable patients with low-grade splenic injury are managed non-operatively with bed rest, serial examination and haemoglobin monitoring in a unit able to operate at once if needed. Embolisation is reserved for contrast blush or higher-grade injuries.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G1-82"
+  "qid": "G1-82",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1598,7 +1859,10 @@
   "explanation": "He is stable, so contrast-enhanced CT is the imaging of choice to grade the liver injury, detect active extravasation (blush) and plan non-operative management. Ultrasound has already shown fluid but cannot grade the injury.",
   "key_note": "The compiled answer book gave C (Ultrasound); the paper's key A is correct for a haemodynamically stable patient.",
   "figure": "",
-  "qid": "G1-83"
+  "qid": "G1-83",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1617,7 +1881,10 @@
   "explanation": "AAST liver grade IV is parenchymal disruption of 25-75% of a lobe or 1-3 Couinaud segments within one lobe; grade V is more than 75% of a lobe or more than 3 segments within one lobe. Segments 5-8 are four segments, the whole right lobe, so this is grade V.",
   "key_note": "Both the paper and compiled key marked D (Grade 4); correct is E because more than three Couinaud segments in a single lobe defines grade V.",
   "figure": "",
-  "qid": "G1-84"
+  "qid": "G1-84",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1636,7 +1903,10 @@
   "explanation": "Non-operative management of a liver injury is abandoned when the patient becomes haemodynamically unstable despite resuscitation; such a patient needs laparotomy to control bleeding.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-85"
+  "qid": "G1-85",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -1655,7 +1925,10 @@
   "explanation": "Perihepatic packing (manual compression then packs above and below the liver) is the first and often definitive damage-control manoeuvre for major liver bleeding. The Pringle manoeuvre helps identify the source: if bleeding continues despite it, suspect hepatic vein or retrohepatic IVC injury.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-86"
+  "qid": "G1-86",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1674,7 +1947,10 @@
   "explanation": "Packs are removed at a planned relook laparotomy once the patient is warm, not acidotic and not coagulopathic, usually about 48 hours (24-72 hours). Leaving them longer raises the risk of sepsis.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-87"
+  "qid": "G1-87",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1693,7 +1969,11 @@
   "explanation": "Complications after liver injury include haemorrhage, haematoma, biloma, biliary fistula, haemobilia and abscess. A hydatid cyst is a parasitic (Echinococcus) infection unrelated to trauma.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-88"
+  "qid": "G1-88",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1712,7 +1992,10 @@
   "explanation": "Combined destruction of the duodenum, pancreatic head and distal CBD that cannot be reconstructed is the classic indication for trauma pancreaticoduodenectomy, usually staged as damage control in an unstable patient.",
   "key_note": "",
   "figure": "",
-  "qid": "G1-89"
+  "qid": "G1-89",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1730,7 +2013,10 @@
   "explanation": "Triage sorts casualties by priority while simple life-saving manoeuvres (airway opening, haemorrhage control) are performed alongside it. It is dynamic and repeated at the scene, casualty clearing station and hospital, so categories are reviewed and it is not confined to the disaster site.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N1"
+  "qid": "G1-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1748,7 +2034,10 @@
   "explanation": "Damage control aims at life-saving steps only: control haemorrhage, splint or externally stabilise fractures, decompress the chest and evacuate the expanding haematoma. Definitive fixation and unnecessary major surgery are deferred until physiology is restored.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N2"
+  "qid": "G1-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1766,7 +2055,10 @@
   "explanation": "Ongoing blood loss must be stopped first (direct pressure, splintage or tourniquet); fluids or blood given while bleeding continues only replace what is being lost and dilute clotting factors.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N3"
+  "qid": "G1-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1784,7 +2076,10 @@
   "explanation": "FAST is primarily a search for haemoperitoneum, which in blunt trauma comes mostly from solid organ (liver and spleen) injury. It is poor for hollow viscus, retroperitoneal and urethral injuries; the pericardial view is an add-on window, not its primary abdominal purpose.",
   "key_note": "Bank marked A with * but highlighted E; correct is E because FAST primarily detects haemoperitoneum from solid organ injury, and the aorta is not assessed by it.",
   "_new": true,
-  "qid": "G1-N4"
+  "qid": "G1-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1802,7 +2097,10 @@
   "explanation": "In ATLS 10th edition tracheobronchial tree injury is an immediately life-threatening injury dealt with in the primary survey. Blunt aortic injury, blunt cardiac injury, diaphragmatic rupture and pulmonary contusion are the potentially life-threatening injuries looked for in the secondary survey.",
   "key_note": "Bank marked D; correct is B because diaphragmatic rupture is a potentially life-threatening injury, while tracheobronchial injury is classed as immediately life-threatening (primary survey) in ATLS 10th edition.",
   "_new": true,
-  "qid": "G1-N5"
+  "qid": "G1-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1819,7 +2117,10 @@
   "explanation": "AAST grade II liver injury is a subcapsular haematoma covering 10 to 50% of the surface (or intraparenchymal haematoma under 10 cm) or a laceration 1 to 3 cm deep. A laceration under 1 cm is grade I and a haematoma over 50% is grade III.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N6"
+  "qid": "G1-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1836,7 +2137,10 @@
   "explanation": "Most blunt liver injuries in haemodynamically stable patients are managed non-operatively with CT grading and monitoring. Unstable patients should not go to CT, and coagulopathy must be checked and corrected.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N7"
+  "qid": "G1-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1854,7 +2158,10 @@
   "explanation": "Medical personnel should not enter the unsafe rescue zone; trained rescue teams extract casualties, and health workers give life support at a safe casualty collection point. Full ATLS belongs in hospital.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N8"
+  "qid": "G1-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1873,7 +2180,10 @@
   "explanation": "For a contaminated high-energy (gunshot) injury of the left colon, the traditional safe answer is resection or exteriorisation with an end colostomy and mucous fistula, avoiding a leaking repair. A proximal transverse colostomy alone leaves the injured segment in place.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N9"
+  "qid": "G1-N9",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1892,7 +2202,10 @@
   "explanation": "A non-responder to fluid with a distended abdomen and no chest cause is bleeding intra-abdominally and needs immediate laparotomy. Sending an unstable patient for CT, X-rays or angiography is dangerous.",
   "key_note": "Merged version K0044 (BP 90/60 after 1 L, options CT, MRI, ultrasound, theatre) was starred A and C with several options highlighted; its correct answer is emergency laparotomy, consistent with this item.",
   "_new": true,
-  "qid": "G1-N10"
+  "qid": "G1-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1909,7 +2222,10 @@
   "explanation": "Tension pneumothorax reduces venous return and cardiac output, so it causes hypotension, not hypertension, along with tracheal deviation away from the affected side, absent breath sounds and distended neck veins.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N11"
+  "qid": "G1-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1928,7 +2244,10 @@
   "explanation": "Thoracotomy is indicated for an initial drainage of 1500 mL or more, or continued drainage of about 200 mL/h for 2 to 4 hours, or ongoing need for transfusion. 500 mL initial drainage, a persistent air leak or a tension pneumothorax are managed with a chest tube.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N12"
+  "qid": "G1-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1946,7 +2265,10 @@
   "explanation": "In late pregnancy the supine uterus compresses the IVC and reduces venous return. Manual displacement of the uterus to the left (or left lateral tilt with spinal precautions) relieves this supine hypotension.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N13"
+  "qid": "G1-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1964,7 +2286,10 @@
   "explanation": "Direct pressure controls almost all external haemorrhage and is the first step. A tourniquet is reserved for life-threatening limb bleeding not controlled by direct pressure.",
   "key_note": "Bank marked A with * but highlighted D; correct is A because direct pressure is the first step and a tourniquet is used only if pressure fails.",
   "_new": true,
-  "qid": "G1-N14"
+  "qid": "G1-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1982,7 +2307,10 @@
   "explanation": "An intercostal nerve block gives excellent targeted analgesia for a few rib fractures, allowing deep breathing and coughing. Paracetamol alone is inadequate for severe pain, and a chest tube is not needed without pneumo or haemothorax.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N15"
+  "qid": "G1-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2000,7 +2328,10 @@
   "explanation": "Red (priority 1) casualties have immediately life-threatening but treatable problems such as tension pneumothorax or airway obstruction. Fractures and stable abdominal injuries can wait (yellow or green), and unsalvageable brain injury is expectant.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N16"
+  "qid": "G1-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2018,7 +2349,10 @@
   "explanation": "A high-energy crush of the calf can evolve into compartment syndrome even with palpable pulses, so she should be admitted for serial neurovascular and compartment observation. Fasciotomy is done when signs develop, not prophylactically.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N17"
+  "qid": "G1-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2036,7 +2370,10 @@
   "explanation": "Once the patient responds and is stable, contrast CT is the investigation of choice to define a suspected splenic injury (left lower rib bruising) and guide non-operative management. Laparotomy is for persistent instability.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N18"
+  "qid": "G1-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2054,7 +2391,10 @@
   "explanation": "The spleen is classically the organ most often injured in blunt abdominal trauma, with the liver a close second (and first in some series).",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N19"
+  "qid": "G1-N19",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [],
@@ -2071,7 +2411,10 @@
   "explanation": "Gunshot wounds most often injure the small bowel because it occupies most of the abdominal cavity; in stab wounds the liver is most commonly injured.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N20"
+  "qid": "G1-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2090,7 +2433,10 @@
   "explanation": "The primary survey follows ABCDE, starting with airway maintenance with cervical spine protection. Haemorrhage control and fluid therapy belong to C, and splintage is later.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N21"
+  "qid": "G1-N21",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -2106,7 +2452,10 @@
   "explanation": "With hypotension and a clear chest X-ray after a left chest stab, the concern is cardiac tamponade or intra-abdominal injury; FAST rapidly checks the pericardium and peritoneum at the bedside. CT is unsafe in a borderline unstable patient.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N22"
+  "qid": "G1-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2124,7 +2473,10 @@
   "explanation": "Multiple perforations clustered in a short segment are best treated by resecting that segment with primary anastomosis, rather than many separate repairs that narrow the lumen and risk leaks.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N23"
+  "qid": "G1-N23",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2142,7 +2494,10 @@
   "explanation": "Delayed sudden haemodynamic collapse after blunt trauma suggests rupture of a solid organ (classically delayed splenic rupture). Isolated head injury does not cause hypotension except terminally.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N24"
+  "qid": "G1-N24",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2160,7 +2515,10 @@
   "explanation": "Tearing chest pain radiating to the back with hypertension and a widened mediastinum indicates aortic dissection; rupture of an ascending (type A) dissection into the pericardium causes fatal tamponade.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N25"
+  "qid": "G1-N25",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2178,7 +2536,10 @@
   "explanation": "Only about 10 to 15% of chest injuries need thoracotomy; the great majority are managed with airway care, analgesia and a chest drain.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N26"
+  "qid": "G1-N26",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2196,7 +2557,10 @@
   "explanation": "Airway with cervical spine protection comes first: a cyanosed patient with profuse nasal bleeding and a compromised airway needs a definitive airway before the chest drain or circulation measures.",
   "key_note": "Bank marked C with * but highlighted B; correct is C because securing the airway takes priority over the chest tube in the ABC sequence.",
   "_new": true,
-  "qid": "G1-N27"
+  "qid": "G1-N27",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2214,7 +2578,10 @@
   "explanation": "In the trimodal distribution the second peak (minutes to hours, the golden hour) is from treatable bleeding and airway problems and is the one most reduced by ATLS and trauma systems. About half of deaths are immediate, and late deaths are also due to causes other than sepsis and have fallen with better care.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N28"
+  "qid": "G1-N28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2232,7 +2599,10 @@
   "explanation": "In a haemodynamically stable patient with suspected splenic injury, contrast CT is the best test: it shows and grades the solid organ injury and guides non-operative management. FAST only detects free fluid and can miss contained injuries.",
   "key_note": "Bank marked A; correct is C because in a stable patient CT establishes and grades the injury, while FAST only shows free fluid.",
   "_new": true,
-  "qid": "G1-N29"
+  "qid": "G1-N29",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2250,7 +2620,10 @@
   "explanation": "The jaw thrust opens the airway without moving the neck. Head tilt with chin lift extends the cervical spine and is avoided when spinal injury is suspected.",
   "key_note": "Bank marked B with * but highlighted D; correct is B because head tilt extends the cervical spine.",
   "_new": true,
-  "qid": "G1-N30"
+  "qid": "G1-N30",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2268,7 +2641,10 @@
   "explanation": "Handlebar injuries can cause delayed duodenal haematoma, pancreatic injury or bowel perforation that an early CT misses. With new obstruction but no peritonitis, repeat CT distinguishes a haematoma (managed conservatively) from perforation (needs laparotomy).",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N31"
+  "qid": "G1-N31",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2286,7 +2662,10 @@
   "explanation": "Bile, bowel contents or food in the lavage fluid indicate a hollow viscus or biliary injury and mandate laparotomy. Positive thresholds in blunt trauma are RBC above 100,000/mm3 and WBC above 500/mm3, so the other values are below cut-off.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N32"
+  "qid": "G1-N32",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2304,7 +2683,10 @@
   "explanation": "Damage control is chosen when physiology is exhausted: coagulopathy, hypothermia and acidosis (the lethal triad). Surgery is cut short to control bleeding and contamination, and definitive repair is done after ICU resuscitation.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N33"
+  "qid": "G1-N33",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2322,7 +2704,10 @@
   "explanation": "Hypothermia below 34 degrees C, along with acidosis and coagulopathy, is a trigger for damage control surgery. The other options describe a physiologically stable patient who can have definitive surgery.",
   "key_note": "Bank marked A; correct is D because hypothermia is part of the lethal triad that indicates damage control, while stable haemodynamics allows definitive surgery.",
   "_new": true,
-  "qid": "G1-N34"
+  "qid": "G1-N34",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2340,7 +2725,10 @@
   "explanation": "Surgical rib fixation shortens ventilation and ICU stay in selected patients without significant contusion. Hypoxia is mainly from the underlying contusion, contusion often appears late on X-ray, fluids should be judicious and intubation is selective.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N35"
+  "qid": "G1-N35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2358,7 +2746,10 @@
   "explanation": "In a non-responder with both possible abdominal and pelvic bleeding, a bedside FAST (with a pelvic binder applied) decides the source: positive goes to laparotomy, negative points to pelvic bleeding for packing or angioembolisation. Opening the abdomen blind may release the pelvic haematoma's tamponade.",
   "key_note": "Bank marked A; correct is D because with a pelvic fracture the source must be confirmed by bedside FAST before laparotomy, since negative FAST points to pelvic bleeding treated by binder, packing or angioembolisation.",
   "_new": true,
-  "qid": "G1-N36"
+  "qid": "G1-N36",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2376,7 +2767,10 @@
   "explanation": "A grossly positive initial aspirate (10 mL or more of blood, bile or enteric contents) is already diagnostic, so lavage is unnecessary and the patient proceeds to laparotomy.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N37"
+  "qid": "G1-N37",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2394,7 +2788,10 @@
   "explanation": "Stridor with persistent hypoxia means a threatened airway that must be secured at once, with manual in-line stabilisation of the cervical spine. Imaging waits, and a surgical airway is only for failed intubation.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N38"
+  "qid": "G1-N38",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2412,7 +2809,10 @@
   "explanation": "Arteriography is a diagnostic or interventional imaging procedure, not an emergency method of controlling active external bleeding. Pressure, pressure dressings and tourniquets are the immediate measures.",
   "key_note": "Bank marked C with * but highlighted B; correct is B because manual pressure is the first-line way to stop bleeding, whereas arteriography does not control haemorrhage.",
   "_new": true,
-  "qid": "G1-N39"
+  "qid": "G1-N39",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2430,7 +2830,10 @@
   "explanation": "Crush syndrome follows prolonged compression of large muscle masses (e.g. under rubble), not sharp penetrating wounds. Ischaemic muscle releases myoglobin and potassium, causing renal failure.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N40"
+  "qid": "G1-N40",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2448,7 +2851,10 @@
   "explanation": "Prolonged compression of limbs causes muscle ischaemia and, on release, the systemic effects of crush syndrome (hypovolaemia, hyperkalaemia, myoglobinuria and renal failure).",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N41"
+  "qid": "G1-N41",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2466,7 +2872,10 @@
   "explanation": "Limb X-rays belong to the secondary survey once life threats are controlled. Only adjuncts such as chest and pelvic X-rays and FAST are used during the primary survey.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N42"
+  "qid": "G1-N42",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2484,7 +2893,10 @@
   "explanation": "An open pneumothorax is first sealed with an occlusive dressing taped on three sides (a flutter valve), followed by a chest tube placed away from the wound; formal closure is done later.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N43"
+  "qid": "G1-N43",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2502,7 +2914,10 @@
   "explanation": "Delayed peritonitis with stable vitals after a steering wheel blow suggests hollow viscus perforation; bleeding from solid organs or mesentery would cause haemodynamic deterioration rather than rigid peritonitis with normal vitals.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N44"
+  "qid": "G1-N44",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2520,7 +2935,10 @@
   "explanation": "Jaw thrust with manual in-line stabilisation opens the airway without moving the spine. In children the large occiput flexes the neck when flat (padding under the shoulders is needed), and the oral airway is inserted directly, not rotated, and only in unconscious patients.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N45"
+  "qid": "G1-N45",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2538,7 +2956,10 @@
   "explanation": "Traumatic asphyxia results from sudden severe chest compression forcing blood back into the valveless veins of the head and neck, producing cervicofacial cyanosis, plethora, petechiae and subconjunctival haemorrhages.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N46"
+  "qid": "G1-N46",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2556,7 +2977,10 @@
   "explanation": "Loss of under 750 mL (under 15% of blood volume) is class I haemorrhage, with essentially normal pulse, BP, pulse pressure, respiratory rate and urine output.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N47"
+  "qid": "G1-N47",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2574,7 +2998,10 @@
   "explanation": "Return of peripheral pulses, warm pink skin, normal sensorium and adequate urine output show restored perfusion. The other options are signs of persisting shock.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N48"
+  "qid": "G1-N48",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2591,7 +3018,10 @@
   "explanation": "Once resuscitated and stable, contrast-enhanced CT is the investigation of choice for blunt abdominal (liver) trauma. MRI is slow and impractical in acute trauma.",
   "key_note": "Bank marked C with * but highlighted A; correct is A because CECT is the standard imaging in stable abdominal trauma, while MRI has no role in the acute setting.",
   "_new": true,
-  "qid": "G1-N49"
+  "qid": "G1-N49",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2609,7 +3039,10 @@
   "explanation": "The non-viable colon must be resected, and in a shocked patient with multiple injuries the colon ends are brought out as a stoma rather than anastomosed. Stomach and ileal holes are repaired, and a small renal laceration is managed conservatively or repaired, not by nephrectomy.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N50"
+  "qid": "G1-N50",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2627,7 +3060,10 @@
   "explanation": "Left hypochondrial pain followed by sudden hypotension and collapse indicates (delayed) splenic rupture with haemorrhagic shock. An epidural haematoma causes a lucid interval but not hypotension; it raises BP with bradycardia.",
   "key_note": "Bank marked C; correct is D because the sudden fall in BP with left upper quadrant pain points to splenic haemorrhage, whereas an extradural haematoma does not cause hypotension.",
   "_new": true,
-  "qid": "G1-N51"
+  "qid": "G1-N51",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2645,7 +3081,10 @@
   "explanation": "Handlebar injuries in children classically injure the duodenum (often an intramural haematoma), most commonly the second part, and the pancreas, which are compressed against the spine. The gallbladder and liver are intraperitoneal.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N52"
+  "qid": "G1-N52",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2663,7 +3102,10 @@
   "explanation": "Lateral impact on the left compresses the left lower ribs and spleen, so splenic rupture is the classic pattern. Posterior hip dislocation follows dashboard (frontal) impact.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N53"
+  "qid": "G1-N53",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -2681,7 +3123,10 @@
   "explanation": "Road traffic accidents are the leading cause of injury and injury-related death in children and young adults worldwide.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N54"
+  "qid": "G1-N54",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -2700,7 +3145,10 @@
   "explanation": "FAST looks for fluid in the pericardium and the peritoneal cavity (hepatorenal, splenorenal and pelvic views), which detects bleeding from liver, spleen and mesentery. It is unreliable for retroperitoneal organs such as the kidney.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N55"
+  "qid": "G1-N55",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2718,7 +3166,10 @@
   "explanation": "The primary survey is ABCDE: airway with cervical spine protection, breathing, circulation with haemorrhage control, disability (neurological status) and exposure. Definitive fracture care comes after the secondary survey.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N56"
+  "qid": "G1-N56",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2736,7 +3187,10 @@
   "explanation": "A GCS of 8 or less indicates inability to protect the airway and is an indication for a definitive airway (endotracheal intubation).",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N57"
+  "qid": "G1-N57",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2754,7 +3208,10 @@
   "explanation": "Eyes open to voice E3, confused speech V4, localises pain M5: total 12.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N58"
+  "qid": "G1-N58",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2773,7 +3230,10 @@
   "explanation": "A patient who answers clearly in a normal voice has a patent airway, adequate ventilation and cerebral perfusion for now. Neck movement should be avoided in possible cervical spine injury.",
   "key_note": "Not marked with * in the source bank; highlighted answers (asking his name, adequate speech) agree with the reviewer.",
   "_new": true,
-  "qid": "G1-N59"
+  "qid": "G1-N59",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2791,7 +3251,10 @@
   "explanation": "A chest tube treats the hydropneumothorax and quantifies bleeding; large initial or ongoing output then indicates operation. Angiography and CT are unsafe in a hypotensive patient.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N60"
+  "qid": "G1-N60",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2809,7 +3272,10 @@
   "explanation": "In an alert patient with flail chest, good analgesia (e.g. epidural), physiotherapy and bronchial toilet avoid the complications of ventilation; intubation is reserved for respiratory failure. Prolonged internal pneumatic stabilisation is outdated.",
   "key_note": "Bank marked A (prolonged intubation and ventilation); correct is D because current management of an alert patient with flail chest is analgesia and pulmonary toilet, with ventilation only for respiratory failure.",
   "_new": true,
-  "qid": "G1-N61"
+  "qid": "G1-N61",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2826,7 +3292,10 @@
   "explanation": "Flail chest results from blunt trauma fracturing two or more adjacent ribs in two or more places, at any level. Most patients are managed with analgesia and only some need ventilation.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G1-N62"
+  "qid": "G1-N62",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2845,7 +3314,10 @@
   "explanation": "Primary blast injury affects air-filled organs; the tympanic membrane and middle ear are the most sensitive and most commonly injured, followed by lungs and bowel.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N63"
+  "qid": "G1-N63",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -2863,7 +3335,10 @@
   "explanation": "ATLS 10th edition recommends an initial 1 L bolus of warmed isotonic crystalloid in adults (20 mL/kg in children), with early blood; the older 2 L figure was dropped to avoid dilutional coagulopathy.",
   "key_note": "Bank marked C (2 L) with * but highlighted A; correct is B because ATLS 10th edition reduced the initial bolus to 1 L, and 2 L was the 9th edition figure.",
   "_new": true,
-  "qid": "G1-N64"
+  "qid": "G1-N64",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2881,7 +3356,10 @@
   "explanation": "DPL samples the peritoneal cavity, so it misses retroperitoneal injuries such as the kidney (and pancreas, duodenum). Liver, spleen and intraperitoneal bowel injuries spill into the lavage.",
   "key_note": "Bank marks conflict between versions (one version starred A and highlighted C, another starred and highlighted different options); correct is A because the kidney is retroperitoneal.",
   "_new": true,
-  "qid": "G1-N65"
+  "qid": "G1-N65",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -2899,7 +3377,10 @@
   "explanation": "CT is only for haemodynamically stable patients; a hypotensive patient should not leave the resuscitation room and needs FAST or DPL and, if positive, laparotomy.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N66"
+  "qid": "G1-N66",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -2917,7 +3398,10 @@
   "explanation": "Severe maxillofacial injuries threaten the airway and are therefore immediate (red) priority. Fractures are delayed (yellow) and trivial injuries minimal (green).",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N67"
+  "qid": "G1-N67",
+  "years": [
+   "2014"
+  ]
  },
  {
   "ncids": [
@@ -2935,7 +3419,10 @@
   "explanation": "A crushed, grossly swollen, painful leg after prolonged entrapment indicates compartment syndrome, which needs urgent fasciotomy. Elevation reduces arterial inflow and worsens it.",
   "key_note": "No * in the source bank; highlighted D agrees with the reviewer.",
   "_new": true,
-  "qid": "G1-N68"
+  "qid": "G1-N68",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -2953,7 +3440,10 @@
   "explanation": "In any injured patient, shock is assumed to be haemorrhagic (hypovolaemic) until proven otherwise. Neurogenic shock from a cord injury is a diagnosis of exclusion once bleeding is ruled out.",
   "key_note": "Bank marked B with * but highlighted D; correct is B because hypovolaemia is presumed first in trauma, even when a spinal injury is suspected.",
   "_new": true,
-  "qid": "G1-N69"
+  "qid": "G1-N69",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -2971,7 +3461,10 @@
   "explanation": "Recognised pairs include head injury with cervical spine injury, lower rib fractures with liver or spleen injury, pelvic fracture with bladder or urethral injury, sternal fracture with thoracic spine injury and abdominal compression with diaphragmatic rupture. Head injury is linked to cervical spine, not clavicle, injury.",
   "key_note": "Bank marked A with * but highlighted B; correct is B because abdominal crushing (run-over) is a recognised cause of diaphragmatic rupture.",
   "_new": true,
-  "qid": "G1-N70"
+  "qid": "G1-N70",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -2989,7 +3482,10 @@
   "explanation": "A small knife wound on a limb can hide serious vessel, nerve or tendon injury, so it is never assumed to be simple. The other statements are standard teaching on trauma mechanisms.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N71"
+  "qid": "G1-N71",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3007,7 +3503,10 @@
   "explanation": "A small, self-limiting haemothorax in a stable patient usually comes from low-pressure lung parenchyma or chest wall (intercostal) vessels torn by rib fractures. Great vessel or cardiac injury causes massive bleeding or rapid death.",
   "key_note": "Not marked with * in the source bank; highlighted E agrees with the reviewer.",
   "_new": true,
-  "qid": "G1-N72"
+  "qid": "G1-N72",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3024,7 +3523,10 @@
   "explanation": "Any high-energy trauma patient with altered consciousness is presumed to have a cervical spine injury and needs full spinal immobilisation as well as limb splintage. Turning or extending the neck risks cord damage.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N73"
+  "qid": "G1-N73",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3040,7 +3542,10 @@
   "explanation": "The golden hour is the first hour or so after injury, when prompt treatment of airway problems and haemorrhage most reduces deaths (the second peak of trimodal mortality).",
   "key_note": "Bank keyed B but highlighted A; correct is A because the golden hour is the period immediately after injury, not hours later.",
   "_new": true,
-  "qid": "G1-N74"
+  "qid": "G1-N74",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3058,7 +3563,10 @@
   "explanation": "Abdominal gunshot wounds have a high rate of visceral injury, so penetrating gunshot wounds are routinely explored through a midline laparotomy. The lesser sac is opened to find a posterior gastric wound.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N75"
+  "qid": "G1-N75",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3076,7 +3584,10 @@
   "explanation": "Missile wounds are debrided widely and left open, with delayed primary closure at 3 to 5 days, because of contamination and dead tissue.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N76"
+  "qid": "G1-N76",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3094,7 +3605,10 @@
   "explanation": "All four statements are correct: air-containing organs are most vulnerable, fragments cause multiple wounds, tympanic rupture causes deafness and contaminated blast wounds are left open for delayed primary closure.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N77"
+  "qid": "G1-N77",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3112,7 +3626,10 @@
   "explanation": "Drainage re-expands the lung (which tamponades low-pressure bleeding), monitors blood loss, and prevents infected or clotted blood causing empyema and fibrothorax.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N78"
+  "qid": "G1-N78",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3130,7 +3647,10 @@
   "explanation": "Blunt aortic injury follows sudden deceleration at the isthmus; signs include radiofemoral delay or upper limb hypertension, hoarseness from a mediastinal haematoma affecting the recurrent laryngeal nerve, and left haemothorax or apical cap on X-ray.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N79"
+  "qid": "G1-N79",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3147,7 +3667,10 @@
   "explanation": "Blood irritating the left hemidiaphragm refers pain to the left shoulder tip (C3 to C5), especially with the patient head-down; this is Kehr's sign.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N80"
+  "qid": "G1-N80",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3165,7 +3688,10 @@
   "explanation": "Two short, large-bore (14 to 16 G) peripheral cannulae give the fastest flow (Poiseuille's law) and are the ATLS standard. Long central lines flow more slowly and carry risks.",
   "key_note": "",
   "_new": true,
-  "qid": "G1-N81"
+  "qid": "G1-N81",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -3183,7 +3709,10 @@
   "explanation": "A tension pneumothorax is decompressed immediately (needle or finger thoracostomy) and definitively treated with a chest tube. Intubation and positive pressure ventilation without decompression worsen it.",
   "key_note": "Not marked with * in the source bank; highlighted A agrees with the reviewer.",
   "_new": true,
-  "qid": "G1-N82"
+  "qid": "G1-N82",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -3201,6 +3730,9 @@
   "explanation": "Blunt abdominal aortic injury is rare (well under 1% of blunt trauma). The spleen and liver are most often injured, and the kidney and pancreas less so but still far more often than the aorta.",
   "key_note": "Bank marked C with * but highlighted E; correct is C because blunt aortic injury is much rarer than pancreatic injury.",
   "_new": true,
-  "qid": "G1-N83"
+  "qid": "G1-N83",
+  "years": [
+   "2016"
+  ]
  }
 ]

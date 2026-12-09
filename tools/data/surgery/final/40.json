@@ -16,7 +16,11 @@
   "explanation": "Metastatic carcinoma (especially from the upper aerodigestive tract) is a key cause of cervical lymphadenopathy in adults, along with TB and lymphoma. Any persistent neck node in an adult needs a malignancy workup.",
   "key_note": "",
   "figure": "",
-  "qid": "40-1"
+  "qid": "40-1",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -36,7 +40,11 @@
   "explanation": "Evening fever, weight loss, raised ESR and enlarging (often matted) cervical nodes in a young patient in Pakistan is tuberculous lymphadenitis until proven otherwise. Lymphoma is the main differential and is excluded by excision biopsy.",
   "key_note": "One copy within an RDMC paper marked D (Lymphoma); correct is A (TB lymphadenitis), as marked elsewhere. Some versions describe an 18-year-old with multiple matted nodes, or use different distractors; the answer is the same.",
   "figure": "",
-  "qid": "40-2"
+  "qid": "40-2",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -55,7 +63,10 @@
   "explanation": "Matted nodes with constitutional symptoms and high ESR suggest tuberculosis, whose histology is chronic caseating granulomatous inflammation with Langhans giant cells.",
   "key_note": "Not marked in the source paper; answer by reviewer, which agrees with the compiled answer book.",
   "figure": "",
-  "qid": "40-3"
+  "qid": "40-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -74,7 +85,10 @@
   "explanation": "Excision biopsy of a whole node gives architecture for histology (caseating granulomas versus lymphoma) plus tissue for AFB culture and GeneXpert. FNAC is a useful first test but cannot reliably exclude lymphoma.",
   "key_note": "",
   "figure": "",
-  "qid": "40-4"
+  "qid": "40-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -93,7 +107,11 @@
   "explanation": "A branchial cyst typically presents in young adults as a smooth fluctuant swelling at the junction of the upper and middle thirds of the anterior border of sternocleidomastoid. Tenderness and redness reflect infection, a common presentation.",
   "key_note": "",
   "figure": "",
-  "qid": "40-5"
+  "qid": "40-5",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -112,7 +130,10 @@
   "explanation": "Branchial cysts and sinuses commonly present with recurrent infection or abscess, often after an upper respiratory tract infection. Malignant change is extremely rare.",
   "key_note": "",
   "figure": "",
-  "qid": "40-6"
+  "qid": "40-6",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -130,7 +151,11 @@
   "explanation": "Cystic hygroma (macrocystic lymphatic malformation) arises where primitive lymph sacs develop: neck (posterior triangle, the commonest), axilla, mediastinum and groin. It is rare in the limbs.",
   "key_note": "",
   "figure": "",
-  "qid": "40-7"
+  "qid": "40-7",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -149,7 +174,10 @@
   "explanation": "Movement on tongue protrusion is characteristic of a thyroglossal cyst, because of its attachment to the foramen caecum via the tract through the hyoid. Thyroid swellings move on swallowing but not with tongue protrusion.",
   "key_note": "",
   "figure": "",
-  "qid": "40-8"
+  "qid": "40-8",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -167,7 +195,10 @@
   "explanation": "Sistrunk's operation removes the cyst, the whole tract and the central part of the hyoid, minimising recurrence. The cyst is a congenital remnant of the thyroglossal duct (from the foramen caecum), not a pharyngeal pouch derivative. Rare papillary carcinoma occurs, but it is not regarded as premalignant.",
   "key_note": "Not marked in the source paper; answer by reviewer, which agrees with the compiled answer book.",
   "figure": "",
-  "qid": "40-9"
+  "qid": "40-9",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -186,7 +217,10 @@
   "explanation": "Before excision, imaging (ultrasound, or a thyroid scan as here) must confirm a normally sited functioning thyroid, so an ectopic thyroid that is the patient's only thyroid tissue is not removed by mistake.",
   "key_note": "",
   "figure": "",
-  "qid": "40-10"
+  "qid": "40-10",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -205,7 +239,11 @@
   "explanation": "The phrenic nerve (C3-C5) lies on scalenus anterior beneath the prevertebral fascia, which forms the deep limit of radical neck dissection, so it can be injured there and paralyse the hemidiaphragm. The spinal accessory nerve is deliberately sacrificed in a classical radical dissection, causing shoulder dysfunction.",
   "key_note": "",
   "figure": "",
-  "qid": "40-11"
+  "qid": "40-11",
+  "years": [
+   "2014",
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -223,7 +261,10 @@
   "explanation": "A painless neck swelling that liquefies and discharges, with night sweats and malaise, is a tuberculous cold abscess from caseating cervical nodes. Acute lymphadenitis would be painful, hot and tender.",
   "key_note": "",
   "_new": true,
-  "qid": "40-N1"
+  "qid": "40-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -241,7 +282,10 @@
   "explanation": "A fluctuant neck abscess needs incision and drainage (with antibiotic cover); antibiotics alone cannot sterilise a pus collection. Ultrasound can confirm pus but should not delay drainage.",
   "key_note": "Bank marked A with *; correct is B because a fluctuant abscess must be drained.",
   "_new": true,
-  "qid": "40-N2"
+  "qid": "40-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -260,7 +304,10 @@
   "explanation": "Cervical nodal metastases usually come from head and neck primaries (nasopharynx, oral cavity, pharynx, larynx) and the thyroid. Breast cancer spreads to axillary and internal mammary nodes; cervical (supraclavicular) spread is uncommon and late.",
   "key_note": "One copy marked breast cancer with *, the other unmarked; correct.",
   "_new": true,
-  "qid": "40-N3"
+  "qid": "40-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -279,7 +326,10 @@
   "explanation": "A cystic hygroma arises from sequestered jugular lymph sacs, is multiloculated and brilliantly transilluminant, and typically occupies the lower third of the neck (posterior triangle), not the middle third.",
   "key_note": "One copy marked C with *, the other unmarked; correct.",
   "_new": true,
-  "qid": "40-N4"
+  "qid": "40-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -296,7 +346,10 @@
   "explanation": "In TB-endemic countries such as Pakistan, tuberculosis is the commonest cause of chronic cervical lymphadenitis, typically with matted nodes and possible cold abscess formation.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "40-N5"
+  "qid": "40-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -314,7 +367,10 @@
   "explanation": "A chronic sinus with undermined edges and bluish surrounding skin overlying a firm nodal mass, in a patient from a poor background, is a tuberculous sinus from caseating cervical nodes. A branchial sinus is congenital and opens at the anterior border of the lower sternocleidomastoid.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "40-N6"
+  "qid": "40-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -331,7 +387,10 @@
   "explanation": "Sudden enlargement of a cyst with pressure symptoms is typical of haemorrhage into it. Infection develops over days with pain, redness and fever, and malignancy (papillary carcinoma) is rare and slow.",
   "key_note": "",
   "_new": true,
-  "qid": "40-N7"
+  "qid": "40-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -348,7 +407,10 @@
   "explanation": "Cystic hygroma is a congenital lymphatic malformation that usually presents at birth or in early infancy. It contains clear lymph, not blood, and rarely regresses fully on its own.",
   "key_note": "",
   "_new": true,
-  "qid": "40-N8"
+  "qid": "40-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -366,7 +428,10 @@
   "explanation": "A thyroglossal cyst can arise anywhere along the tract, is midline except at the thyroid cartilage where it deviates slightly, moves with swallowing and tongue protrusion, and is excised (Sistrunk's operation) because infection is very likely.",
   "key_note": "",
   "_new": true,
-  "qid": "40-N9"
+  "qid": "40-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -384,7 +449,10 @@
   "explanation": "A brilliantly transilluminant, lymph-filled swelling at the root of the neck in a neonate is a cystic hygroma, a macrocystic lymphangioma.",
   "key_note": "",
   "_new": true,
-  "qid": "40-N10"
+  "qid": "40-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -402,7 +470,10 @@
   "explanation": "FNAC is the simplest first diagnostic test for a suspected metastatic neck node. Open excision biopsy should be avoided until a head and neck primary has been sought, because it can seed the neck and compromise later treatment.",
   "key_note": "",
   "_new": true,
-  "qid": "40-N11"
+  "qid": "40-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -418,7 +489,10 @@
   "explanation": "A sterile routine culture from a discharging neck swelling suggests tuberculosis; the simplest first test is Ziehl-Neelsen staining of the pus for acid-fast bacilli. Biopsy (or FNAC) with histology and TB culture/PCR confirms the diagnosis if the smear is negative.",
   "key_note": "Bank marked A (Biopsy) with *; correct is B because ZN staining of the discharge is the first, simplest test, with biopsy reserved for confirmation.",
   "_new": true,
-  "qid": "40-N12"
+  "qid": "40-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -436,6 +510,9 @@
   "explanation": "Periadenitis in tuberculous lymphadenitis binds adjacent nodes together so they are characteristically matted. Rubbery nodes suggest lymphoma and hard nodes suggest metastatic carcinoma.",
   "key_note": "",
   "_new": true,
-  "qid": "40-N13"
+  "qid": "40-N13",
+  "years": [
+   "2016"
+  ]
  }
 ]

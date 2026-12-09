@@ -16,7 +16,10 @@
   "explanation": "Staphylococcus aureus is the commonest cause of both acute and chronic osteomyelitis at all ages, including diabetics; its biofilm on dead bone explains persistence despite antibiotics.",
   "key_note": "",
   "figure": "",
-  "qid": "6-1"
+  "qid": "6-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -36,7 +39,10 @@
   "explanation": "Dead bone in osteomyelitis is the sequestrum, seen on X-ray as a dense fragment surrounded by a lucent zone; it must be removed surgically for cure. Involucrum is the new periosteal bone around it, a cloaca is the hole through which pus escapes, and Codman's triangle and onion peel are periosteal reactions of tumours.",
   "key_note": "",
   "figure": "",
-  "qid": "6-2"
+  "qid": "6-2",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -55,7 +61,10 @@
   "explanation": "Sequestrum is necrotic bone in chronic osteomyelitis, cut off from its blood supply by pus under pressure and thrombosed vessels. Reactive new bone is the involucrum.",
   "key_note": "",
   "figure": "",
-  "qid": "6-3"
+  "qid": "6-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -74,7 +83,10 @@
   "explanation": "The involucrum is the sheath of new subperiosteal bone laid down around the sequestrum by the elevated periosteum. Option D is tempting because it forms from the periosteum, but its defining relationship is that it encases the sequestrum.",
   "key_note": "One copy had D (beneath the periosteum) circled in pen; the paper key B is the classic answer.",
   "figure": "",
-  "qid": "6-4"
+  "qid": "6-4",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -94,7 +106,10 @@
   "explanation": "Brodie's abscess is a localised form of subacute pyogenic osteomyelitis: a walled-off abscess cavity, usually in the metaphysis of the tibia, with a sclerotic rim on X-ray, in a patient with low-grade pain and little systemic upset.",
   "key_note": "One copy had D circled in pen; the paper key A is correct. A variant ('Brodie's abscess involves: bone, brain, breast, liver, lung') has the same answer.",
   "figure": "",
-  "qid": "6-5"
+  "qid": "6-5",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -113,7 +128,10 @@
   "explanation": "In diabetic foot osteomyelitis, superficial swabs grow colonisers and correlate poorly with the bone pathogen; antibiotics guided by bone biopsy culture give the best cure rates (with debridement of dead bone).",
   "key_note": "",
   "figure": "",
-  "qid": "6-6"
+  "qid": "6-6",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -131,7 +149,10 @@
   "explanation": "Pott's puffy tumour is a subperiosteal abscess over the frontal bone secondary to osteomyelitis of the skull, usually from frontal sinusitis or trauma; it is not a true tumour.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N1"
+  "qid": "6-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -149,7 +170,10 @@
   "explanation": "Fever with an acutely swollen, tense effusion in a joint (especially one already damaged by arthritis) is septic arthritis until proven otherwise; urgent aspiration for Gram stain and culture is required.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N2"
+  "qid": "6-N2",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -168,7 +192,10 @@
   "explanation": "Acute haematogenous osteomyelitis presents in children and adolescents with acute severe bone pain, high fever, refusal to move the limb and raised inflammatory markers. Ewing's sarcoma can mimic it but has a more insidious course.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N3"
+  "qid": "6-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -187,7 +214,10 @@
   "explanation": "The metaphysis has sluggish flow in looped end-capillaries (hairpin bends) and relatively few phagocytes, so blood-borne bacteria settle there; infection then spreads subperiosteally.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N4"
+  "qid": "6-N4",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -205,7 +235,10 @@
   "explanation": "Joint aspiration with Gram stain, culture, cell count and polarised light microscopy for crystals (negatively birefringent needle-shaped urate crystals in gout) distinguishes the two; blood count and imaging are non-specific.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "6-N5"
+  "qid": "6-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -223,7 +256,10 @@
   "explanation": "Chronic osteomyelitis with a sinus may be pyogenic (Staph aureus) or tuberculous, so tissue for culture and histology including AFB is needed. Malignant change (Marjolin's ulcer in the sinus tract) is rare, systemic signs are usually absent, and antibiotics alone rarely cure dead bone without surgery.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N6"
+  "qid": "6-N6",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -241,7 +277,10 @@
   "explanation": "Staphylococcus aureus is the commonest cause of septic arthritis at all ages; Neisseria gonorrhoeae is important in young sexually active adults, and H. influenzae has become rare since vaccination.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N7"
+  "qid": "6-N7",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -259,7 +298,10 @@
   "explanation": "A febrile, toxic child with a joint that cannot be moved without severe pain has septic arthritis until proven otherwise; an irritable (transient synovitis) joint is not associated with systemic toxicity.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N8"
+  "qid": "6-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -277,7 +319,10 @@
   "explanation": "Constitutional symptoms with a gibbus and anterior vertebral collapse plus destruction of the adjacent disc spaces is typical of spinal tuberculosis (Pott's disease). Metastases and myeloma characteristically spare the disc.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "6-N9"
+  "qid": "6-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -294,7 +339,10 @@
   "explanation": "Raised intraosseous pressure and septic thrombosis of the medullary vessels, together with periosteal stripping, cut off the blood supply so a segment of bone dies to form the sequestrum.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N10"
+  "qid": "6-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -312,7 +360,10 @@
   "explanation": "A psoas abscess tracks down the psoas sheath beneath the inguinal ligament to point in the upper thigh near the insertion of psoas at the lesser trochanter.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N11"
+  "qid": "6-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -329,7 +380,10 @@
   "explanation": "The commonest (paradiscal) type begins in the metaphyseal region at the anterior margin of the vertebral body next to the disc, then spreads to the disc and the adjacent vertebra, causing anterior collapse and kyphosis.",
   "key_note": "",
   "_new": true,
-  "qid": "6-N12"
+  "qid": "6-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -347,6 +401,9 @@
   "explanation": "A persistent discharging sinus at a previous (often open) fracture site indicates post-traumatic chronic osteomyelitis; malunion and non-union are disorders of healing and do not themselves cause a sinus.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "6-N13"
+  "qid": "6-N13",
+  "years": [
+   "2016"
+  ]
  }
 ]

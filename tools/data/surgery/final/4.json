@@ -16,7 +16,10 @@
   "explanation": "Distal radius (forearm) fractures are the commonest fractures of childhood, usually from a fall on the outstretched hand; clavicle and supracondylar fractures follow. Many are buckle (torus) or greenstick injuries.",
   "key_note": "",
   "figure": "",
-  "qid": "4-1"
+  "qid": "4-1",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "Developmental dysplasia of the hip results from a shallow, dysplastic acetabulum and capsular laxity (maternal hormones, breech position, first born girls), so the femoral head is relatively too large for the socket.",
   "key_note": "Flawed question: none of the options states the true cause (shallow acetabulum and ligamentous laxity); the paper key E (relatively large head for the socket) is the best of the options.",
   "figure": "",
-  "qid": "4-2"
+  "qid": "4-2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -53,7 +59,10 @@
   "explanation": "Ortolani's test: abducting the flexed hip reduces a dislocated head into the acetabulum with a palpable clunk (click). Diagnosis should be made at birth; in later infancy abduction becomes limited and the thigh appears short (Galeazzi sign).",
   "key_note": "",
   "figure": "",
-  "qid": "4-3"
+  "qid": "4-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -72,7 +81,10 @@
   "explanation": "Pulled elbow occurs in children aged 1-4 when traction on the extended pronated arm slips the radial head partly out of the annular ligament. The child holds the arm still and pronated; it reduces by supination and flexion, and X-rays are normal.",
   "key_note": "The child's age was illegible in the source.",
   "figure": "",
-  "qid": "4-4"
+  "qid": "4-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -91,7 +103,10 @@
   "explanation": "A baby who does not move the arm actively despite full passive movement and normal X-rays has an obstetric brachial plexus palsy, usually Erb's (C5-C6) from traction during delivery. Fracture, dislocation or infection would cause pain on passive movement or X-ray changes.",
   "key_note": "",
   "figure": "",
-  "qid": "4-5"
+  "qid": "4-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -110,7 +125,10 @@
   "explanation": "A fixed equinus from tight tendo Achilles in an infant is corrected by percutaneous tendo Achilles tenotomy followed by casting (as in the Ponseti method). Arthrodesis is never done in a growing child and Turco's posteromedial release is for resistant clubfoot.",
   "key_note": "",
   "figure": "",
-  "qid": "4-6"
+  "qid": "4-6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -129,7 +147,10 @@
   "explanation": "A mid-thigh swelling within days of a difficult (especially breech or unsupervised home) delivery is most likely a femoral shaft fracture from birth trauma; it unites rapidly with simple splintage or a Pavlik harness. Neonatal bone tumours are extremely rare.",
   "key_note": "",
   "_new": true,
-  "qid": "4-N1"
+  "qid": "4-N1",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -148,7 +169,10 @@
   "explanation": "Femoral shaft fractures in children aged about 6 months to 5 years are treated by closed reduction and a hip spica cast (sometimes after a short period of skin traction), as rapid healing and remodelling correct minor malalignment. Children of about 5 to 12 years are now usually treated with flexible (elastic) intramedullary nails, and adolescents with locked nails.",
   "key_note": "",
   "_new": true,
-  "qid": "4-N2"
+  "qid": "4-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -166,7 +190,10 @@
   "explanation": "About 80% of clavicle fractures occur in the middle third, the thinnest part where the two curvatures meet, usually from a fall on the shoulder. Lateral third fractures make up about 15% and medial fractures are rare.",
   "key_note": "",
   "_new": true,
-  "qid": "4-N3"
+  "qid": "4-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -184,7 +211,10 @@
   "explanation": "Growth plate damage can cause arrest from ischaemia, crushing (Salter-Harris V) or infection, and angular deformity from a bony bar bridging epiphysis and metaphysis; hyperaemia can cause overgrowth.",
   "key_note": "",
   "_new": true,
-  "qid": "4-N4"
+  "qid": "4-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -201,6 +231,9 @@
   "explanation": "Children's fractures heal rapidly, remodel with growth and can disturb growth if the physis is involved, but joint stiffness after immobilisation is uncommon in children, unlike in adults.",
   "key_note": "",
   "_new": true,
-  "qid": "4-N5"
+  "qid": "4-N5",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

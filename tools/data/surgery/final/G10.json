@@ -16,7 +16,10 @@
   "explanation": "ASA V is a moribund patient not expected to survive without the operation, which fits a ruptured AAA. ASA IV is severe systemic disease that is a constant threat to life, and ASA VI is a brain-dead organ donor.",
   "key_note": "The compiled key letter differs (C) but its text is ASA V, so all sources agree on ASA V.",
   "figure": "",
-  "qid": "G10-1"
+  "qid": "G10-1",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "Routine bedside airway assessment includes Mallampati grading, mouth opening, thyromental distance, neck extension and dentition. Bronchoscopy and cervical spine imaging are not routine.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-2"
+  "qid": "G10-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,11 @@
   "explanation": "Spirometry, with FEV1 (and the FEV1/FVC ratio), is the standard test of lung function to quantify obstructive or restrictive disease and predict postoperative pulmonary risk. Blood gases and chest X-ray do not measure ventilatory function.",
   "key_note": "The compiled key letter differs (C) but its text is FEV1, so all sources agree on FEV1.",
   "figure": "",
-  "qid": "G10-3"
+  "qid": "G10-3",
+  "years": [
+   "2017",
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -73,7 +83,10 @@
   "explanation": "A left ventricular ejection fraction under 35% indicates poor ventricular function and high perioperative cardiac risk. Routine CXR in all over-60s is not recommended, the ECG is mainly needed in older or cardiac patients, a BMI of 15 is underweight not obese, and HIV testing requires consent.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-4"
+  "qid": "G10-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -91,7 +104,10 @@
   "explanation": "A careful bleeding history (previous surgery, dental extraction, menorrhagia, family history, anticoagulant or antiplatelet drugs) and examination is the best screen for a bleeding tendency; routine coagulation tests in a patient with a negative history have very low yield.",
   "key_note": "Paper key marked A (platelet count); correct is B: history and examination detect most bleeding disorders, including von Willebrand disease and platelet dysfunction, which a normal platelet count misses.",
   "figure": "",
-  "qid": "G10-5"
+  "qid": "G10-5",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -109,7 +125,10 @@
   "explanation": "A platelet count of at least 50,000/µL (50 x 10^9/L) is generally adequate for most major surgery; higher thresholds apply to neuraxial anaesthesia (about 80,000) and neurosurgery or posterior eye surgery (100,000).",
   "key_note": "Not marked in the source paper (stem garbled in source); the compiled key gives B (100,000), but 50,000 is the accepted general threshold, 100,000 being reserved for neurosurgery and eye surgery.",
   "figure": "",
-  "qid": "G10-6"
+  "qid": "G10-6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -128,7 +147,12 @@
   "explanation": "Elective surgery soon after myocardial infarction carries a high risk of reinfarction, so classic teaching is to defer it for 6 months; current guidelines accept at least 60 days, but an elective hernia should certainly not be done at one month.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-7"
+  "qid": "G10-7",
+  "years": [
+   "2016",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -147,7 +171,10 @@
   "explanation": "Most antihypertensives (especially beta-blockers and calcium channel blockers) should be continued, including the morning dose with a sip of water, to avoid rebound hypertension and perioperative cardiac events. ACE inhibitors and ARBs are often omitted on the day of surgery because of the risk of hypotension.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-8"
+  "qid": "G10-8",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -166,7 +193,10 @@
   "explanation": "Diabetic patients should be first on the morning list to minimise the fasting period and the risk of hypoglycaemia; oral hypoglycaemics (especially sulfonylureas) are usually withheld on the morning of surgery and glucose is checked regularly, not kept low.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-9"
+  "qid": "G10-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -185,7 +215,10 @@
   "explanation": "Diabetes increases the risk of wound infection, poor wound healing, pressure sores and perioperative myocardial infarction (often silent). Pain control is not a specific diabetic surgical risk.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-10"
+  "qid": "G10-10",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -204,7 +237,10 @@
   "explanation": "Operating theatre temperature is kept at about 20-22 C (range 18-23 C) with 50-60% humidity, balancing staff comfort, bacterial growth and the risk of patient hypothermia; it is raised for neonates and burns.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-11"
+  "qid": "G10-11",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -223,7 +259,10 @@
   "explanation": "Propofol is the induction agent of choice for day case surgery because of its rapid, clear-headed recovery and antiemetic effect. Ketamine causes emergence delirium and thiopentone and diazepam cause prolonged hangover.",
   "key_note": "Paper marked B (ketamine); correct is D: propofol gives the fastest recovery with least nausea, ideal for day care.",
   "figure": "",
-  "qid": "G10-12"
+  "qid": "G10-12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -242,7 +281,10 @@
   "explanation": "Ketamine stimulates the sympathetic system, raising blood pressure, heart rate and intracranial pressure, so it is contraindicated in a hypertensive, tachycardic patient (and in pre-eclampsia, raised ICP and ischaemic heart disease).",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G10-13"
+  "qid": "G10-13",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -262,7 +304,10 @@
   "explanation": "Ketamine is a bronchodilator and maintains blood pressure through sympathetic stimulation, making it the best induction agent for a patient with active wheeze who is at risk of major haemorrhage (placenta praevia). Thiopentone can release histamine and provoke bronchospasm, and etomidate has no bronchodilator benefit.",
   "key_note": "Paper keys disagree (one marked etomidate, another propofol); the reviewer's answer is ketamine, as it bronchodilates and maintains blood pressure; propofol is an acceptable alternative in a stable patient.",
   "figure": "",
-  "qid": "G10-14"
+  "qid": "G10-14",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -282,7 +327,10 @@
   "explanation": "Sevoflurane is the standard agent for paediatric inhalational induction because it is sweet-smelling, non-irritant and fast. Desflurane is pungent and causes coughing and laryngospasm, and Entonox alone is not an induction agent.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-15"
+  "qid": "G10-15",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -301,7 +349,10 @@
   "explanation": "Halothane is avoided in liver disease because of halothane hepatitis. Sevoflurane undergoes minimal metabolism, produces no trifluoroacetic acid metabolite and preserves hepatic blood flow, so it is a suitable choice (isoflurane and desflurane are also acceptable).",
   "key_note": "",
   "figure": "",
-  "qid": "G10-16"
+  "qid": "G10-16",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -320,7 +371,10 @@
   "explanation": "Succinylcholine (suxamethonium) is the only depolarising muscle relaxant in clinical use, with the fastest onset, which is why it is used for rapid sequence induction in a patient with a full stomach. The others are non-depolarising agents.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-17"
+  "qid": "G10-17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -339,7 +393,10 @@
   "explanation": "Rapid sequence induction for an emergency caesarean section (full stomach) uses suxamethonium for its rapid onset and short duration. Magnesium given for eclampsia potentiates non-depolarising relaxants, so their doses must be reduced.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G10-18"
+  "qid": "G10-18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -358,7 +415,10 @@
   "explanation": "Suxamethonium causes fasciculations on depolarisation, which produce postoperative myalgia typically on the day after surgery, especially in young ambulant patients.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-19"
+  "qid": "G10-19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -377,7 +437,10 @@
   "explanation": "After major burns (from about 24-48 hours onwards), extrajunctional acetylcholine receptors proliferate, so suxamethonium causes a massive potassium release; the resulting hyperkalaemia produces bizarre wide complex arrhythmias and asystole.",
   "key_note": "Paper marked D (succinylcholine); correct is B: suxamethonium is the trigger, but the direct cause of the arrhythmia is hyperkalaemia.",
   "figure": "",
-  "qid": "G10-20"
+  "qid": "G10-20",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -396,7 +459,10 @@
   "explanation": "Neostigmine, an anticholinesterase, reverses non-depolarising block, and an anticholinergic (glycopyrrolate or atropine) is given with it to block its muscarinic effects such as bradycardia and secretions. Sugammadex is the specific reversal agent for rocuronium where available.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-21"
+  "qid": "G10-21",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -415,7 +481,10 @@
   "explanation": "Neostigmine inhibits acetylcholinesterase, increasing acetylcholine at the neuromuscular junction to reverse non-depolarising relaxants at the end of anaesthesia; it is given with glycopyrrolate or atropine. Physostigmine crosses the blood-brain barrier and is used for anticholinergic poisoning.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-22"
+  "qid": "G10-22",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -433,7 +502,10 @@
   "explanation": "A laryngoscope is used to visualise the larynx and vocal cords so the endotracheal tube can be passed through them under direct (or video) vision.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-23"
+  "qid": "G10-23",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -452,7 +524,10 @@
   "explanation": "When the cords are difficult to see, Plan A of the Difficult Airway Society guideline is to optimise the attempt with adjuncts such as a video laryngoscope or a bougie; a supraglottic airway (Plan B) follows failed intubation, and a surgical airway is the last resort for cannot intubate, cannot oxygenate.",
   "key_note": "One solved copy marked E (tracheostomy), which is wrong at this stage; B is correct, and a bougie (A) is an equally valid Plan A adjunct.",
   "figure": "",
-  "qid": "G10-24"
+  "qid": "G10-24",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -471,7 +546,10 @@
   "explanation": "Sustained end-tidal CO2 on capnography over several breaths is the most reliable confirmation of tracheal placement. Breath sounds and chest movement can be misleading, especially in obese or short-necked patients.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G10-25"
+  "qid": "G10-25",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -490,7 +568,10 @@
   "explanation": "For a short elective peripheral procedure such as orchidopexy in a fasted 2-year-old, a laryngeal mask airway with spontaneous breathing is the usual choice; intubation is reserved for long cases, a full stomach or laparoscopy.",
   "key_note": "Paper key marked cuffed ETT; correct is LMA (D): intubation is unnecessary for a short, fasted, elective peripheral procedure.",
   "figure": "",
-  "qid": "G10-26"
+  "qid": "G10-26",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -509,7 +590,10 @@
   "explanation": "Capnography continuously measures CO2 in expired gas, displaying end-tidal CO2 and a waveform; pulse oximetry measures oxygen saturation, not CO2.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-27"
+  "qid": "G10-27",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -528,7 +612,10 @@
   "explanation": "The bispectral index (BIS) is a processed EEG monitor of anaesthetic depth (target 40-60) used to reduce the risk of awareness, particularly in high-risk patients or TIVA with paralysis.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-28"
+  "qid": "G10-28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -547,7 +634,10 @@
   "explanation": "Accidental awareness is caused by inadequate depth of anaesthesia, often with neuromuscular blockade masking movement (e.g. low volatile concentration, TIVA disconnection, haemodynamically unstable patients). Opioid excess and residual block do not cause awareness.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-29"
+  "qid": "G10-29",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -567,7 +657,10 @@
   "explanation": "Masseter rigidity, rising ETCO2 despite adequate ventilation, tachycardia and hyperthermia after suxamethonium is malignant hyperthermia; stop the trigger agents and give IV dantrolene 2.5 mg/kg, repeated as needed.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-30"
+  "qid": "G10-30",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -586,7 +679,10 @@
   "explanation": "A sudden fall in end-tidal CO2 with tachycardia and hypotension indicates a sudden drop in pulmonary blood flow from embolism; during laparoscopy this is classically CO2 gas embolism. Hypovolaemia and anaphylaxis cause a gradual rather than abrupt fall in ETCO2.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-31"
+  "qid": "G10-31",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -605,7 +701,10 @@
   "explanation": "In the lithotomy position the common peroneal nerve is compressed against the head of the fibula by the leg supports, causing foot drop and numbness of the lateral leg and dorsum of the foot.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-32"
+  "qid": "G10-32",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -624,7 +723,10 @@
   "explanation": "Exploratory laparotomy for blunt abdominal trauma needs general anaesthesia with rapid sequence intubation: the patient may be hypovolaemic (regional block would cause profound hypotension), has a full stomach and needs full muscle relaxation.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-33"
+  "qid": "G10-33",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -637,7 +739,12 @@
   "explanation": "Lidocaine, like all local anaesthetics, blocks voltage-gated sodium channels from inside the nerve membrane, preventing depolarisation and conduction of the action potential.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G10-34"
+  "qid": "G10-34",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -656,7 +763,10 @@
   "explanation": "Procaine is an ester local anaesthetic (esters have one 'i' in the name: procaine, cocaine, amethocaine). Lignocaine, bupivacaine, dibucaine and mepivacaine are amides (two 'i's), which rarely cause allergy.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-35"
+  "qid": "G10-35",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -675,7 +785,10 @@
   "explanation": "Bupivacaine is a long-acting amide local anaesthetic (several hours) because of high lipid solubility and protein binding. Procaine is short acting and lignocaine (Xylocaine) and prilocaine are intermediate.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-36"
+  "qid": "G10-36",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -694,7 +807,10 @@
   "explanation": "Bupivacaine is the most cardiotoxic local anaesthetic: it binds cardiac sodium channels avidly and dissociates slowly, causing refractory ventricular arrhythmias; treat toxicity with lipid emulsion (Intralipid).",
   "key_note": "",
   "figure": "",
-  "qid": "G10-37"
+  "qid": "G10-37",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -713,7 +829,10 @@
   "explanation": "Hyperbaric bupivacaine 0.5% (heavy) is the standard drug for subarachnoid block for lower abdominal and limb surgery, giving about 2-3 hours of anaesthesia.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-38"
+  "qid": "G10-38",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -732,7 +851,10 @@
   "explanation": "In spinal anaesthesia the drug is injected into the subarachnoid space, into the CSF, below the end of the cord. Epidural anaesthesia deposits it in the epidural space outside the dura.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-39"
+  "qid": "G10-39",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -751,7 +873,10 @@
   "explanation": "In the midline approach the needle passes skin, subcutaneous tissue, supraspinous ligament, interspinous ligament and ligamentum flavum (loss of resistance, entering the epidural space), then dura and arachnoid into the subarachnoid space.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-40"
+  "qid": "G10-40",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -770,7 +895,10 @@
   "explanation": "The adult spinal cord ends at the lower border of L1 or L1-L2 (L3 at birth), so spinal needles are inserted at L3-4 or L4-5, below the conus.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-41"
+  "qid": "G10-41",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -789,7 +917,10 @@
   "explanation": "Spinal block causes sympathectomy (hypotension) and, if it reaches T1-T4 cardioaccelerator fibres, bradycardia. Treat with IV fluids, left uterine displacement, a vasopressor (phenylephrine or ephedrine) and atropine for bradycardia.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-42"
+  "qid": "G10-42",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -808,7 +939,10 @@
   "explanation": "A bilateral frontal or occipital headache that is worse on sitting or standing and relieved by lying flat after a dural puncture is post-dural puncture (spinal) headache from CSF leak. Treat with rest, fluids, analgesia and caffeine, and an epidural blood patch if persistent.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G10-43"
+  "qid": "G10-43",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -827,7 +961,10 @@
   "explanation": "Neuraxial blocks (spinal and epidural) block the sacral parasympathetic outflow to the bladder, and urinary retention is a well-recognised complication, particularly with continuous epidural infusions containing opioids. Local, IV regional and general anaesthesia cause it much less often.",
   "key_note": "Question is flawed: intrathecal (spinal) anaesthesia (B) also commonly causes urinary retention; the paper key C (epidural) is retained.",
   "figure": "",
-  "qid": "G10-44"
+  "qid": "G10-44",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -846,7 +983,12 @@
   "explanation": "Prilocaine (0.5%, plain) is the agent of choice for Bier's block (IV regional anaesthesia) because it is the least toxic amide if the cuff fails. Bupivacaine is contraindicated because of cardiotoxicity.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G10-45"
+  "qid": "G10-45",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -865,7 +1007,12 @@
   "explanation": "The maximum dose of plain lignocaine is 3 mg/kg (7 mg/kg with adrenaline). For a 70 kg adult that is 210 mg, i.e. 21 mL of 1% (10 mg/mL) or 10.5 mL of 2% (20 mg/mL).",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G10-46"
+  "qid": "G10-46",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -884,7 +1031,10 @@
   "explanation": "The maximum safe dose of bupivacaine is about 2-2.5 mg/kg (plain or with adrenaline, about 150 mg in an adult). Bupivacaine 0.5% contains 5 mg/mL, so a 70 kg adult may receive up to 140-175 mg, i.e. 28-35 mL.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-47"
+  "qid": "G10-47",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -903,7 +1053,10 @@
   "explanation": "Lignocaine 2% contains 20 mg/mL, so 3 mL is 60 mg, i.e. 12 mg/kg in a 5 kg baby, four times the 3 mg/kg maximum for plain lignocaine (15 mg, only 0.75 mL of 2%). Circumoral or facial twitching progressing to seizures is the classic sequence of local anaesthetic systemic toxicity.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-48"
+  "qid": "G10-48",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -922,7 +1075,10 @@
   "explanation": "Management of local anaesthetic toxicity follows ABC: stop injecting, call for help, maintain the airway and give 100% oxygen (hypoxia and acidosis worsen toxicity), secure IV access, then control seizures with a benzodiazepine or small dose of propofol and give 20% lipid emulsion if there is cardiovascular instability.",
   "key_note": "Paper key marked C (maintain IV line); correct is A: airway and 100% oxygen come first in the AAGBI toxicity guideline, with IV access next.",
   "figure": "",
-  "qid": "G10-49"
+  "qid": "G10-49",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -941,7 +1097,10 @@
   "explanation": "Once a collapsed person is confirmed unresponsive with no normal breathing (and no pulse), call for help/emergency services (Rescue 1122) and start chest compressions immediately at 100-120/min, 5-6 cm deep. Do not waste time re-checking or giving rescue breaths first.",
   "key_note": "Summoning help (B) is also part of the first response; ideally help is called (e.g. on speaker phone) while compressions are started, so A is the best single answer.",
   "figure": "",
-  "qid": "G10-50"
+  "qid": "G10-50",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -960,7 +1119,10 @@
   "explanation": "In adult BLS/ACLS the pulse (and breathing) check should take at least 5 and no more than 10 seconds, to minimise interruption to chest compressions; if no definite pulse is felt in 10 seconds, start CPR.",
   "key_note": "Paper key marked C (10-15 seconds); correct is D: AHA and ERC guidelines limit the pulse check to no more than 10 seconds.",
   "figure": "",
-  "qid": "G10-51"
+  "qid": "G10-51",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -979,7 +1141,10 @@
   "explanation": "After a shock, resume CPR immediately, starting with chest compressions, for 2 minutes before the next rhythm or pulse check; even successful defibrillation is followed by a period of poor cardiac output.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-52"
+  "qid": "G10-52",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -998,7 +1163,10 @@
   "explanation": "Glucagon is the specific treatment of beta-blocker overdose: it raises cAMP through its own receptor, bypassing the blocked beta receptors, and increases heart rate and contractility. Atropine may be tried first but is usually ineffective in significant beta-blocker poisoning.",
   "key_note": "One solved copy marked A (atropine); correct is C: in propranolol overdose with shock, glucagon is the specific antidote, atropine being only a temporising first step.",
   "figure": "",
-  "qid": "G10-53"
+  "qid": "G10-53",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1017,7 +1185,10 @@
   "explanation": "Pain is subjective, so the best measure of adequacy of analgesia is the patient's own report on a visual analogue (or numerical rating) scale; tachycardia, hypertension and tachypnoea are non-specific.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G10-54"
+  "qid": "G10-54",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1036,7 +1207,11 @@
   "explanation": "A sudden fall in urine output in a catheterised patient with previously satisfactory output should first prompt a check for a blocked or kinked catheter; then assess volume status and give a fluid challenge. Diuretics should not be given to an oliguric postoperative patient before hypovolaemia is excluded.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-55"
+  "qid": "G10-55",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1055,7 +1230,10 @@
   "explanation": "Sudden dyspnoea with marked hypoxaemia (PaO2 52 on 100% oxygen) a few days after pelvic cancer surgery is pulmonary embolism until proved otherwise; pelvic surgery and malignancy are major risk factors for DVT. Confirm with CT pulmonary angiography.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-56"
+  "qid": "G10-56",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -1074,7 +1252,10 @@
   "explanation": "Severe dyspnoea after massive resuscitation (10 L crystalloid) suggests ARDS or fluid overload, and arterial blood gas analysis is the most useful initial test to assess oxygenation (PaO2/FiO2 ratio), ventilation and acid-base status. An ECG does not assess respiratory failure.",
   "key_note": "Paper key marked A (ECG); correct is B: ABG is the first and most useful test in acute postoperative respiratory distress.",
   "figure": "",
-  "qid": "G10-57"
+  "qid": "G10-57",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -1093,7 +1274,11 @@
   "explanation": "During a bedside tracheostomy the dissection is in the midline, where the anterior jugular veins and their communicating arch are the veins encountered, producing dark venous bleeding. The internal jugular vein lies laterally in the carotid sheath and is not in the operative field.",
   "key_note": "Paper key marked C (internal jugular vein); correct is A: the IJV lies laterally in the carotid sheath; the anterior jugular veins (and, lower down, the inferior thyroid veins) are the midline veins at risk.",
   "figure": "",
-  "qid": "G10-58"
+  "qid": "G10-58",
+  "years": [
+   "2014",
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -1112,7 +1297,11 @@
   "explanation": "Shock (haemorrhagic, septic or cardiogenic) with the resulting multiorgan failure is the commonest final pathway of death in surgical patients. The cancers listed are diseases, not causes of death in the surgical setting.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-59"
+  "qid": "G10-59",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1131,7 +1320,10 @@
   "explanation": "A cuffed endotracheal tube is the gold standard airway: it protects against aspiration, allows controlled ventilation and continuous chest compressions, and permits capnography. Bag-mask and supraglottic devices are acceptable bridges but are not definitive.",
   "key_note": "",
   "figure": "",
-  "qid": "G10-60"
+  "qid": "G10-60",
+  "years": [
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -1149,7 +1341,10 @@
   "explanation": "Balanced anaesthesia is classically maintained with oxygen and nitrous oxide as carrier gases plus a volatile agent such as isoflurane. CO2 is never part of the delivered mixture and halothane is largely obsolete.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N1"
+  "qid": "G10-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1167,7 +1362,10 @@
   "explanation": "Aspirin irreversibly inhibits platelet cyclo-oxygenase, so its effect lasts for the platelet lifespan; stopping it 7 days before surgery allows a new platelet population to form. In high-risk cardiac patients the decision should be shared with the cardiologist.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N2"
+  "qid": "G10-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1185,7 +1383,10 @@
   "explanation": "Standard fasting rules are 6 hours for solids (and formula milk), 4 hours for breast milk and 2 hours for clear fluids. The same 6-hour solid-food rule applies to a 4-year-old booked for herniotomy.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N3"
+  "qid": "G10-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1204,7 +1405,10 @@
   "explanation": "A reducible direct hernia carries a low risk of strangulation, so elective repair can safely wait until renal function, fluid status and electrolytes are optimised by the nephrologist. Proceeding with an uncorrected significant comorbidity, or dialysing empirically, is inappropriate.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N4"
+  "qid": "G10-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1222,7 +1426,10 @@
   "explanation": "Spirometry (FEV1, FVC) and diffusion capacity quantify pulmonary reserve and predict postoperative respiratory risk, especially before lung resection. A chest X-ray shows anatomy but not function.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N5"
+  "qid": "G10-N5",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1240,7 +1447,10 @@
   "explanation": "Malignant hyperthermia is triggered by suxamethonium (succinylcholine) and the volatile agents in genetically susceptible patients (RYR1 mutation). Halothane is also a trigger, but succinylcholine is the classic single-drug answer; thiopentone, atropine and non-depolarising relaxants are safe.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N6"
+  "qid": "G10-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1258,7 +1468,10 @@
   "explanation": "The narrowest part of the child's airway is the cricoid ring, and cuff pressure on its mucosa causes oedema, ulceration and later subglottic/tracheal stenosis. Modern low-pressure cuffed tubes are increasingly used with careful cuff monitoring.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N7"
+  "qid": "G10-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1276,7 +1489,10 @@
   "explanation": "In children the cricoid ring is the narrowest point and forms a natural seal around an uncuffed tube, while a cuff risks mucosal ischaemia and subglottic stenosis.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N8"
+  "qid": "G10-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1294,7 +1510,10 @@
   "explanation": "A nasopharyngeal airway is tolerated by semiconscious and conscious patients because it does not stimulate the gag reflex. Oropharyngeal airways and LMAs provoke gagging and vomiting unless the patient is deeply obtunded.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N9"
+  "qid": "G10-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1312,7 +1531,10 @@
   "explanation": "Propofol is the standard IV induction agent: rapid onset, rapid clean recovery and antiemetic properties. Atracurium is a muscle relaxant and morphine an analgesic.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N10"
+  "qid": "G10-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1330,7 +1552,10 @@
   "explanation": "Propofol gives smooth rapid induction, suppresses airway reflexes and has a short recovery with less nausea, making it the agent of choice in a fit young adult. Nitrous oxide and halothane are inhalational agents and succinylcholine is a muscle relaxant, not an induction agent.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N11"
+  "qid": "G10-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1348,7 +1573,10 @@
   "explanation": "Minimum standard monitoring includes ECG, pulse oximetry and non-invasive blood pressure, with capnography added whenever an airway device is used. Of the options, B is the classic basic triad.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N12"
+  "qid": "G10-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1366,7 +1594,10 @@
   "explanation": "Sevoflurane is non-pungent, allows smooth inhalational induction and rapid recovery, and is the most widely used volatile agent. Halothane and chloroform are obsolete.",
   "key_note": "Bank marked C with * but highlighted D; correct is D because sevoflurane, not desflurane, is the most widely used volatile agent.",
   "_new": true,
-  "qid": "G10-N13"
+  "qid": "G10-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1385,7 +1616,10 @@
   "explanation": "Spinal (subarachnoid) block is the technique of choice for elective caesarean section: rapid dense block, minimal fetal drug exposure, avoids the difficult obstetric airway and lets the mother stay awake.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N14"
+  "qid": "G10-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1402,7 +1636,10 @@
   "explanation": "Spinal anaesthesia is given in the lumbar region (L3/4 or L4/5), below the termination of the cord at L1/L2 in adults, to avoid cord injury.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N15"
+  "qid": "G10-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1420,7 +1657,10 @@
   "explanation": "Hypotension is the commonest complication, but the most serious is cardiac arrest from a high or total spinal block with profound sympathectomy and bradycardia. A cholecystectomy needs a high block, increasing this risk.",
   "key_note": "Bank marked A with * but highlighted C; correct is A because the question asks for the most serious complication, while hypotension is the most common.",
   "_new": true,
-  "qid": "G10-N16"
+  "qid": "G10-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1438,7 +1678,10 @@
   "explanation": "Humeral surgery needs anaesthesia of the whole arm and shoulder region, provided by general anaesthesia (with or without a brachial plexus block). A Bier block needs an upper arm tourniquet, so it only covers the forearm and hand, and spinal anaesthesia covers the lower body only.",
   "key_note": "Bank marked A; correct is B because a Bier block requires a tourniquet on the upper arm and cannot anaesthetise the humerus.",
   "_new": true,
-  "qid": "G10-N17"
+  "qid": "G10-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1456,7 +1699,10 @@
   "explanation": "The maximum dose of plain lignocaine is about 3 mg/kg (some sources up to 4.5 mg/kg), rising to 7 mg/kg with adrenaline. The 3 to 5 mg/kg band contains the plain-drug limit.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N18"
+  "qid": "G10-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1474,7 +1720,10 @@
   "explanation": "Maximum dose of plain lignocaine is 3 mg/kg, so 3 x 60 = 180 mg (equal to 18 mL of 1% or 9 mL of 2% solution). With adrenaline the limit rises to 7 mg/kg (420 mg).",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N19"
+  "qid": "G10-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1491,7 +1740,10 @@
   "explanation": "1% = 10 mg/mL, 2% = 20 mg/mL. Prilocaine 40 mL of 1% = 400 mg, which is its accepted adult maximum (6 mg/kg). Lignocaine 40 mL of 2% = 800 mg (limit about 200 mg plain, 500 mg with adrenaline), bupivacaine 40 mL of 1% = 400 mg (limit about 150 mg) and ropivacaine 40 mL of 1% = 400 mg (limit about 225 mg) are all toxic.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N20"
+  "qid": "G10-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1509,7 +1761,10 @@
   "explanation": "Succinylcholine is a depolarising neuromuscular blocker used for rapid muscle relaxation to facilitate intubation, especially in rapid sequence induction.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N21"
+  "qid": "G10-N21",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1528,7 +1783,10 @@
   "explanation": "Adrenaline is traditionally avoided in end-artery areas (fingers, toes, penis, pinna, nose tip) because vasoconstriction may cause ischaemic necrosis. The scalp, in contrast, benefits from adrenaline to reduce bleeding.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N22"
+  "qid": "G10-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1546,7 +1804,10 @@
   "explanation": "Awake fibreoptic intubation is the gold standard for an anticipated difficult airway (short neck, large goitre, tracheal deviation), as the airway is secured under vision while spontaneous breathing is preserved.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N23"
+  "qid": "G10-N23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1564,7 +1825,10 @@
   "explanation": "A saddle block (low spinal with hyperbaric drug, patient sitting) anaesthetises the sacral segments supplying the perineum while sparing the legs and limiting haemodynamic effects.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N24"
+  "qid": "G10-N24",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1582,7 +1846,10 @@
   "explanation": "A digital ring block with plain local anaesthetic (no adrenaline) is the simplest option for toe amputation and avoids the systemic risks of GA or spinal in a diabetic. An ankle block is a valid alternative if infection extends to the base of the toe.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N25"
+  "qid": "G10-N25",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1600,7 +1867,10 @@
   "explanation": "A thoracic epidural infusion gives excellent continuous analgesia after thoraco-abdominal surgery, improves coughing and reduces pulmonary complications. A single-shot spinal wears off within hours.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N26"
+  "qid": "G10-N26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1617,7 +1887,11 @@
   "explanation": "In local exam convention, a middle-aged patient for elective surgery under GA gets a baseline blood sugar, chest X-ray and ECG. In current NICE guidance tests are tailored to ASA grade and surgical grade.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G10-N27"
+  "qid": "G10-N27",
+  "years": [
+   "2016",
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1635,7 +1909,10 @@
   "explanation": "Diabetes impairs wound healing and immunity (more infections) and is associated with macrovascular disease, so perioperative MI and stroke risks are increased.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N28"
+  "qid": "G10-N28",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1652,7 +1929,10 @@
   "explanation": "Consent must record the patient's identity, the diagnosis, the nature, benefits and risks of the procedure. It need not guarantee which individual surgeon will operate, only the responsible clinician or team.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G10-N29"
+  "qid": "G10-N29",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1670,7 +1950,10 @@
   "explanation": "Surgery and anaesthesia trigger ADH (vasopressin) release as part of the stress response, causing water retention and oliguria. Aldosterone is increased, not suppressed.",
   "key_note": "Bank marked B with * but highlighted A; correct is A because the stress response increases ADH and aldosterone, it does not suppress aldosterone.",
   "_new": true,
-  "qid": "G10-N30"
+  "qid": "G10-N30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1688,7 +1971,10 @@
   "explanation": "This is acute gastric dilatation with a vagal response; decompression with a nasogastric tube relieves distension and reverses the bradycardia and hypotension. Neostigmine would worsen bradycardia.",
   "key_note": "Bank marked E with * but highlighted A; correct is C because acute gastric dilatation is treated by nasogastric decompression.",
   "_new": true,
-  "qid": "G10-N31"
+  "qid": "G10-N31",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1706,7 +1992,10 @@
   "explanation": "Tachycardia, hypertension, pain and anaemia all upset myocardial oxygen supply/demand. Beta-blockers lower heart rate and oxygen demand and, if already taken, should be continued perioperatively.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N32"
+  "qid": "G10-N32",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1724,7 +2013,10 @@
   "explanation": "Diabetics should be first on the list to minimise fasting time and the risk of hypoglycaemia or ketosis. HbA1c reflects control over the previous 2 to 3 months, and diabetics have higher cardiac and wound risks.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N33"
+  "qid": "G10-N33",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1742,7 +2034,10 @@
   "explanation": "Pre-operative screening in local protocols relied on a negative RT-PCR (with a chest X-ray), since antibodies do not show current infection and rapid antigen tests are less sensitive.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N34"
+  "qid": "G10-N34",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1759,7 +2054,10 @@
   "explanation": "Sympathetic blockade causes vasodilatation, making hypotension the commonest complication of spinal anaesthesia. Post-dural puncture headache is less frequent with fine pencil-point needles, and infection is rare.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G10-N35"
+  "qid": "G10-N35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1777,7 +2075,10 @@
   "explanation": "Post-dural puncture headache from CSF leak is the classic characteristic complication: postural, worse sitting up, relieved lying flat. Hypotension is the commonest immediate effect but is not offered here.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N36"
+  "qid": "G10-N36",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1795,7 +2096,10 @@
   "explanation": "Re-infarction risk is about 30% within 3 months of MI, 15% at 3 to 6 months and 5% after 6 months, so elective surgery is deferred for at least 3 and ideally 6 months.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N37"
+  "qid": "G10-N37",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1813,7 +2117,10 @@
   "explanation": "Bier's block involves exsanguinating the limb, inflating a tourniquet and injecting local anaesthetic (prilocaine) intravenously. It is mostly used for forearm and hand surgery.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N38"
+  "qid": "G10-N38",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1831,7 +2138,11 @@
   "explanation": "A cuffed endotracheal tube secures the airway, allows controlled ventilation with relaxants and protects against aspiration, so it is standard for abdominal surgery. Cricothyroidotomy and tracheostomy are emergency or long-term surgical airways.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N39"
+  "qid": "G10-N39",
+  "years": [
+   "2014",
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1849,7 +2160,10 @@
   "explanation": "Most elective inguinal hernia repairs are done under general (or regional) anaesthesia. If hair removal is needed it should be done with clippers immediately before surgery, fasting is 6 hours for solids, and a chest X-ray is not needed in a healthy young adult.",
   "key_note": "Bank marked D with * but highlighted E; correct is E because hair removal should be done immediately before surgery with clippers, not 2 hours earlier.",
   "_new": true,
-  "qid": "G10-N40"
+  "qid": "G10-N40",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1867,7 +2181,11 @@
   "explanation": "Atropine is an antimuscarinic given as premedication or with neostigmine at reversal; it reduces salivary secretions, causing a dry mouth. Neostigmine does the opposite (increases secretions).",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N41"
+  "qid": "G10-N41",
+  "years": [
+   "2014",
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1885,7 +2203,10 @@
   "explanation": "An elderly chronic smoker undergoing GA needs a baseline chest X-ray to detect chronic lung disease, malignancy or infection. Formal lung function tests are reserved for symptomatic patients or thoracic and major upper abdominal risk assessment.",
   "key_note": "One copy marked X-ray chest with * but highlighted lung function test; correct is X-ray chest, which is the routine baseline test.",
   "_new": true,
-  "qid": "G10-N42"
+  "qid": "G10-N42",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1903,7 +2224,10 @@
   "explanation": "The LMA sits above the glottis and does not seal the trachea, so it gives no protection against aspiration of gastric contents. It is therefore avoided in patients with a full stomach.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N43"
+  "qid": "G10-N43",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1921,7 +2245,10 @@
   "explanation": "Bupivacaine binds cardiac sodium channels avidly and dissociates slowly, so intravascular injection causes refractory arrhythmias and cardiac arrest; it is never used for Bier's block. Methaemoglobinaemia is a feature of prilocaine.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N44"
+  "qid": "G10-N44",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1939,7 +2266,10 @@
   "explanation": "Atropine blocks vagal muscarinic effects on the SA node and is the first-line drug for intraoperative bradycardia.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N45"
+  "qid": "G10-N45",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1957,7 +2287,10 @@
   "explanation": "Atropine inhibits sweating and can cause hyperpyrexia, so it is avoided in febrile patients (particularly children). Other cautions are tachycardia and angle-closure glaucoma.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N46"
+  "qid": "G10-N46",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1975,7 +2308,10 @@
   "explanation": "Thiopentone is an ultrashort-acting barbiturate used for rapid IV induction; it has no analgesic or relaxant effect and accumulates if used for maintenance.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N47"
+  "qid": "G10-N47",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1993,7 +2329,10 @@
   "explanation": "The lateral (tonsillar or recovery) position with slight head-down tilt lets blood and secretions drain out of the mouth rather than being aspirated.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N48"
+  "qid": "G10-N48",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2011,7 +2350,10 @@
   "explanation": "Sensitivity test doses are given superficially (intradermally or subcutaneously) so a reaction is visible locally and absorption is slow. Strictly the intradermal route is used; subcutaneous is the closest option offered.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N49"
+  "qid": "G10-N49",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2029,7 +2371,10 @@
   "explanation": "Nitrous oxide cylinders are French blue. Oxygen cylinders are black with a white shoulder (white in newer coding), and medical air is grey with black and white shoulders.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N50"
+  "qid": "G10-N50",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2047,7 +2392,10 @@
   "explanation": "Medical oxygen cylinders have a white shoulder (black body in the older UK/Pakistani coding, all-white in the newer ISO coding). Blue is nitrous oxide.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N51"
+  "qid": "G10-N51",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2065,7 +2413,10 @@
   "explanation": "Thyroidectomy is performed supine with a sandbag under the shoulders, the neck extended and a 15 to 20 degree head-up tilt to reduce venous congestion and bleeding.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N52"
+  "qid": "G10-N52",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2083,7 +2434,10 @@
   "explanation": "The LMA is a supraglottic airway device used by anaesthetists for airway management during GA and as a rescue device in failed intubation.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N53"
+  "qid": "G10-N53",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2101,7 +2455,10 @@
   "explanation": "A lumbar epidural catheter gives continuous adjustable labour analgesia and can be topped up for operative delivery. A single-shot spinal is too short-lived for labour.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N54"
+  "qid": "G10-N54",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2118,7 +2475,10 @@
   "explanation": "In bipolar diathermy current passes only between the forceps tips, so it does not traverse the body or interfere with a pacemaker. Recent MI is a strong reason to defer elective surgery and liver disease delays drug metabolism.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N55"
+  "qid": "G10-N55",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2135,7 +2495,10 @@
   "explanation": "For major surgery, glucose is best controlled with a variable-rate IV infusion of short-acting insulin, even in type 2 diabetics. Insulin shifts potassium, so potassium derangements are more common, and glucose is monitored hourly.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N56"
+  "qid": "G10-N56",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2153,7 +2516,10 @@
   "explanation": "Barbiturates precipitate acute porphyria, volatile agents and suxamethonium trigger malignant hyperthermia, diabetes risks hypo/hyperglycaemia, and steroid use needs perioperative cover to prevent adrenal crisis.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N57"
+  "qid": "G10-N57",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2170,7 +2536,10 @@
   "explanation": "Obstructive jaundice predisposes to acute kidney injury (hepatorenal syndrome) through endotoxaemia and bile salt effects, so patients are well hydrated and given mannitol. Bleeding from vitamin K deficiency is also a risk, but is corrected preoperatively.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N58"
+  "qid": "G10-N58",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2187,7 +2556,10 @@
   "explanation": "Nitrous oxide is a good analgesic (Entonox) but a weak anaesthetic with a MAC of about 104%, so it cannot produce anaesthesia alone and is used as a carrier gas.",
   "key_note": "Bank keyed D ('analgesic and weak anaesthetic'); correct is A, the textbook statement that N2O is a strong analgesic but weak anaesthetic. Option D was a near-duplicate of A and has been replaced.",
   "_new": true,
-  "qid": "G10-N59"
+  "qid": "G10-N59",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2205,7 +2577,10 @@
   "explanation": "This is aspiration of gastric contents (Mendelson syndrome); the airway must be secured and the aspirate suctioned immediately. Steroids have no proven benefit.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N60"
+  "qid": "G10-N60",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2223,7 +2598,10 @@
   "explanation": "Aspirin impairs platelet function without changing the platelet count or coagulation factors, so bleeding time (a platelet function test) is prolonged while PT and APTT stay normal.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N61"
+  "qid": "G10-N61",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2240,7 +2618,10 @@
   "explanation": "After excluding light anaesthesia and pain, intraoperative hypertension is commonly treated with an IV vasodilator such as hydralazine. Exam keys use hydralazine; GTN and short-acting beta-blockers are alternatives in current practice.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N62"
+  "qid": "G10-N62",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2258,7 +2639,10 @@
   "explanation": "Analgesia for persistent pain should be given regularly by the clock rather than on demand, which allows pain to return before the next dose. The other options are recognised strategies.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G10-N63"
+  "qid": "G10-N63",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -2276,7 +2660,10 @@
   "explanation": "Difficult Airway Society guidelines recommend a second-generation supraglottic device (LMA) as the rescue after failed intubation. A surgical airway is reserved for a can't intubate, can't oxygenate situation.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N64"
+  "qid": "G10-N64",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2294,7 +2681,10 @@
   "explanation": "Abdominal ultrasound is a diagnostic test for abdominal disease and has no role in assessing fitness for anaesthesia.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N65"
+  "qid": "G10-N65",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -2312,7 +2702,10 @@
   "explanation": "Intra-abdominal collections such as a subphrenic abscess typically present around 7 to 10 days or later. Chest, urinary, wound and cannula infections all occur around days 3 to 5.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N66"
+  "qid": "G10-N66",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -2330,6 +2723,9 @@
   "explanation": "A blood count (haemoglobin) is the baseline investigation most consistently requested before general anaesthesia. Echocardiography, liver and renal tests and electrolytes are requested only when age, comorbidity or the planned surgery indicate them.",
   "key_note": "",
   "_new": true,
-  "qid": "G10-N67"
+  "qid": "G10-N67",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

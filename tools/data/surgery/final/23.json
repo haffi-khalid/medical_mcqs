@@ -18,7 +18,10 @@
   "explanation": "Escherichia coli, an ascending bowel commensal with fimbriae that adhere to uroepithelium, causes about 80% of community-acquired UTIs. Klebsiella, Proteus, Enterococcus and Staphylococcus saprophyticus are the next most common.",
   "key_note": "Merged with a chapter 22 variant asking the most common UTI pathogen (options E. coli, Klebsiella, Proteus, Staph aureus), keyed E. coli.",
   "figure": "",
-  "qid": "23-1"
+  "qid": "23-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -37,7 +40,10 @@
   "explanation": "Diagnosis of UTI rests on urine microscopy (pyuria, bacteria) and culture of a midstream sample, classically over 10^5 colony-forming units/mL. Culture also identifies the organism and its sensitivity, and imaging is used to look for complications or causes.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "23-2"
+  "qid": "23-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -56,7 +62,10 @@
   "explanation": "Recurrent UTI is defined as 2 or more infections in 6 months, or 3 or more in 12 months. Recurrent infection in a man, or with diabetes, needs investigation for an underlying cause such as outflow obstruction or stones.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "23-3"
+  "qid": "23-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -75,7 +84,10 @@
   "explanation": "Interstitial cystitis (bladder pain syndrome) causes chronic pelvic or bladder pain that worsens as the bladder fills and is relieved by voiding, with urgency and frequency and sterile urine. Overactive bladder causes urgency without pain, and bacterial cystitis is acute and culture-positive.",
   "key_note": "",
   "figure": "",
-  "qid": "23-4"
+  "qid": "23-4",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -94,7 +106,10 @@
   "explanation": "Leakage on coughing, sneezing or exercise (raised intra-abdominal pressure) without urgency is stress incontinence, due to urethral hypermobility or sphincter weakness, often after childbirth or menopause. Urge incontinence (overactive bladder) is leakage preceded by sudden urgency.",
   "key_note": "",
   "figure": "",
-  "qid": "23-5"
+  "qid": "23-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -113,7 +128,10 @@
   "explanation": "Lower abdominal pain with distension, no desire to void (urine is draining into the peritoneal cavity) and shock suggest intraperitoneal bladder rupture, which needs laparotomy and repair. Extraperitoneal rupture is commoner with pelvic fractures, but it causes suprapubic pain with an urge to void and is managed by catheter drainage.",
   "key_note": "Extraperitoneal rupture is more often associated with pelvic fracture, but the distension and absent urge to void in this stem point to intraperitoneal rupture, as keyed.",
   "figure": "",
-  "qid": "23-6"
+  "qid": "23-6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -131,7 +149,11 @@
   "explanation": "Transitional cell (urothelial) carcinoma accounts for over 90% of bladder cancers worldwide, including Pakistan. Squamous cell carcinoma is commoner only where schistosomiasis is endemic (for example Egypt) or with chronic irritation from stones or catheters, and adenocarcinoma is rare (urachal).",
   "key_note": "The paper marked C (squamous cell carcinoma); correct is A: transitional cell carcinoma is by far the commonest bladder malignancy.",
   "figure": "",
-  "qid": "23-7"
+  "qid": "23-7",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -152,7 +174,10 @@
   "explanation": "Smoking and occupational exposure in the leather, dye and rubber industries (aromatic amines) are the main risk factors for transitional cell carcinoma of the bladder, which presents with painless haematuria and anaemia. SCC is linked to schistosomiasis and chronic irritation rather than these exposures.",
   "key_note": "",
   "figure": "",
-  "qid": "23-8"
+  "qid": "23-8",
+  "years": [
+   "2014"
+  ]
  },
  {
   "cids": [
@@ -171,7 +196,10 @@
   "explanation": "Aromatic amines (2-naphthylamine, benzidine) used in dye, rubber and leather industries are classic occupational bladder carcinogens, with a latency of up to 20 years. Arsenic in drinking water is a recognised but less relevant risk in a dye worker.",
   "key_note": "One copy of this paper had A (arsenic in drinking water) circled; correct is C, as the dye factory history points to aromatic amines.",
   "figure": "",
-  "qid": "23-9"
+  "qid": "23-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -190,7 +218,10 @@
   "explanation": "Visible haematuria in a smoker over 40 requires full haematuria workup: CT urography to image the upper tracts and cystoscopy to inspect the bladder, since urothelial cancer can arise anywhere along the tract. Ultrasound alone may miss small bladder and upper tract tumours.",
   "key_note": "",
   "figure": "",
-  "qid": "23-10"
+  "qid": "23-10",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -210,7 +241,10 @@
   "explanation": "A bladder mass on ultrasound in a smoker with painless haematuria must be assessed by cystoscopy (then TURBT for histology and depth of invasion). Urine culture, PSA and non-contrast CT do not diagnose bladder tumours.",
   "key_note": "",
   "figure": "",
-  "qid": "23-11"
+  "qid": "23-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -229,7 +263,10 @@
   "explanation": "Haematuria that persists after a UTI has been treated must be investigated as non-infective haematuria, with cystoscopy and upper tract imaging, to exclude malignancy or stones. Cytology alone is insensitive for low-grade tumours.",
   "key_note": "",
   "figure": "",
-  "qid": "23-12"
+  "qid": "23-12",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -248,7 +285,10 @@
   "explanation": "The ureteric orifices open at the lateral angles of the trigone, so a trigonal tumour invading deeply readily obstructs the intramural ureters, causing hydronephrosis, a poor prognostic sign. The prostate and rectum are involved only by more extensive spread.",
   "key_note": "",
   "figure": "",
-  "qid": "23-13"
+  "qid": "23-13",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -266,7 +306,10 @@
   "explanation": "Beta-naphthylamine, benzidine and other aromatic amines used in the dye, rubber and leather industries are excreted in urine and cause urothelial (transitional cell) carcinoma of the bladder.",
   "key_note": "",
   "_new": true,
-  "qid": "23-N1"
+  "qid": "23-N1",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -284,7 +327,10 @@
   "explanation": "Smoking, aniline dyes/aromatic amines, cyclophosphamide and schistosomiasis are established risk factors (schistosomiasis and chronic bladder stones mainly for squamous carcinoma). Renal stones are not a recognised risk factor for bladder cancer.",
   "key_note": "Bank marked B; correct is D because schistosomiasis is a well-known cause of bladder (squamous) carcinoma, whereas renal stones are not.",
   "_new": true,
-  "qid": "23-N2"
+  "qid": "23-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -303,7 +349,10 @@
   "explanation": "Painless haematuria with irritative/obstructive bladder symptoms in an elderly smoker with petrochemical (aromatic amine) exposure and a normal prostate points to urothelial carcinoma of the bladder. Anaemia and weight loss reflect blood loss and advanced disease.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "23-N3"
+  "qid": "23-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -321,7 +370,10 @@
   "explanation": "Painless visible haematuria in an older patient is bladder cancer until proven otherwise and needs cystoscopy and upper tract imaging. Stones and infection usually cause pain or dysuria.",
   "key_note": "",
   "_new": true,
-  "qid": "23-N4"
+  "qid": "23-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -338,7 +390,10 @@
   "explanation": "Non-muscle-invasive (superficial) bladder cancer comprises Ta, T1 and Tis (carcinoma in situ); T2 and above invade detrusor muscle and M1 means distant metastasis. Of the options given, only Tis is superficial, although a papillary 3 x 4 cm tumour would usually be Ta or T1.",
   "key_note": "",
   "_new": true,
-  "qid": "23-N5"
+  "qid": "23-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -356,7 +411,10 @@
   "explanation": "Chronic irritation by stones, long-term catheters or schistosomiasis causes squamous metaplasia of the urothelium, which can progress to squamous cell carcinoma.",
   "key_note": "",
   "_new": true,
-  "qid": "23-N6"
+  "qid": "23-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -373,7 +431,10 @@
   "explanation": "Suprapubic cystostomy diverts urine without risking conversion of a partial urethral tear into a complete one; definitive repair is done later. Blind urethral catheterisation is avoided when urethral injury is suspected.",
   "key_note": "",
   "_new": true,
-  "qid": "23-N7"
+  "qid": "23-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -391,6 +452,9 @@
   "explanation": "Bladder exstrophy affects roughly 1 in 30,000-50,000 births with a male to female ratio of about 2:1, and results from abnormal overdevelopment and premature rupture of the cloacal membrane, leaving the posterior bladder wall exposed on the lower abdomen. Option E contradicts option D and is the false statement.",
   "key_note": "Bank key gave C; correct is E because premature rupture of the cloacal membrane is the accepted embryological mechanism, whereas exstrophy is commoner in males, not females.",
   "_new": true,
-  "qid": "23-N8"
+  "qid": "23-N8",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

@@ -16,7 +16,10 @@
   "explanation": "The ebb phase starts immediately after injury and lasts about 24-48 hours: reduced metabolic rate, cardiac output and temperature (hypometabolism). It is followed by the catabolic flow phase.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-1"
+  "qid": "G4-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "The flow (hypermetabolic) phase has raised metabolic rate, cardiac output, temperature, leucocytosis, oxygen consumption, tissue oedema and catabolism. Decreased temperature belongs to the ebb phase.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-2"
+  "qid": "G4-2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -55,7 +61,10 @@
   "explanation": "Aldosterone and ADH released after injury cause sodium and water retention, which is the classic response. Potassium is actually lost in excess (urinary K+ rises from aldosterone and cell breakdown), so retention of potassium is wrong.",
   "key_note": "One paper's option set had hyperthermia, hyponatraemia and hypochloraemia as distractors; both papers marked retention of sodium. Loss of potassium (D) is also a true feature, but A is the classic intended answer.",
   "figure": "",
-  "qid": "G4-3"
+  "qid": "G4-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -74,7 +83,10 @@
   "explanation": "Bailey & Love lists the avoidable factors as continuing haemorrhage, hypothermia, tissue oedema, tissue underperfusion, starvation and immobility. It is hypothermia, not hyperthermia, that worsens the response, which is why patients are kept warm.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-4"
+  "qid": "G4-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -93,7 +105,10 @@
   "explanation": "Resting energy expenditure rises by about 10% after elective surgery, 20-30% after multiple fractures and around 40% (range 30-60%) in severe sepsis. Major burns can double it.",
   "key_note": "Paper key D accepted; textbook figures for sepsis vary (about 30-60%), so learn about 40% as the conventional answer.",
   "figure": "",
-  "qid": "G4-5"
+  "qid": "G4-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -112,7 +127,10 @@
   "explanation": "Liver glycogen lasts about 24 hours, after which gluconeogenesis from protein begins and fat becomes the main fuel. In prolonged starvation ketone adaptation spares protein. Insulin and energy expenditure fall in starvation, and most glycogen is in muscle.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-6"
+  "qid": "G4-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -131,7 +149,10 @@
   "explanation": "Energy requirement is roughly 25-30 kcal/kg/day: 60 x 25 = 1500 and 60 x 30 = 1800 kcal/day (Harris-Benedict gives about 1500 kcal for a young 60 kg man). 1800 kcal is the conventional answer.",
   "key_note": "Paper key C accepted; strictly, basal expenditure (about 25 kcal/kg = 1500 kcal) lies between C and D, and 1800 kcal reflects the 30 kcal/kg rule.",
   "figure": "",
-  "qid": "G4-7"
+  "qid": "G4-7",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -150,7 +171,10 @@
   "explanation": "MUST (Malnutrition Universal Screening Tool) combines BMI, unintentional weight loss and acute illness effect to screen for malnutrition. APACHE grades ICU severity, Ranson and Glasgow grade pancreatitis, and Alvarado scores appendicitis.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-8"
+  "qid": "G4-8",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -169,7 +193,10 @@
   "explanation": "Anthropometric measures include triceps skinfold thickness (fat stores), mid-arm muscle circumference (protein stores), BMI and weight loss. Hand grip strength is the functional test.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-9"
+  "qid": "G4-9",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -188,7 +215,10 @@
   "explanation": "Normal BMI is 18.5-24.9 kg/m2, overweight 25-29.9 and obese 30 or more. A 70 kg man of average height (about 1.75 m) has a BMI of about 70/3.06 = 22.9.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-10"
+  "qid": "G4-10",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -207,7 +237,10 @@
   "explanation": "BMI is weight (kg) divided by height squared (m2), with no correction for gender. A BMI below 15 indicates severe malnutrition and is associated with markedly increased hospital mortality, while obesity increases postoperative complications.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-11"
+  "qid": "G4-11",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -226,7 +259,12 @@
   "explanation": "Vitamins A, D, E and K are fat soluble (malabsorbed in obstructive jaundice and steatorrhoea). Vitamin C and the B group are water soluble.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G4-12"
+  "qid": "G4-12",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -245,7 +283,10 @@
   "explanation": "If the gut works, use it: early enteral feeding via a nasogastric tube is preferred in head injury since it cannot be given orally safely with GCS 7. PEG is reserved for long-term feeding beyond about 4 weeks.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-13"
+  "qid": "G4-13",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -265,7 +306,11 @@
   "explanation": "With an obstructing oesophageal tumour, a feeding jejunostomy gives reliable enteral nutrition and leaves the stomach untouched for use as the conduit at oesophagectomy. A nasogastric tube may not pass the stricture and is poorly tolerated for weeks.",
   "key_note": "The compiled key gave C (nasogastric feeding); the paper's D (feeding jejunostomy) is preferred with marked dysphagia before oesophagectomy, although NG feeding is acceptable if a fine-bore tube can be passed.",
   "figure": "",
-  "qid": "G4-14"
+  "qid": "G4-14",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -283,7 +328,10 @@
   "explanation": "Hyperosmolar feed delivered straight into the jejunum (no gastric reservoir) commonly causes diarrhoea and cramps, managed by slowing the rate or diluting the feed. Tube blockage and displacement are less frequent.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G4-15"
+  "qid": "G4-15",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -296,7 +344,10 @@
   "explanation": "When unsafe swallowing is expected to last more than about 4 weeks, percutaneous endoscopic gastrostomy (PEG) is preferred to a nasogastric tube. It is better tolerated, less often dislodged and gives better nutritional outcomes.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G4-16"
+  "qid": "G4-16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -315,7 +366,11 @@
   "explanation": "Parenteral means bypassing the gut, so it is given intravenously. Hypertonic TPN needs a central venous line (or PICC) because it causes peripheral thrombophlebitis. NG, gastrostomy and jejunostomy are enteral routes.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-17"
+  "qid": "G4-17",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -334,7 +389,13 @@
   "explanation": "The femoral route has the highest rates of catheter infection and thrombosis and hinders mobility, so it is avoided for long-term TPN. Subclavian tunnelled lines or PICCs via the basilic vein are preferred.",
   "key_note": "",
   "figure": "",
-  "qid": "G4-18"
+  "qid": "G4-18",
+  "years": [
+   "2017",
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -353,7 +414,10 @@
   "explanation": "Mechanical complications of central venous line insertion include pneumothorax (especially subclavian), arterial puncture, haemothorax, air embolism and malposition. Cramps, bloating and diarrhoea are complications of enteral feeding.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G4-19"
+  "qid": "G4-19",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -371,7 +435,10 @@
   "explanation": "An average adult needs about 25-35 kcal/kg/day (about 2000-2500 kcal) and 0.2-0.3 g nitrogen/kg (about 9-14 g nitrogen, not 30 g). TPN carries line sepsis, metabolic and hepatic complications, and enteral feeding is preferred whenever the gut works.",
   "key_note": "Not marked in the source paper; A is the best answer, though modern targets are often nearer 25-30 kcal/kg (about 2000 kcal).",
   "figure": "",
-  "qid": "G4-20"
+  "qid": "G4-20",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -390,7 +457,10 @@
   "explanation": "Protein is about 16% nitrogen, so 1 g of nitrogen corresponds to 100/16 = 6.25 g of protein.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N1"
+  "qid": "G4-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -408,7 +478,10 @@
   "explanation": "Insulin release on refeeding drives phosphate, magnesium and potassium into cells, causing hypophosphataemia (the hallmark), hypomagnesaemia and hypokalaemia; thiamine is also depleted. Sodium is retained rather than lost, so E is wrong.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N2"
+  "qid": "G4-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -426,7 +499,10 @@
   "explanation": "A low-output distal fistula allows enteral feeding; an elemental, low-residue diet is absorbed proximally, reduces fistula output and also helps Crohn's disease. TPN is reserved for high-output or proximal fistulas.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N3"
+  "qid": "G4-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -444,7 +520,10 @@
   "explanation": "Short-term (less than about 4 weeks) enteral support with a functioning gut is best given by nasogastric tube; gastrostomy or jejunostomy is for longer-term feeding and TPN is used only when the gut cannot be used.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N4"
+  "qid": "G4-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -462,7 +541,10 @@
   "explanation": "His gut works and support is needed only for days, so nasogastric enteral feeding is appropriate; a surgical gastrostomy is unnecessary for short-term feeding.",
   "key_note": "Bank starred A and C and highlighted all options; correct is C because short-term feeding in a ventilated patient with a functioning gut is via nasogastric tube.",
   "_new": true,
-  "qid": "G4-N5"
+  "qid": "G4-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -480,7 +562,10 @@
   "explanation": "Liver glycogen is mobilised first and is exhausted within about 24 hours. Muscle glycogen cannot release free glucose into the blood as muscle lacks glucose-6-phosphatase.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N6"
+  "qid": "G4-N6",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -498,7 +583,10 @@
   "explanation": "In prolonged starvation fat becomes the main fuel (fatty acids and ketone bodies, which the brain adapts to use), sparing muscle protein.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N7"
+  "qid": "G4-N7",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -516,7 +604,10 @@
   "explanation": "ADH, aldosterone, cortisol and catecholamine release cause salt and water retention after injury; sweating due to fever is an incidental loss, not part of the neuroendocrine response.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N8"
+  "qid": "G4-N8",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -533,7 +624,10 @@
   "explanation": "Feeding must be delivered distal to the obstruction, so a feeding jejunostomy is used; gastrostomy, PEG or NG feeding deliver food into the obstructed stomach.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N9"
+  "qid": "G4-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -551,7 +645,10 @@
   "explanation": "Nutritional support (enteral if possible, otherwise parenteral) is indicated if inadequate intake is expected for more than 5 to 7 days, sooner in already malnourished patients.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N10"
+  "qid": "G4-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -568,7 +665,10 @@
   "explanation": "A high-output small bowel fistula loses most enteral feed, so TPN with bowel rest is used to reduce output and correct deficits.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N11"
+  "qid": "G4-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -586,7 +686,10 @@
   "explanation": "Diarrhoea is the commonest complication of enteral feeding. Enteral feeding is preferred over parenteral, is effective long term (e.g. PEG), and dehydration with prerenal uraemia ('tube-feeding syndrome') is uncommon, not frequent.",
   "key_note": "One bank copy (without the diarrhoea option) underlined 'often results in uraemia and dehydration'; correct is C, diarrhoea, because uraemia and dehydration are uncommon complications of hyperosmolar feeds.",
   "_new": true,
-  "qid": "G4-N12"
+  "qid": "G4-N12",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -604,7 +707,10 @@
   "explanation": "Most stable patients need about 25 kcal/kg/day (range 20 to 30), with higher requirements only in hypermetabolic states such as major burns.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N13"
+  "qid": "G4-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -622,7 +728,10 @@
   "explanation": "A BMI below 18.5 kg/m2 defines underweight/malnutrition; 18.5 to 24.9 is normal.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N14"
+  "qid": "G4-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -639,7 +748,10 @@
   "explanation": "Fasting lowers blood glucose, which suppresses insulin and raises glucagon to drive glycogenolysis and gluconeogenesis.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N15"
+  "qid": "G4-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -656,7 +768,10 @@
   "explanation": "Sepsis and injury cause a catabolic state: raised metabolic rate, lipolysis and muscle protein breakdown for gluconeogenesis. Anabolism occurs only in the later recovery phase. (A fifth option, 'decreased metabolic rate', was removed because it was also incorrect.)",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N16"
+  "qid": "G4-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -674,7 +789,10 @@
   "explanation": "TPN must supply nitrogen as amino acids (albumin is not a nutritional protein source) plus adequate calories: 60 g amino acids (about 1 g/kg) and 500 g dextrose (about 2000 kcal) via a central line, as concentrated dextrose is too hyperosmolar for a peripheral vein. Option C gives far too few calories.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N17"
+  "qid": "G4-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -691,7 +809,10 @@
   "explanation": "A comatose head-injured patient has a functioning gut and is fed enterally (nasogastric). Short bowel, high-output fistula and severe pancreatitis may need TPN.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N18"
+  "qid": "G4-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -709,7 +830,10 @@
   "explanation": "Septic shock with oliguric acute kidney injury, acidosis and tissue breakdown causes hyperkalaemia. The stress response retains sodium and water, reduces renal perfusion, raises cortisol and causes hyperglycaemia.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N19"
+  "qid": "G4-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -727,7 +851,10 @@
   "explanation": "Clinically obvious wasting with prominent tendons and bony prominences indicates loss of more than 30% of body protein stores, a level associated with impaired organ function.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N20"
+  "qid": "G4-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -745,7 +872,10 @@
   "explanation": "Major burns (over about 50% TBSA) roughly double resting energy expenditure, the largest increase of any injury: 1800 x 2 = 3600 kcal/day.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N21"
+  "qid": "G4-N21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -763,7 +893,10 @@
   "explanation": "Small bowel motility and absorption recover within hours of surgery (unlike the stomach and colon), so jejunostomy feeding can start early, within about 6 hours, at a low rate.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N22"
+  "qid": "G4-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -779,7 +912,10 @@
   "explanation": "Hyperglycaemia from the dextrose load is the commonest metabolic complication of TPN. Hypophosphataemia is typical of refeeding and fatty liver is a later complication.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N23"
+  "qid": "G4-N23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -797,7 +933,10 @@
   "explanation": "SIRS and MODS are driven by an excessive release of pro-inflammatory cytokines (TNF-alpha, IL-1, IL-6) causing endothelial injury and organ dysfunction.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N24"
+  "qid": "G4-N24",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -814,7 +953,10 @@
   "explanation": "Refeeding syndrome follows aggressive reintroduction of nutrition after starvation: insulin drives phosphate, potassium and magnesium into cells, causing hypophosphataemia. It can occur with oral, enteral or parenteral feeding.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N25"
+  "qid": "G4-N25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -831,6 +973,9 @@
   "explanation": "TPN should supply a balanced mix of carbohydrate, lipid and amino acids with electrolytes and micronutrients. Enteral feeding is preferred whenever the gut works, TPN is considered after 5-7 days of inadequate intake, and dilute formulations can be given peripherally for short periods.",
   "key_note": "",
   "_new": true,
-  "qid": "G4-N26"
+  "qid": "G4-N26",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

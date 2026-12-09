@@ -16,7 +16,10 @@
   "explanation": "The most important (stochastic) risk of ionising radiation is induction of malignancy, which has no threshold dose and is why exposure is kept as low as reasonably achievable. Cataract, alopecia, skin reactions and diarrhoea are deterministic effects that need a threshold dose.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-1"
+  "qid": "G11-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "The average speed of sound in soft tissue is taken as 1540 m/s, and ultrasound machines use this value to convert echo return time into depth.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-2"
+  "qid": "G11-2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,12 @@
   "explanation": "Ultrasound is cheap, portable, radiation-free and very sensitive for liver lesions, gallstones and duct dilatation, renal masses and hydronephrosis, and pelvic (uterine) pathology, so it is first line for all of these.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G11-3"
+  "qid": "G11-3",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -73,7 +84,10 @@
   "explanation": "A normal gallbladder wall is under 3 mm thick, so a 2 mm wall is normal and not a sign of inflammation. Sonographic features of acute cholecystitis are gallstones (often impacted in the neck), wall thickening over 3 mm, distension, pericholecystic fluid and a positive sonographic Murphy's sign.",
   "key_note": "Paper key marked E (gallstones); correct is C: gallstones are present in about 90% of acute cholecystitis, whereas a 2 mm wall is normal.",
   "figure": "",
-  "qid": "G11-4"
+  "qid": "G11-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -92,7 +106,10 @@
   "explanation": "Ultrasound features suggesting perforation are asymmetric wall thickening with loss of the echogenic submucosal layer, periappendiceal or loculated pelvic fluid collections and an extraluminal appendicolith. Fluid distending the lumen and an appendicolith are features of (non-perforated) obstructed appendicitis.",
   "key_note": "Paper key marked D (fluid within the lumen); correct is C: a fluid-filled distended lumen indicates an obstructed, still intact appendix, whereas asymmetric thickening indicates perforation.",
   "figure": "",
-  "qid": "G11-5"
+  "qid": "G11-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -111,7 +128,10 @@
   "explanation": "A chest X-ray is the first-line, cheap and widely available investigation for suspected pulmonary tuberculosis or other lung infection, followed by sputum smear, GeneXpert and culture; CT is reserved for problem solving.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-6"
+  "qid": "G11-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -130,7 +150,10 @@
   "explanation": "An erect PA chest film gives the most accurate assessment of mediastinal width and contour; the supine AP film used in trauma magnifies and widens the mediastinum, giving false positives. In practice a widened mediastinum on a trauma film is followed by CT angiography.",
   "key_note": "The compiled key gives B (lateral chest); the paper key A is retained: the PA view is the standard for assessing mediastinal width, with the lateral view only complementary.",
   "figure": "",
-  "qid": "G11-7"
+  "qid": "G11-7",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -149,7 +172,10 @@
   "explanation": "Iodinated contrast can cause contrast-induced nephropathy, so renal insufficiency is the main (relative) contraindication; check creatinine/eGFR, hydrate and consider non-contrast imaging. Previous contrast allergy is the other important contraindication.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-8"
+  "qid": "G11-8",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -168,7 +194,10 @@
   "explanation": "MRI gives excellent soft tissue contrast resolution using magnetic fields and radiofrequency pulses, with no ionising radiation. It is expensive, less available, unsuitable for claustrophobic or uncooperative patients, and ferromagnetic implants are hazardous and cause artefact.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G11-9"
+  "qid": "G11-9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -187,7 +216,10 @@
   "explanation": "Plastic braces contain no ferromagnetic material and are not a contraindication to MRI (fixed titanium dental implants are also generally MRI-safe; removable dentures are simply taken out). Pacemakers and metal fragments (especially intraocular) are contraindications, and claustrophobia is a relative contraindication that may need sedation or an open scanner.",
   "key_note": "Paper key marked C (claustrophobia); correct is E: claustrophobia is a relative contraindication, whereas plastic braces are not a contraindication at all.",
   "figure": "",
-  "qid": "G11-10"
+  "qid": "G11-10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -206,7 +238,10 @@
   "explanation": "Barium sulphate is the standard contrast for a double contrast barium enema to visualise the colonic mucosa. Water-soluble contrast (Gastrografin) is used instead only when perforation or leak is suspected, because barium in the peritoneum causes severe peritonitis.",
   "key_note": "One solved copy marked B (Gastrografin), with a note of low confidence; correct is C: barium is the contrast for routine colonic imaging.",
   "figure": "",
-  "qid": "G11-11"
+  "qid": "G11-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -225,7 +260,10 @@
   "explanation": "Colonoscopy has replaced barium enema as first-line colonic investigation mainly because it allows direct visualisation, biopsy for tissue diagnosis and therapeutic polypectomy; barium enema is purely diagnostic and misses small lesions.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G11-12"
+  "qid": "G11-12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -244,7 +282,10 @@
   "explanation": "Upper GI endoscopy is indicated for reflux symptoms not responding to treatment, peptic ulcer disease, dysphagia and dyspepsia/upper abdominal pain (especially with alarm features), as well as upper GI bleeding.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-13"
+  "qid": "G11-13",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -263,7 +304,10 @@
   "explanation": "A standard gastroscope (OGD) routinely examines the oesophagus, stomach and duodenum to the second part (D2); seeing beyond the ligament of Treitz needs enteroscopy or capsule endoscopy.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-14"
+  "qid": "G11-14",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -282,7 +326,10 @@
   "explanation": "The glass fibre bundles of a fibreoptic endoscope are fragile and break with bending and handling, producing black dots in the image; this is a major reason video (chip-tip) endoscopes have replaced them.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-15"
+  "qid": "G11-15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -301,7 +348,10 @@
   "explanation": "After a difficult oesophagoscopy, neck pain with cervical surgical emphysema (crepitus) is an early sign of cervical oesophageal perforation; confirm with a water-soluble contrast swallow or CT. Hypotension and hypoxia are late signs of established mediastinitis and sepsis.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-16"
+  "qid": "G11-16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -320,7 +370,10 @@
   "explanation": "Coaptive coagulation (heater probe or bipolar probe pressed firmly on the vessel before applying heat) reliably seals arteries up to about 2 mm in diameter, which covers most visible vessels in ulcer bases.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-17"
+  "qid": "G11-17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -339,7 +392,10 @@
   "explanation": "NOTES (natural orifice transluminal endoscopic surgery) reaches the peritoneal cavity through a natural orifice: transvaginal (most used clinically, e.g. cholecystectomy), transgastric via the mouth, transrectal or transvesical. The umbilicus is not a natural orifice; umbilical access is single-incision laparoscopic surgery.",
   "key_note": "Paper key marked A (umbilicus); correct is D: the umbilicus is used for single-incision laparoscopy, not NOTES, and transvaginal is the commonest NOTES route.",
   "figure": "",
-  "qid": "G11-18"
+  "qid": "G11-18",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -358,7 +414,10 @@
   "explanation": "CO2 is used for pneumoperitoneum because it is cheap, readily available, non-combustible and highly soluble (rapidly absorbed), so the risk of gas embolism is low. Its absorption, however, causes hypercarbia and respiratory acidosis, and the raised pressure affects ventilation and venous return, so its physiological consequences are not negligible.",
   "key_note": "Paper key marked D (low risk of gas embolism); correct is C: CO2 does have a low embolism risk because of its solubility, but it has definite physiological effects (hypercarbia, acidosis).",
   "figure": "",
-  "qid": "G11-19"
+  "qid": "G11-19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -377,7 +436,10 @@
   "explanation": "The only absolute contraindication to advanced laparoscopy is inability to tolerate general anaesthesia (and the pneumoperitoneum). Pregnancy, morbid obesity, previous laparotomy and cirrhosis are relative contraindications that call for modified technique.",
   "key_note": "Paper key marked D (previous laparotomy); correct is C: previous surgery is only a relative contraindication, managed by open (Hasson) entry away from scars.",
   "figure": "",
-  "qid": "G11-20"
+  "qid": "G11-20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -396,7 +458,10 @@
   "explanation": "Pneumoperitoneum pushes the diaphragm up, raising airway pressure, intrathoracic pressure and filling pressures (CVP, PCWP), while lung volumes fall: vital capacity and FRC decrease and diaphragmatic excursion is reduced.",
   "key_note": "Paper key marked B (PCWP); correct is C: PCWP rises with pneumoperitoneum; note the question is flawed as diaphragmatic excursion (D) also does not increase.",
   "figure": "",
-  "qid": "G11-21"
+  "qid": "G11-21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -415,7 +480,10 @@
   "explanation": "Pure cut uses a continuous low-voltage waveform that heats cells so fast that intracellular water boils and the cells vaporise, cutting with little coagulation. Coagulation (fulguration) uses an interrupted high-voltage waveform; desiccation is contact coagulation.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-22"
+  "qid": "G11-22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -434,7 +502,10 @@
   "explanation": "In monopolar electrosurgery current passes from the small active electrode (the instrument) through the patient to the large dispersive electrode, which is the patient return (grounding) pad. Bipolar has both electrodes in the instrument jaws.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-23"
+  "qid": "G11-23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -453,7 +524,10 @@
   "explanation": "Both monopolar and bipolar electrosurgery use high-frequency (radiofrequency, about 300 kHz to 3 MHz) alternating current from an electrosurgical unit; the high frequency avoids nerve and muscle stimulation. They differ only in the current path.",
   "key_note": "Paper key marked C (bipolar AC, monopolar DC); correct is B: both use high-frequency AC, and direct current is not used in electrosurgery.",
   "figure": "",
-  "qid": "G11-24"
+  "qid": "G11-24",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -472,7 +546,10 @@
   "explanation": "Ultrasonic devices (harmonic scalpel) cut and coagulate by mechanical vibration at about 55 kHz, with no electrical current passing through the patient, so they do not cause electromagnetic interference with pacemakers. Bipolar causes less interference than monopolar but still some.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-25"
+  "qid": "G11-25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -491,7 +568,11 @@
   "explanation": "The Foley catheter is a self-retaining (balloon) catheter designed for urethral drainage of the bladder. Arterial clots are removed with a Fogarty balloon catheter.",
   "key_note": "",
   "figure": "",
-  "qid": "G11-26"
+  "qid": "G11-26",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -509,7 +590,10 @@
   "explanation": "Minimal access surgery reduces wound size, giving less pain, better cosmesis, fewer wound complications and faster recovery. Loss of tactile feedback and higher equipment cost are disadvantages, and CO2 (not methane) is used.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N1"
+  "qid": "G11-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -527,7 +611,10 @@
   "explanation": "Lead is dense with a high atomic number, so it efficiently attenuates X-rays; it lines X-ray room walls, doors and protective aprons.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N2"
+  "qid": "G11-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -545,7 +632,10 @@
   "explanation": "A barium meal outlines the stomach and duodenum. A swallow images the oesophagus, a follow-through the small bowel and an enema the colon.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N3"
+  "qid": "G11-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -563,7 +653,10 @@
   "explanation": "A barium follow-through images the small bowel mucosa, the area not reached by gastroscopy or colonoscopy. In modern practice capsule endoscopy or CT/MR enterography is often preferred, but neither is offered as such here.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N4"
+  "qid": "G11-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -581,7 +674,10 @@
   "explanation": "The strong magnetic field can dislodge or malfunction a conventional cardiac pacemaker, so it is a classic contraindication (MRI-conditional devices excepted).",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N5"
+  "qid": "G11-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -599,7 +695,10 @@
   "explanation": "Iodinated contrast is nephrotoxic and a failing kidney cannot concentrate it, giving poor images and risking contrast-induced nephropathy. Haematuria is an indication for IVU, not a contraindication.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N6"
+  "qid": "G11-N6",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -617,7 +716,10 @@
   "explanation": "CO2 is cheap, non-flammable and highly soluble, so it is rapidly absorbed and the risk of gas embolism is low. Oxygen and hydrogen support combustion and are unsafe with diathermy.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N7"
+  "qid": "G11-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -634,7 +736,11 @@
   "explanation": "Plain radiographs (erect chest and abdomen) are quick, cheap first-line tests showing free gas, obstruction or calcification. Barium is contraindicated if perforation is possible, and CT follows when needed.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G11-N8"
+  "qid": "G11-N8",
+  "years": [
+   "2016",
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -652,7 +758,10 @@
   "explanation": "A standard gastroscope has a working length of about 100 to 110 cm, enough to reach the second part of the duodenum. Colonoscopes are longer (about 130 to 170 cm).",
   "key_note": "One copy not marked; the other marked E (120 cm); correct is D because a standard gastroscope is about 100 cm long, while 120 cm or more is colonoscope territory.",
   "_new": true,
-  "qid": "G11-N9"
+  "qid": "G11-N9",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -670,7 +779,12 @@
   "explanation": "A standard gastroscope reaches only the second part of the duodenum, so jejunal perforation does not occur. Oesophageal (commonest), gastric and duodenal perforations are recognised, and CBD injury can occur with ERCP.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N10"
+  "qid": "G11-N10",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -688,7 +802,10 @@
   "explanation": "Self-expanding metallic stents are deployed endoscopically or radiologically to palliate malignant obstruction of the oesophagus, colon, duodenum or bile duct.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N11"
+  "qid": "G11-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -706,7 +823,11 @@
   "explanation": "A PA chest film delivers about 0.02 mSv while a lumbar spine series delivers about 1 to 1.5 mSv, roughly 50 to 65 chest X-ray equivalents, so it is more than twenty-five times the chest dose.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N12"
+  "qid": "G11-N12",
+  "years": [
+   "2014",
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -724,7 +845,10 @@
   "explanation": "The Fogarty balloon catheter is passed beyond an arterial embolus, inflated and withdrawn to extract the clot (embolectomy). A Foley catheter drains the bladder.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N13"
+  "qid": "G11-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -742,7 +866,10 @@
   "explanation": "The duodenoscope must reach the ampulla in the second part of the duodenum; an obstructing duodenal lesion prevents access. Obstruction distal to the ampulla does not.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N14"
+  "qid": "G11-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -760,7 +887,10 @@
   "explanation": "The Veress needle has a spring-loaded blunt stylet that retracts on entering the peritoneum; it is used for closed creation of the pneumoperitoneum in laparoscopy.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N15"
+  "qid": "G11-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -777,7 +907,10 @@
   "explanation": "An erect chest X-ray (patient upright for about 10 minutes) can show as little as 1 to 2 mL of free gas under the domes of the diaphragm. CT is more sensitive but is not the first test.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N16"
+  "qid": "G11-N16",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -795,7 +928,10 @@
   "explanation": "MRI gives the best soft-tissue contrast for pelvic organs (rectum, prostate, uterus, bladder) and is the imaging of choice for local pelvic staging; CT is better for distant staging.",
   "key_note": "",
   "_new": true,
-  "qid": "G11-N17"
+  "qid": "G11-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -813,6 +949,9 @@
   "explanation": "Seminoma (germ cell tumour) and lymphoma are the most radiosensitive tumours. Neuroblastoma is moderately radiosensitive, while renal cell carcinoma, gastric carcinoma and sarcomas are relatively radioresistant.",
   "key_note": "Bank copies conflict: two starred A (neuroblastoma) but highlighted D; a third copy marked Seminoma. Correct is D, germ cell tumour (seminoma).",
   "_new": true,
-  "qid": "G11-N18"
+  "qid": "G11-N18",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

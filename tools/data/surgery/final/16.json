@@ -16,7 +16,10 @@
   "explanation": "Classic medical mimics of the acute abdomen are myocardial ischaemia, lower lobe pneumonia, diabetic ketoacidosis, porphyria, sickle cell crisis and herpes zoster. Coeliac disease causes chronic bloating and discomfort rather than acute abdominal pain, so it is the best answer.",
   "key_note": "Flawed question: all options can cause abdominal pain. The paper marked E (pneumonia), but lower lobe pneumonia is a classic cause of referred abdominal pain; D is the least typical cause and the best answer.",
   "figure": "",
-  "qid": "16-1"
+  "qid": "16-1",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "Secondary peritonitis from the gut is polymicrobial: E. coli, streptococci (including enterococci), Bacteroides and Clostridium. Chlamydia reaches the peritoneum from the female genital tract (pelvic inflammatory disease, Fitz-Hugh-Curtis syndrome), not from the gut.",
   "key_note": "",
   "figure": "",
-  "qid": "16-2"
+  "qid": "16-2",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,10 @@
   "explanation": "Normal intra-abdominal pressure is about 5-7 mmHg. Intra-abdominal hypertension is a sustained pressure of 12 mmHg or more (grade I 12-15, II 16-20, III 21-25, IV over 25), and abdominal compartment syndrome is over 20 mmHg with new organ dysfunction. Of the options, only 25-35 mmHg lies wholly in the pathological range.",
   "key_note": "Not marked in the source paper (the student queried it); answer by reviewer. The question is poorly framed; learn the definitions in the explanation.",
   "figure": "",
-  "qid": "16-3"
+  "qid": "16-3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -73,7 +82,10 @@
   "explanation": "Thickened peritoneum with exudative ascites and acid-fast bacilli on Ziehl-Neelsen stain is tuberculous peritonitis; definitive treatment is a full course of anti-tuberculous therapy (6 months or more). Surgery is only for complications such as obstruction or perforation.",
   "key_note": "",
   "figure": "",
-  "qid": "16-4"
+  "qid": "16-4",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -92,7 +104,10 @@
   "explanation": "Omental caking with diffuse peritoneal thickening, ascites, weight loss and early satiety indicate peritoneal carcinomatosis, most often from gastric, colorectal, pancreatic or ovarian primaries. Pseudomyxoma gives mucinous ascites with scalloping of the liver.",
   "key_note": "",
   "figure": "",
-  "qid": "16-5"
+  "qid": "16-5",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -111,7 +126,10 @@
   "explanation": "Mucinous ascites with scalloping of the liver surface is pseudomyxoma peritonei, which in most cases arises from a ruptured low-grade appendiceal mucinous neoplasm. Treatment is cytoreductive surgery with HIPEC.",
   "key_note": "",
   "figure": "",
-  "qid": "16-6"
+  "qid": "16-6",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -130,7 +148,10 @@
   "explanation": "The greater omentum is supplied by the right and left gastroepiploic arteries via the omental (epiploic) branches, so an omental flap is pedicled on one gastroepiploic artery.",
   "key_note": "",
   "figure": "",
-  "qid": "16-7"
+  "qid": "16-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -149,7 +170,10 @@
   "explanation": "A periaortic soft tissue mass encasing the aorta and ureters with hydronephrosis is retroperitoneal fibrosis. With preserved renal function, corticosteroids are first-line and usually produce regression; ureteric stents or nephrostomy are needed only if renal function is impaired. Biopsy is reserved for atypical features to exclude lymphoma or malignancy.",
   "key_note": "",
   "figure": "",
-  "qid": "16-8"
+  "qid": "16-8",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -168,7 +192,10 @@
   "explanation": "Retroperitoneal sarcoma (liposarcoma is the commonest) is treated by complete en bloc surgical resection with adjacent involved organs at a specialist centre, as margin status is the main determinant of local recurrence. Well-differentiated liposarcoma responds poorly to chemotherapy.",
   "key_note": "",
   "figure": "",
-  "qid": "16-9"
+  "qid": "16-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -186,7 +213,10 @@
   "explanation": "The aorta, IVC, kidneys, ureters, adrenals, pancreas (except tail) and most of the duodenum all lie in the retroperitoneum.",
   "key_note": "",
   "_new": true,
-  "qid": "16-N1"
+  "qid": "16-N1",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -205,7 +235,10 @@
   "explanation": "Hippocratic facies (sunken eyes, pinched nose, hollow cheeks, cold clammy grey skin) is the terminal appearance of generalised peritonitis with hypovolaemia and septic shock.",
   "key_note": "",
   "_new": true,
-  "qid": "16-N2"
+  "qid": "16-N2",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -223,7 +256,10 @@
   "explanation": "Swinging fever after laparotomy for peritonitis, with upper abdominal and referred shoulder-tip pain (diaphragmatic irritation) and respiratory symptoms, suggests a subphrenic abscess; the right side is commonest after appendicular perforation.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "16-N3"
+  "qid": "16-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -241,7 +277,10 @@
   "explanation": "Plain radiographs (erect chest for free gas and abdominal film for obstruction) are the first-line imaging in an undifferentiated acute abdomen, alongside basic bloods. Endoscopy and barium are contraindicated if perforation is possible.",
   "key_note": "Bank marked E (upper GI endoscopy) in one copy and left the other unmarked; correct is B because endoscopy is not a first-line test in an acute abdomen and risks worsening a perforation.",
   "_new": true,
-  "qid": "16-N4"
+  "qid": "16-N4",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -259,7 +298,10 @@
   "explanation": "Long-term NSAID use with sudden severe epigastric pain and a rigid abdomen suggests a perforated peptic ulcer; an erect chest X-ray showing gas under the diaphragm is the key investigation. Serum amylase excludes pancreatitis but is not the most important test here.",
   "key_note": "",
   "_new": true,
-  "qid": "16-N5"
+  "qid": "16-N5",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -276,7 +318,10 @@
   "explanation": "Peritonitis can be followed by paralytic ileus, residual abscesses, portal pyaemia (pylephlebitis) and adhesional small bowel obstruction; colonic volvulus is not a complication of peritonitis.",
   "key_note": "",
   "_new": true,
-  "qid": "16-N6"
+  "qid": "16-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -294,7 +339,10 @@
   "explanation": "Masses arising from the liver, gall bladder, spleen and stomach lie in contact with the diaphragm and move with respiration; retroperitoneal masses are fixed and do not.",
   "key_note": "",
   "_new": true,
-  "qid": "16-N7"
+  "qid": "16-N7",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -312,7 +360,10 @@
   "explanation": "Ultrasound (and CT) are the investigations used to diagnose a subphrenic collection and guide percutaneous drainage. Chest signs (basal effusion, raised hemidiaphragm, collapse) are common, and clinical features are often vague.",
   "key_note": "",
   "_new": true,
-  "qid": "16-N8"
+  "qid": "16-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -330,6 +381,9 @@
   "explanation": "The pancreas (except the tail, which lies in the splenorenal ligament) is a secondarily retroperitoneal organ. The liver, spleen, stomach, jejunum and ileum are intraperitoneal.",
   "key_note": "",
   "_new": true,
-  "qid": "16-N9"
+  "qid": "16-N9",
+  "years": [
+   "2015"
+  ]
  }
 ]

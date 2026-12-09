@@ -16,7 +16,10 @@
   "explanation": "Low-voltage QRS complexes (with electrical alternans) in tamponade are caused by the pericardial effusion damping the electrical signal between heart and chest wall.",
   "key_note": "",
   "figure": "",
-  "qid": "33-1"
+  "qid": "33-1",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "The subxiphoid approach allows quick drainage of the pericardium and creation of a pericardial window under local or general anaesthesia with minimal morbidity; median sternotomy or thoracotomy is reserved for traumatic tamponade needing cardiac repair.",
   "key_note": "",
   "figure": "",
-  "qid": "33-2"
+  "qid": "33-2",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,10 @@
   "explanation": "A pericardial window drains the effusion continuously into the pleural or peritoneal cavity, so its main purpose over simple pericardiocentesis is to prevent reaccumulation and recurrent tamponade (and it gives tissue for diagnosis).",
   "key_note": "Papers disagreed: one key marked C, another highlighted A (To drain the pericardial fluid); C is the best answer, as drainage alone can be done by pericardiocentesis.",
   "figure": "",
-  "qid": "33-3"
+  "qid": "33-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -72,7 +81,10 @@
   "explanation": "CABG conduits include the internal mammary (thoracic) arteries, radial artery, great saphenous vein and, if needed, short saphenous vein. The femoral artery is never harvested as it supplies the whole lower limb.",
   "key_note": "",
   "_new": true,
-  "qid": "33-N1"
+  "qid": "33-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -90,7 +102,10 @@
   "explanation": "The great saphenous vein remains the most frequently used conduit overall because several grafts are usually needed. The left internal mammary artery is the best conduit (to the LAD) with superior long-term patency, but typically only one is used per patient.",
   "key_note": "",
   "_new": true,
-  "qid": "33-N2"
+  "qid": "33-N2",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -108,7 +123,10 @@
   "explanation": "Both coronary arteries arise from the aortic sinuses at the aortic root. The LAD is the most frequently grafted vessel, and the posterior interventricular artery usually arises from the right coronary artery.",
   "key_note": "Options repaired: the source listed 'right coronary artery arises from aortic root', which is also true, giving two correct answers; option B was reworded to keep the bank's answer A as the single best answer.",
   "_new": true,
-  "qid": "33-N3"
+  "qid": "33-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -126,7 +144,10 @@
   "explanation": "Invasive coronary angiography remains the gold standard for defining coronary anatomy and stenoses before revascularisation. CT coronary angiography is a useful non-invasive alternative, and angioplasty is a treatment, not an investigation.",
   "key_note": "",
   "_new": true,
-  "qid": "33-N4"
+  "qid": "33-N4",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -144,7 +165,10 @@
   "explanation": "Significant left main stem stenosis jeopardises most of the left ventricular myocardium and carries the worst prognosis; it is a clear indication for CABG. Proximal LAD disease is the next most important.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "33-N5"
+  "qid": "33-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -161,6 +185,9 @@
   "explanation": "In constrictive pericarditis a rigid pericardium restricts filling, producing raised JVP, hepatomegaly, ascites and oedema, but the heart is normal sized or small. Marked cardiomegaly suggests effusion or cardiomyopathy instead.",
   "key_note": "",
   "_new": true,
-  "qid": "33-N6"
+  "qid": "33-N6",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

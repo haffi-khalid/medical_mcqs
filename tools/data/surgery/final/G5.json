@@ -16,7 +16,10 @@
   "explanation": "A surgical incision such as a thyroidectomy wound is the classic tidy wound: clean-cut, uncontaminated, with healthy edges and no tissue loss. Contaminated, crushed, burnt or infected wounds are untidy.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-1"
+  "qid": "G5-1",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -29,7 +32,10 @@
   "explanation": "Untidy wounds are caused by crushing, tearing, avulsion, contamination or devitalisation; they need debridement and are usually not closed primarily.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G5-2"
+  "qid": "G5-2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -48,7 +54,11 @@
   "explanation": "Haemostasis is the first event in wound healing: platelets adhere to exposed collagen, aggregate into a plug and release clotting factors and growth factors (PDGF, TGF-beta). Neutrophils and macrophages arrive later in the inflammatory phase.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-3"
+  "qid": "G5-3",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -67,7 +77,10 @@
   "explanation": "The inflammatory phase starts immediately after injury, with haemostasis and release of mediators that attract neutrophils within hours.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-4"
+  "qid": "G5-4",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -86,7 +99,10 @@
   "explanation": "Inflammation occupies the first few days (roughly day 0 to 3-5); the proliferative phase follows from about day 3 to 3 weeks, and remodelling continues for up to a year or more.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-5"
+  "qid": "G5-5",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -105,7 +121,10 @@
   "explanation": "The proliferative phase is dominated by fibroblasts laying down collagen (initially type III), with angiogenesis and granulation tissue formation. Bleeding, vasoconstriction and thrombus belong to haemostasis.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-6"
+  "qid": "G5-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -124,7 +143,10 @@
   "explanation": "In remodelling (maturation), type III collagen is replaced by type I and collagen fibres become cross-linked and reorganised along lines of tension, increasing tensile strength. Re-epithelialisation and macrophage migration occur earlier.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-7"
+  "qid": "G5-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -137,7 +159,10 @@
   "explanation": "Immature and hypertrophic scars contain a high proportion of type III collagen, which is gradually replaced by type I collagen as the scar matures.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G5-8"
+  "qid": "G5-8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -156,7 +181,10 @@
   "explanation": "Bone is the classic tissue that heals by regeneration, with fracture callus remodelled into normal lamellar bone rather than fibrous scar. Liver hepatocytes regenerate, but if the connective tissue framework is damaged the liver heals with fibrosis.",
   "key_note": "The paper marked A (Liver); correct is C: bone heals by true regeneration without scar, whereas liver heals with fibrosis when its framework is disrupted.",
   "figure": "",
-  "qid": "G5-9"
+  "qid": "G5-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -175,7 +203,11 @@
   "explanation": "Primary intention healing of a clean, apposed wound gives the narrowest, best scar. Untidy and crushed wounds should not be closed primarily, delayed primary closure is done after a few days (not immediately), and secondary intention leaves a wider scar with contracture.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-10"
+  "qid": "G5-10",
+  "years": [
+   "2017",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -195,7 +227,10 @@
   "explanation": "A skin wound that is left open to granulate and contract heals by secondary intention. Tertiary intention (delayed primary closure) only applies if the surgeon later returns to suture the open wound, as in the enteric perforation scenario.",
   "key_note": "The paper key marked D (Tertiary intention); correct is C, because the wound as described is simply left open with no planned delayed closure.",
   "figure": "",
-  "qid": "G5-11"
+  "qid": "G5-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -214,7 +249,10 @@
   "explanation": "Leaving a contaminated wound open for several days and then suturing it once clean is delayed primary closure, also called healing by tertiary intention.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-12"
+  "qid": "G5-12",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -233,7 +271,10 @@
   "explanation": "Delayed primary suture is used for contaminated wounds: the wound is left open, and once contamination or infection is controlled (usually 3-5 days) the edges are sutured.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-13"
+  "qid": "G5-13",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -251,7 +292,10 @@
   "explanation": "Secondary suture is closure of a wound that has broken down or become infected, done after infection is controlled and healthy granulation tissue has formed (usually after 10-14 days). Closure at 3-5 days before granulation is delayed primary suture.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-14"
+  "qid": "G5-14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -270,7 +314,10 @@
   "explanation": "External bleeding from a limb wound is controlled first by direct pressure and elevation, with a tourniquet as backup. Blind application of haemostats risks damaging nerves, and ligating the brachial artery is not appropriate first aid.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-15"
+  "qid": "G5-15",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -288,7 +335,10 @@
   "explanation": "Debridement means laying the wound open through all layers and excising all dead, devitalised and contaminated tissue, back to healthy bleeding tissue.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-16"
+  "qid": "G5-16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -307,7 +357,10 @@
   "explanation": "Debridement is a preparatory step: the wound is extended, washed, all doubtful tissue excised and often left open. Definitive repair (closure, grafting, flap) is done later once the wound is clean.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-17"
+  "qid": "G5-17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -327,7 +380,10 @@
   "explanation": "A contaminated wound with devitalised tissue must be irrigated with copious saline, debrided back to healthy tissue and left open for delayed primary closure. Suturing it risks infection and breakdown, and antibiotics are only an adjunct.",
   "key_note": "Merged with a crush-injury version whose compiled key gave IV antibiotics; debridement is correct. Duplicate option (D and E identical) in the source paper replaced with 'Intravenous antibiotics alone'.",
   "figure": "",
-  "qid": "G5-18"
+  "qid": "G5-18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -346,7 +402,10 @@
   "explanation": "An infected wound with pus and necrotic edges must be reopened, drained and debrided, then left to heal secondarily or closed later. Antibiotics and dressings alone will not clear pus and dead tissue.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-19"
+  "qid": "G5-19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -365,7 +424,10 @@
   "explanation": "Monofilament non-absorbable sutures such as polypropylene have no interstices to harbour bacteria and provoke minimal tissue reaction, so they resist infection. Braided silk and absorbable multifilaments (Vicryl, catgut) are worst.",
   "key_note": "The highlight in the source covered B and part of C; B is accepted, though stainless steel is also a highly inert, infection-resistant monofilament, so the question is imperfect.",
   "figure": "",
-  "qid": "G5-20"
+  "qid": "G5-20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -384,7 +446,10 @@
   "explanation": "Incisions placed along Langer's lines (relaxed skin tension lines) are under least tension and heal with the finest scars.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-21"
+  "qid": "G5-21",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -404,7 +469,11 @@
   "explanation": "Monofilament sutures cause less tissue reaction and less suture-track marking. A keloid (not a hypertrophic scar) extends beyond the wound, keloids are raised and do not regress spontaneously, and a scar reaches only about 80% of normal strength, over months to a year.",
   "key_note": "Not marked in one source; another version's paper key marked E (hypertrophic scar extends beyond incision), which is false as that describes a keloid. C is correct.",
   "figure": "",
-  "qid": "G5-22"
+  "qid": "G5-22",
+  "years": [
+   "2017",
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -424,7 +493,10 @@
   "explanation": "Extension beyond the original wound margins is the defining feature of a keloid; a hypertrophic scar remains confined to the wound. The presternal area is a classic keloid site.",
   "key_note": "Merged with an appendicectomy-scar version (paper key C, keloid).",
   "figure": "",
-  "qid": "G5-23"
+  "qid": "G5-23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -444,7 +516,10 @@
   "explanation": "Hypertrophic scars appear within weeks of injury, whereas keloids typically develop months (up to a year or more) later. Keloids extend beyond the wound, are commonest in children and young adults, are favoured by haematoma and infection, and show excess collagen synthesis.",
   "key_note": "One paper key marked A; correct is D, as other keys marked: haematoma and wound infection are recognised predisposing factors, but keloids do not usually appear within weeks.",
   "figure": "",
-  "qid": "G5-24"
+  "qid": "G5-24",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -463,7 +538,10 @@
   "explanation": "Excision alone of a keloid recurs in most cases; intralesional excision combined with steroid (triamcinolone) injection reduces recurrence. Pressure garments help hypertrophic scars and burns but are not the best answer here.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-25"
+  "qid": "G5-25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -482,7 +560,10 @@
   "explanation": "A split (partial) thickness skin graft contains the full epidermis and a variable part of the dermis; a full thickness graft includes the entire dermis, and subcutaneous fat is never included in a graft.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-26"
+  "qid": "G5-26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -502,7 +583,11 @@
   "explanation": "A clean, healthy granulating bed with no bacterial growth is ideal for a split (partial) thickness skin graft, which takes well on granulation tissue. Full thickness grafts and flaps are not needed for a simple granulating defect.",
   "key_note": "Not marked in the source paper; compiled key C agrees.",
   "figure": "",
-  "qid": "G5-27"
+  "qid": "G5-27",
+  "years": [
+   "2015",
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -521,7 +606,10 @@
   "explanation": "Haematoma (and seroma) under the graft is the commonest cause of graft loss, because it separates the graft from its bed and prevents imbibition and revascularisation. Infection (especially beta-haemolytic Strep) and shearing are the other main causes.",
   "key_note": "One solved copy marked A (Infection); correct is B, as the other key marked: haematoma/seroma is the commonest cause of early graft failure.",
   "figure": "",
-  "qid": "G5-28"
+  "qid": "G5-28",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -540,7 +628,10 @@
   "explanation": "After excision and release of a finger contracture the resulting defect is best covered with a full thickness skin graft, which contracts least and gives durable, supple skin. Z-plasty is a technique to lengthen and reorient a linear contracture band, not a means of covering a defect.",
   "key_note": "One paper marked E (Z-plasty) and another D; correct is D, because the question asks how to cover the defect left after release.",
   "figure": "",
-  "qid": "G5-29"
+  "qid": "G5-29",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -559,7 +650,10 @@
   "explanation": "Bare bone (without periosteum) will not support a skin graft, so vascularised tissue is needed; for significant defects, especially in the distal leg, a free flap is the reconstruction of choice.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-30"
+  "qid": "G5-30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -578,7 +672,10 @@
   "explanation": "All four statements are true: free flaps are the best option for major composite tissue loss, require microsurgical skill and equipment, need a thoroughly debrided recipient bed, and carry possible donor site morbidity.",
   "key_note": "The paper marked A; correct is E, because statements B, C and D are also true.",
   "figure": "",
-  "qid": "G5-31"
+  "qid": "G5-31",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -598,7 +695,10 @@
   "explanation": "Total nasal reconstruction needs skin cover, structural support and lining, so a composite reconstruction (classically a forehead flap with cartilage grafts) is required. Skin grafts or cartilage alone cannot rebuild the nose.",
   "key_note": "",
   "figure": "",
-  "qid": "G5-32"
+  "qid": "G5-32",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -617,7 +717,10 @@
   "explanation": "Keloids grow beyond the margins of the original wound and rarely regress, whereas hypertrophic scars stay within the wound and often settle with time, so they are different entities. Keloids are benign, commoner in dark-skinned people and classically occur on ear lobes, sternum and shoulders.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N1"
+  "qid": "G5-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -635,7 +738,10 @@
   "explanation": "Tidy wounds are clean, incised, with healthy tissue and minimal tissue loss, so primary repair is possible. Contamination, devitalized or crushed tissue and tissue loss define untidy wounds.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N2"
+  "qid": "G5-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -653,7 +759,10 @@
   "explanation": "Fibroblasts migrate into the wound in the proliferative phase and synthesise collagen and ground substance. Platelets start haemostasis and neutrophils/macrophages clean the wound.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N3"
+  "qid": "G5-N3",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -671,7 +780,10 @@
   "explanation": "Hypertrophic scars stay within the wound margins and usually improve over months, whereas keloids extend beyond the wound and rarely regress. Keloids, not hypertrophic scars, are commoner in darker skin and they are itchy rather than painful.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N4"
+  "qid": "G5-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -689,7 +801,10 @@
   "explanation": "Type III collagen is laid down first and predominates in the early healing wound; it is later replaced by stronger type I collagen during remodelling. Type I is the main collagen of normal skin and mature scar.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N5"
+  "qid": "G5-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -707,7 +822,10 @@
   "explanation": "Corticosteroids suppress the inflammatory phase: they reduce macrophage migration, fibroblast proliferation, collagen synthesis and angiogenesis. Vitamin A can partly reverse this effect.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N6"
+  "qid": "G5-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -725,7 +843,10 @@
   "explanation": "A fresh, clean (tidy) incised wound with healthy edges should be closed primarily for healing by first intention and the best scar.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N7"
+  "qid": "G5-N7",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -743,7 +864,10 @@
   "explanation": "Lacerated road traffic wounds are untidy and contaminated with devitalized tissue: they need debridement and are left open for delayed primary closure. Primary suturing traps contamination and risks infection.",
   "key_note": "Bank marked E with * but highlighted A; correct is E because untidy contaminated lacerations must be debrided and left open, not closed primarily.",
   "_new": true,
-  "qid": "G5-N8"
+  "qid": "G5-N8",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -761,7 +885,10 @@
   "explanation": "Keloids are treated by pressure garments, intralesional triamcinolone, silicone, excision combined with steroid or postoperative radiotherapy. Systemic chemotherapy has no role.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N9"
+  "qid": "G5-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -779,7 +906,10 @@
   "explanation": "Inflammatory phase lasts from wounding to about day 3; the proliferative (fibroblastic) phase runs from about day 3 to 3 weeks, followed by remodelling for up to a year.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N10"
+  "qid": "G5-N10",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -797,7 +927,10 @@
   "explanation": "Untidy wounds are crushed, torn or burnt, contaminated and contain devitalized tissue, often with tissue loss. The other options describe tidy wounds.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N11"
+  "qid": "G5-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -815,7 +948,10 @@
   "explanation": "Gunshot wounds are contaminated with devitalized tissue: they are debrided and left open for delayed primary closure. Primary closure risks infection, including gas gangrene.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N12"
+  "qid": "G5-N12",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -833,7 +969,10 @@
   "explanation": "An established burn contracture limiting movement needs surgical release (incision/excision, Z-plasty), with the resulting defect covered by graft or flap. Physiotherapy alone cannot correct a fixed contracture.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N13"
+  "qid": "G5-N13",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -851,7 +990,10 @@
   "explanation": "Exposed bone cannot take a skin graft, and the weight-bearing heel needs durable, sensate glabrous cover: an islanded pedicled flap (e.g. medial plantar artery flap) is ideal for a small heel defect. Free flaps are reserved for larger defects.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N14"
+  "qid": "G5-N14",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -869,7 +1011,10 @@
   "explanation": "A large, healthy, granulating superficial defect without exposed bone, tendon or vessels is best covered with a split-thickness skin graft. Flaps are needed only when the bed cannot support a graft.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N15"
+  "qid": "G5-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -887,7 +1032,10 @@
   "explanation": "The scalp is inelastic, so moderate defects are closed with local rotation flaps that recruit the surrounding lax scalp while preserving hair-bearing skin.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N16"
+  "qid": "G5-N16",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -905,7 +1053,10 @@
   "explanation": "Divided flexor tendons should be repaired formally in theatre with a strong non-absorbable monofilament core suture such as polypropylene (prolene) or nylon. Absorbable vicryl loses strength too early and silk is reactive.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N17"
+  "qid": "G5-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -925,7 +1076,10 @@
   "explanation": "The patient's own skin is the ideal wound cover: it prevents fluid loss and infection and is not rejected. All other dressings are temporary substitutes.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N18"
+  "qid": "G5-N18",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -943,7 +1097,10 @@
   "explanation": "An isograft (syngraft) is between genetically identical individuals and is not rejected. Autograft is within the same person, allograft between non-identical members of the same species and xenograft between species.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N19"
+  "qid": "G5-N19",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -960,7 +1117,10 @@
   "explanation": "A clean incised wound has apposable edges and minimal damage, so it is sutured and heals by primary intention. Any wound, including a surgical incision, can form a keloid.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G5-N20"
+  "qid": "G5-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -978,7 +1138,10 @@
   "explanation": "Strength comes from collagen synthesised by fibroblasts and later cross-linked during remodelling. Epithelialization starts within 24-48 hours, and a scar only reaches about 80% of normal skin strength, never full strength.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N21"
+  "qid": "G5-N21",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -995,7 +1158,10 @@
   "explanation": "Vitamin C deficiency impairs collagen cross-linking, and malnutrition and uraemia impair healing. Vasodilators do not delay healing (improved perfusion, if anything, helps).",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G5-N22"
+  "qid": "G5-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1012,7 +1178,10 @@
   "explanation": "Delayed primary suture is the first closure of a wound left open for a few days (before granulation) once contamination is controlled. Secondary suture is closure of a granulating wound, usually after infection or dehiscence.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G5-N23"
+  "qid": "G5-N23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1029,7 +1198,10 @@
   "explanation": "Vicryl (polyglactin 910) is a synthetic absorbable braided suture absorbed by hydrolysis with little tissue reaction, widely used for anastomoses. Stitch granulomas are typical of non-absorbable braided material such as silk.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N24"
+  "qid": "G5-N24",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1046,7 +1218,10 @@
   "explanation": "Chromic catgut retains useful strength for about 2 to 3 weeks (plain catgut about 7 to 10 days) and is absorbed by proteolysis by about 90 days.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G5-N25"
+  "qid": "G5-N25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1063,7 +1238,10 @@
   "explanation": "A hypertrophic scar is raised and red but confined to the wound and tends to regress over months. It is distinct from a keloid, can occur anywhere (especially across flexures) and does not need radiotherapy.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G5-N26"
+  "qid": "G5-N26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1080,7 +1258,10 @@
   "explanation": "Anaemia, haematoma and steroids all impair healing. Hypothyroidism, not hyperthyroidism, is the thyroid state associated with delayed healing.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G5-N27"
+  "qid": "G5-N27",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1097,7 +1278,10 @@
   "explanation": "Both result from excessive collagen deposition; the keloid extends beyond the wound margins and the hypertrophic scar does not. Intralesional steroid is a mainstay of treatment for both.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N28"
+  "qid": "G5-N28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1115,7 +1299,10 @@
   "explanation": "The thigh is the commonest STSG donor site: a large flat area, easy to harvest with a dermatome and easy to dress. Forearm and neck leave visible scars.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N29"
+  "qid": "G5-N29",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1133,7 +1320,10 @@
   "explanation": "A keloid, by definition, grows beyond the original wound boundaries and rarely regresses. Hypertrophic scars are raised (not flat), monofilament sutures reduce stitch marks, and scars never regain full strength.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N30"
+  "qid": "G5-N30",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -1152,7 +1342,10 @@
   "explanation": "Beta-haemolytic (group A) streptococci produce streptokinase and fibrinolysins that dissolve the fibrin binding the graft, so even small numbers can destroy the whole graft. A positive streptococcal swab is a contraindication to grafting.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N31"
+  "qid": "G5-N31",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -1171,7 +1364,10 @@
   "explanation": "Macrophages orchestrate healing by clearing debris and releasing growth factors that recruit fibroblasts and stimulate angiogenesis. Vascular permeability increases, type III collagen is laid down first, vitamin A aids healing and children heal well.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N32"
+  "qid": "G5-N32",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1189,7 +1385,10 @@
   "explanation": "A hypertrophic scar stays within the wound margins; outgrowing the wound is the defining feature of a keloid.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N33"
+  "qid": "G5-N33",
+  "years": [
+   "2014"
+  ]
  },
  {
   "ncids": [
@@ -1208,7 +1407,10 @@
   "explanation": "Prolene (polypropylene) is a synthetic non-absorbable monofilament, and catgut is classed as a natural absorbable monofilament. Cotton, silk and vicryl are braided or twisted multifilaments.",
   "key_note": "Bank starred catgut and prolene separately and highlighted 'A and C' in one copy; correct is both catgut and prolene.",
   "_new": true,
-  "qid": "G5-N34"
+  "qid": "G5-N34",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1225,7 +1427,10 @@
   "explanation": "A wide wound healed by secondary intention is covered by thin epithelium over scar tissue without dermal appendages, giving an unstable scar that breaks down easily.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N35"
+  "qid": "G5-N35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1242,7 +1447,10 @@
   "explanation": "A Wolfe (full-thickness) graft contains epidermis and the whole dermis; subcutaneous fat is trimmed off. A split-thickness graft contains part of the dermis, a graft of several tissues is a composite graft and the rhomboid flap is a random-pattern local flap.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N36"
+  "qid": "G5-N36",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1260,7 +1468,10 @@
   "explanation": "Radiography (X-ray, ultrasound) is useful to locate retained radio-opaque foreign bodies carried deep by puncture wounds.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N37"
+  "qid": "G5-N37",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1277,7 +1488,10 @@
   "explanation": "Hydrogels conform to and fill cavities, keep the wound moist and help autolytic debridement. Polymeric films suit only shallow clean wounds and hydrocolloids are occlusive sheets for flat wounds; fibrous polymers (alginates) are mainly for heavily exuding wounds.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N38"
+  "qid": "G5-N38",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1295,7 +1509,10 @@
   "explanation": "Serosanguinous ('pink') discharge with fascial separation in the first postoperative week is early fascial dehiscence, the forerunner of a burst abdomen; the standard treatment is prompt return to theatre and resuturing of the fascia. A binder does not prevent evisceration.",
   "key_note": "Bank marked C (abdominal binder); correct is D because early fascial dehiscence needs prompt operative resuturing.",
   "_new": true,
-  "qid": "G5-N39"
+  "qid": "G5-N39",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1313,7 +1530,10 @@
   "explanation": "Contraction is driven by myofibroblasts containing actin, mainly in open wounds healing by secondary intention. It can reduce wound size by up to 80% or more and is less where skin is fixed to deep tissues.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N40"
+  "qid": "G5-N40",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1331,6 +1551,9 @@
   "explanation": "A fresh, clean glass laceration is a tidy wound: it is explored, the divided nerve and other structures repaired primarily, and the skin closed primarily. The gap is due to skin retraction, not tissue loss.",
   "key_note": "",
   "_new": true,
-  "qid": "G5-N41"
+  "qid": "G5-N41",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

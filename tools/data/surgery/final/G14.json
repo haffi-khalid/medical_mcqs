@@ -15,7 +15,10 @@
   "explanation": "B lymphocytes mediate humoral immunity: on antigen contact they mature into plasma cells that secrete antibody. T lymphocytes mediate cell-mediated immunity.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G14-1"
+  "qid": "G14-1",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,10 @@
   "explanation": "Graft-versus-host disease occurs when immunocompetent donor T cells attack an immunosuppressed host, so it is classically a complication of bone marrow (haematopoietic stem cell) transplantation; it is rare after solid organ grafts.",
   "key_note": "Stem partly cut off at the page edge in the source; meaning is clear.",
   "figure": "",
-  "qid": "G14-2"
+  "qid": "G14-2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -53,7 +59,10 @@
   "explanation": "Loss of graft function in the first months after transplantation is typically acute rejection, which is a T cell dependent (cell-mediated) response to donor HLA antigens. Hyperacute rejection from preformed antibodies (including ABO incompatibility) occurs within minutes to hours, not at 6 months.",
   "key_note": "Paper key marked B (antibodies against graft); correct is D: acute rejection in the first 6 months is predominantly T cell mediated, antibody-mediated rejection being hyperacute or chronic.",
   "figure": "",
-  "qid": "G14-3"
+  "qid": "G14-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -72,7 +81,10 @@
   "explanation": "Long-term immunosuppression impairs immune surveillance, so transplant recipients have a markedly increased risk of malignancy, especially non-melanoma skin cancer and post-transplant lymphoproliferative disorder.",
   "key_note": "",
   "figure": "",
-  "qid": "G14-4"
+  "qid": "G14-4",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -91,7 +103,10 @@
   "explanation": "A competent adult who has been properly counselled has the right to refuse treatment, even life- or limb-saving treatment; capacity is presumed and an unwise decision alone does not prove incapacity. Proceeding against his wishes or relying on family consent is assault; formal capacity assessment is only needed if there is a genuine reason to doubt it.",
   "key_note": "Paper key marked A (discuss with family and proceed) and the compiled key gives D (capacity evaluation for proxy consent); correct is C: a counselled, competent adult may refuse, and family cannot consent for him.",
   "figure": "",
-  "qid": "G14-5"
+  "qid": "G14-5",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -110,7 +125,10 @@
   "explanation": "Incidence is the number of new cases arising in a defined population over a defined period; prevalence is the total number of existing cases at a point or over a period.",
   "key_note": "",
   "figure": "",
-  "qid": "G14-6"
+  "qid": "G14-6",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -129,7 +147,10 @@
   "explanation": "Diabetic ketoacidosis is a classic medical mimic of the acute abdomen, causing abdominal pain, vomiting and even guarding; always check glucose and ketones. Other medical causes include inferior MI, lower lobe pneumonia, sickle crisis, porphyria and hypercalcaemia.",
   "key_note": "",
   "figure": "",
-  "qid": "G14-7"
+  "qid": "G14-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -147,7 +168,10 @@
   "explanation": "The supracristal (intercristal) line crosses the spinous process of L4 or the L4/L5 interspace, the landmark used for lumbar puncture and spinal anaesthesia.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N1"
+  "qid": "G14-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -165,7 +189,10 @@
   "explanation": "Slower reactions, visual field loss, reduced neck rotation and hearing loss are age-related changes that raise accident risk in elderly drivers; daytime driving is safer, not a risk factor.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N2"
+  "qid": "G14-N2",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -183,7 +210,10 @@
   "explanation": "Chlamydia trachomatis is the most commonly reported bacterial STD in the USA, roughly three times more frequent than gonorrhoea.",
   "key_note": "Bank marked A (gonorrhoea); correct is B because chlamydia is the most common reportable bacterial STD in the USA.",
   "_new": true,
-  "qid": "G14-N3"
+  "qid": "G14-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -201,7 +231,10 @@
   "explanation": "Bilateral lower abdominal tenderness with purulent, foul-smelling vaginal discharge in a young sexually active woman points to PID; sterile pyuria on dipstick can occur with adjacent pelvic inflammation.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N4"
+  "qid": "G14-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -219,7 +252,10 @@
   "explanation": "Bone marrow and thymus are primary lymphoid organs and the spleen and tonsils are secondary lymphoid organs; the liver is not part of the lymphatic system.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N5"
+  "qid": "G14-N5",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -236,7 +272,10 @@
   "explanation": "Active, vitamin D (calbindin) dependent transcellular calcium absorption is maximal in the duodenum; passive paracellular absorption continues along the jejunum and ileum.",
   "key_note": "Bank underlined D (proximal jejunum); correct is C because active calcium absorption is greatest in the duodenum.",
   "_new": true,
-  "qid": "G14-N6"
+  "qid": "G14-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -254,7 +293,10 @@
   "explanation": "Meigs syndrome is the triad of a benign ovarian tumour (usually fibroma), ascites and pleural effusion, which resolve after removal of the tumour.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N7"
+  "qid": "G14-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -272,7 +314,10 @@
   "explanation": "The B12 and intrinsic factor complex is absorbed by cubilin receptors in the terminal ileum, so ileal resection or Crohn disease causes B12 deficiency.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N8"
+  "qid": "G14-N8",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -289,7 +334,10 @@
   "explanation": "A painful area must still be examined, gently and last, since it often holds the diagnosis; the other statements reflect good practice on dignity, consent and avoiding unnecessary intimate examinations.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N9"
+  "qid": "G14-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -306,7 +354,10 @@
   "explanation": "CF causes pancreatic insufficiency with malabsorption, obstructive lung disease and salty sweat; intellect is normal.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N10"
+  "qid": "G14-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -323,7 +374,10 @@
   "explanation": "Low arterial PO2 with normal haemoglobin indicates hypoxic (hypoxaemic) hypoxia; anaemic hypoxia has normal PO2 with low Hb and histotoxic hypoxia has normal PO2 with impaired cellular utilisation.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N11"
+  "qid": "G14-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -340,7 +394,10 @@
   "explanation": "AL amyloid derived from monoclonal light chains (plasma cell dyscrasia, myeloma) causes primary systemic amyloidosis; reactive systemic amyloidosis is AA amyloid from chronic inflammation.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N12"
+  "qid": "G14-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -358,7 +415,10 @@
   "explanation": "Pentazocine is the prototype mixed agonist-antagonist (kappa agonist, weak mu antagonist); buprenorphine is classed mainly as a partial mu agonist, while pethidine, morphine and fentanyl are full agonists.",
   "key_note": "Bank marked B (buprenorphine) and noted pentazocine as also correct; pentazocine (C) is the prototype mixed agonist-antagonist, buprenorphine being primarily a partial agonist.",
   "_new": true,
-  "qid": "G14-N13"
+  "qid": "G14-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -376,7 +436,10 @@
   "explanation": "Ethosuximide blocks T-type calcium channels in thalamic neurones, which is why it is used for absence seizures; it does not act on potassium channels.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N14"
+  "qid": "G14-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -394,7 +457,10 @@
   "explanation": "Lumbar puncture is performed at L3/L4 or L4/L5, below the termination of the spinal cord at L1/L2 in adults, using the intercristal line as the landmark.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N15"
+  "qid": "G14-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -412,7 +478,10 @@
   "explanation": "Diphtheria toxin inhibits protein synthesis (EF-2 ADP ribosylation); myocarditis with arrhythmias and heart failure is the commonest cause of death.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N16"
+  "qid": "G14-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -430,7 +499,10 @@
   "explanation": "Renin release is stimulated by reduced renal perfusion pressure, reduced NaCl at the macula densa and sympathetic beta-1 stimulation; plasma osmolarity does not directly drive renin release.",
   "key_note": "Bank marked C (plasma osmolarity); correct is E because neurogenic (sympathetic beta-1) stimulation directly increases renin secretion, while osmolarity mainly controls ADH.",
   "_new": true,
-  "qid": "G14-N17"
+  "qid": "G14-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -447,7 +519,10 @@
   "explanation": "A choristoma is normal tissue in an abnormal location (heterotopic rest), not a neoplasm; meningioma, lymphoma and leiomyoma are true neoplasms.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N18"
+  "qid": "G14-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -464,7 +539,10 @@
   "explanation": "GLUT-mediated glucose entry is facilitated diffusion: passive, carrier-mediated and saturable, unlike simple diffusion whose rate is directly proportional to concentration.",
   "key_note": "Bank marked C. As originally worded ('directly proportional to its concentration') the description fits simple diffusion, so the stem was reworded to the intended concept.",
   "_new": true,
-  "qid": "G14-N19"
+  "qid": "G14-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -481,7 +559,10 @@
   "explanation": "Sucrose must be split by brush border sucrase into glucose and fructose; di- and tripeptides are absorbed intact via PepT1, and glucose and monoglycerides are already absorbable.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N20"
+  "qid": "G14-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -498,7 +579,10 @@
   "explanation": "HDL mediates reverse cholesterol transport to the liver, so high HDL lowers coronary risk; LDL, VLDL and IDL are atherogenic.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N21"
+  "qid": "G14-N21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -515,7 +599,10 @@
   "explanation": "The loop of Henle (NaCl pumping by the water-impermeable thick ascending limb) multiplies the medullary gradient; the vasa recta are countercurrent exchangers that maintain it.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N22"
+  "qid": "G14-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -532,7 +619,10 @@
   "explanation": "Preganglionic autonomic fibres are thinly myelinated type B fibres; postganglionic autonomic fibres are unmyelinated type C fibres.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N23"
+  "qid": "G14-N23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -549,7 +639,10 @@
   "explanation": "The Golgi tendon organ senses tension and produces autogenic (inverse stretch) inhibition, relaxing the muscle; the muscle spindle senses length and drives the stretch reflex.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N24"
+  "qid": "G14-N24",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -566,7 +659,10 @@
   "explanation": "Aspirin irreversibly acetylates platelet COX-1, blocking thromboxane A2 for the platelet lifespan (7 to 10 days); ibuprofen inhibits COX reversibly.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N25"
+  "qid": "G14-N25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -584,7 +680,10 @@
   "explanation": "Anti-GBM antibodies against type IV collagen give linear IgG staining and pulmonary-renal syndrome; immune complex diseases show granular deposits.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N26"
+  "qid": "G14-N26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -601,7 +700,10 @@
   "explanation": "This is infective endocarditis; serial blood cultures (three sets before antibiotics) are the key diagnostic test, together with echocardiography.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N27"
+  "qid": "G14-N27",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -618,7 +720,10 @@
   "explanation": "Anaemia of chronic kidney disease is normocytic and due mainly to reduced renal erythropoietin production.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N28"
+  "qid": "G14-N28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -635,7 +740,10 @@
   "explanation": "The uncrossed anterior corticospinal tract is small and extends only to the cervical and mid-thoracic segments, supplying axial and proximal muscles.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N29"
+  "qid": "G14-N29",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -652,7 +760,10 @@
   "explanation": "Venous pooling reduces venous return and stroke volume; the baroreceptor reflex then increases heart rate and peripheral resistance (cardiac output actually falls slightly).",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N30"
+  "qid": "G14-N30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -669,7 +780,10 @@
   "explanation": "Bulk fluid movement across the capillary wall is filtration driven by Starling forces (capillary hydrostatic pressure exceeding plasma oncotic pressure at the arterial end).",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N31"
+  "qid": "G14-N31",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -686,7 +800,10 @@
   "explanation": "M. leprae is an obligate intracellular acid-fast bacillus that lives in macrophages and Schwann cells and cannot be grown in culture media.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N32"
+  "qid": "G14-N32",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -703,7 +820,10 @@
   "explanation": "Koplik spots are pathognomonic of measles and appear before the rash; Forchheimer spots are palatal petechiae of rubella.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N33"
+  "qid": "G14-N33",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -720,7 +840,10 @@
   "explanation": "Trichinella spiralis is acquired by eating undercooked pork containing encysted larvae; the other worms spread by ingestion of eggs via the faeco-oral route.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N34"
+  "qid": "G14-N34",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -737,7 +860,10 @@
   "explanation": "HBV spreads parenterally, sexually and vertically; faeco-oral spread is typical of hepatitis A and E.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N35"
+  "qid": "G14-N35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -754,7 +880,10 @@
   "explanation": "Hydroxychloroquine, gold and sulfasalazine are classic DMARDs; antibiotics are not standard RA therapy.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N36"
+  "qid": "G14-N36",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -771,7 +900,10 @@
   "explanation": "Taenia solium and T. saginata are acquired from cysticerci in undercooked pork and beef; liver flukes come from fish or watercress and hookworm penetrates skin.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N37"
+  "qid": "G14-N37",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -788,7 +920,10 @@
   "explanation": "Gut smooth muscle forms inner circular and outer longitudinal layers, is non-striated, lacks T tubules and is under involuntary autonomic control.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N38"
+  "qid": "G14-N38",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -805,7 +940,10 @@
   "explanation": "The hippocampus (medial temporal lobe) is essential for consolidating new declarative memory and is vulnerable to trauma and hypoxia.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N39"
+  "qid": "G14-N39",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -822,7 +960,10 @@
   "explanation": "Somatostatin analogues reduce pancreatic exocrine secretion and fistula output, which may help closure; they do not inactivate enzymes already secreted.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N40"
+  "qid": "G14-N40",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -839,7 +980,10 @@
   "explanation": "Somatosensory cortex is granular (prominent layer IV receiving thalamic input) while motor cortex is agranular with Betz cells in layer V.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N41"
+  "qid": "G14-N41",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -856,7 +1000,10 @@
   "explanation": "The upper (open) medulla forms the lower part of the floor of the fourth ventricle, while the lower (closed) medulla contains the central canal; pyramids are anterior and the olive is lateral to them.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N42"
+  "qid": "G14-N42",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -873,7 +1020,10 @@
   "explanation": "Chronic wasting, diarrhoea, fever and generalised lymphadenopathy in a migrant worker suggest HIV/AIDS; kala-azar gives massive splenomegaly but lymphadenopathy is not generalised in the usual Asian form.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N43"
+  "qid": "G14-N43",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -890,7 +1040,10 @@
   "explanation": "Turner syndrome is monosomy X (45,XO); 47,XXY is Klinefelter syndrome.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N44"
+  "qid": "G14-N44",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -907,7 +1060,10 @@
   "explanation": "AIDS-defining cancers are Kaposi sarcoma, non-Hodgkin (including primary CNS) lymphoma and invasive cervical carcinoma; cutaneous SCC is more common in HIV but is not AIDS-defining.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N45"
+  "qid": "G14-N45",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -924,7 +1080,10 @@
   "explanation": "Gingival infiltration with bleeding and petechiae from thrombocytopenia is classic for acute leukaemia (especially monocytic AML M4/M5); a blood count and film are needed.",
   "key_note": "Bank marked A (lymphoma); correct is B because gum hypertrophy with bleeding and petechiae is typical of acute leukaemia, not lymphoma.",
   "_new": true,
-  "qid": "G14-N46"
+  "qid": "G14-N46",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -941,7 +1100,10 @@
   "explanation": "Creatinine is formed at a fairly constant rate by non-enzymatic breakdown of creatine phosphate in skeletal muscle.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N47"
+  "qid": "G14-N47",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -958,7 +1120,10 @@
   "explanation": "Microalbuminuria (ACR 3 to 30 mg/mmol) is the earliest detectable marker of diabetic nephropathy, before creatinine rises.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N48"
+  "qid": "G14-N48",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -975,7 +1140,10 @@
   "explanation": "Meiosis II is arrested at metaphase and completed only at fertilisation; meiosis I starts in fetal life and completes just before ovulation, and most oocytes become atretic before puberty.",
   "key_note": "Bank marked A, a true statement; since A and B are both true as written, the question was reframed to ask for the incorrect statement (C).",
   "_new": true,
-  "qid": "G14-N49"
+  "qid": "G14-N49",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -992,7 +1160,10 @@
   "explanation": "In late pregnancy the cytotrophoblast layer thins out, leaving syncytiotrophoblast and fetal capillary endothelium (with basement membranes) as the placental barrier.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N50"
+  "qid": "G14-N50",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1010,7 +1181,10 @@
   "explanation": "The frontal sinus is supplied by the supraorbital branch of the ophthalmic division (V1); V2 supplies the maxillary sinus, nasal cavity, nasopharynx and upper teeth.",
   "key_note": "Bank marked 'one air sinus' (garbled options); question repaired, the air sinus not supplied by V2 is the frontal sinus.",
   "_new": true,
-  "qid": "G14-N51"
+  "qid": "G14-N51",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1028,7 +1202,10 @@
   "explanation": "With a near-normal CD4 count the usual community pathogens apply, and S. pneumoniae is the commonest cause of acute otitis media; Pneumocystis appears below 200 and MAC below 50 cells.",
   "key_note": "Bank marked A (Pneumocystis); correct is B because opportunistic infections do not occur at a CD4 count of 800.",
   "_new": true,
-  "qid": "G14-N52"
+  "qid": "G14-N52",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1045,7 +1222,10 @@
   "explanation": "Recent exercise produces sympathetic tachycardia, systolic hypertension and thermoregulatory sweating; a comfortable room excludes heat stroke and sympatholytics would lower pulse and BP.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N53"
+  "qid": "G14-N53",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1062,7 +1242,10 @@
   "explanation": "Skin vasoconstriction reduces heat conduction to the surface and is the main heat-conserving mechanism; shivering is the most potent mechanism of heat production.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N54"
+  "qid": "G14-N54",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1079,7 +1262,10 @@
   "explanation": "Airway obstruction reduces FEV1 much more than FVC, so FEV1 is the most reduced volume and the ratio falls below 0.7; residual volume increases from air trapping.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N55"
+  "qid": "G14-N55",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1096,7 +1282,10 @@
   "explanation": "Cyanosis appears when reduced haemoglobin in capillary blood exceeds about 5 g/dL; CO poisoning gives a cherry-red colour and severe anaemia makes cyanosis hard to detect.",
   "key_note": "Bank marked 'deoxyhaemoglobin less than 5 mg/dL', which is incorrect as written; the threshold is more than 5 g/dL.",
   "_new": true,
-  "qid": "G14-N56"
+  "qid": "G14-N56",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1113,7 +1302,10 @@
   "explanation": "Phenylalanine is essential; tyrosine is synthesised from phenylalanine, and alanine and glycine are non-essential.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N57"
+  "qid": "G14-N57",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1130,7 +1322,10 @@
   "explanation": "Slowly adapting pulmonary stretch receptors in airway smooth muscle send vagal impulses that terminate inspiration when the lungs are inflated.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N58"
+  "qid": "G14-N58",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1147,7 +1342,10 @@
   "explanation": "Only the free (unbound) drug crosses membranes and acts at receptors; the bound fraction is an inactive reservoir that is not glomerularly filtered.",
   "key_note": "Bank marked A (active); correct is B because protein-bound drug is pharmacologically inactive.",
   "_new": true,
-  "qid": "G14-N59"
+  "qid": "G14-N59",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1164,7 +1362,10 @@
   "explanation": "In Rh haemolytic disease, unconjugated bilirubin crosses the immature blood-brain barrier and stains the basal ganglia (kernicterus), a common autopsy finding in fatal cases.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N60"
+  "qid": "G14-N60",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1181,7 +1382,10 @@
   "explanation": "Standard deviation measures the spread of observations around the mean; mean, median and mode measure central tendency.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N61"
+  "qid": "G14-N61",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1198,7 +1402,10 @@
   "explanation": "Disclosure with the patient's valid consent is permitted; confidentiality persists after death and does not yield to relatives or insurers without consent.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N62"
+  "qid": "G14-N62",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1215,7 +1422,10 @@
   "explanation": "The superior peduncle joins the midbrain (main cerebellar output); the middle joins the pons and the inferior joins the medulla.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N63"
+  "qid": "G14-N63",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1232,7 +1442,10 @@
   "explanation": "Endometrial hyperplasia results from prolonged unopposed oestrogen (anovulation, obesity, oestrogen therapy); progesterone opposes it.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N64"
+  "qid": "G14-N64",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1250,7 +1463,10 @@
   "explanation": "In the supine position aspirate gravitates to the posterior segment of the right upper lobe and the superior (apical) segment of the right lower lobe; erect aspiration goes to the basal segments.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N65"
+  "qid": "G14-N65",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1268,7 +1484,10 @@
   "explanation": "Arterioles are roughly 10 to 100 micrometres in diameter, too small to see clearly with the naked eye; vessels of 1 to 5 mm are small and medium arteries.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N66"
+  "qid": "G14-N66",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1285,7 +1504,10 @@
   "explanation": "About 60 to 65 percent of blood volume is in the systemic veins and venules (capacitance vessels); capillaries hold only about 5 percent.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N67"
+  "qid": "G14-N67",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1302,7 +1524,10 @@
   "explanation": "ADH binds V2 receptors on collecting duct principal cells and inserts aquaporin-2 channels, increasing water reabsorption.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N68"
+  "qid": "G14-N68",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1320,7 +1545,10 @@
   "explanation": "Schwann cells myelinate peripheral nerves; oligodendrocytes, astrocytes and microglia are CNS glia.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N69"
+  "qid": "G14-N69",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1337,7 +1565,10 @@
   "explanation": "Giant cell (temporal) arteritis is a granulomatous large vessel vasculitis of patients over 50 that causes visual symptoms; Takayasu affects young women.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N70"
+  "qid": "G14-N70",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1354,7 +1585,10 @@
   "explanation": "Telomerase is active in germ cells (and stem and cancer cells), maintaining telomere length; most somatic cells lack it.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N71"
+  "qid": "G14-N71",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1371,7 +1605,10 @@
   "explanation": "Initiator caspase activation precedes executioner caspases, DNA fragmentation and finally phagocytosis; Bcl-2 is anti-apoptotic and is inactivated, not activated.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N72"
+  "qid": "G14-N72",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1388,7 +1625,10 @@
   "explanation": "The right main bronchus is wider, shorter and more vertical, so foreign bodies most often enter the right lower lobe bronchus.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N73"
+  "qid": "G14-N73",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1406,6 +1646,9 @@
   "explanation": "Laryngeal inlet, false cord and glottic closure with reflex apnoea protect the airway during swallowing; the cough reflex is an active protective mechanism, so its absence is not protective.",
   "key_note": "",
   "_new": true,
-  "qid": "G14-N74"
+  "qid": "G14-N74",
+  "years": [
+   "2016"
+  ]
  }
 ]

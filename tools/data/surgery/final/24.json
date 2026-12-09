@@ -16,7 +16,10 @@
   "explanation": "The normal adult prostate weighs about 20 g (roughly 15-25 g), so 'around 10-20 g' is the closest option; a 65 g gland is clearly enlarged.",
   "key_note": "Not marked in the source paper; answer by reviewer. Compiled key agrees.",
   "figure": "",
-  "qid": "24-1"
+  "qid": "24-1",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "BPH arises in the transition zone (and periurethral glands) surrounding the prostatic urethra, which is why it causes outflow obstruction early.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "24-2"
+  "qid": "24-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,11 @@
   "explanation": "A maximum flow rate (Qmax) above 15 mL/s is normal in men; Qmax below 10 mL/s strongly suggests bladder outflow obstruction, with 10-15 mL/s equivocal. Flow rates are only reliable with a voided volume over 150 mL.",
   "key_note": "Paper key marked B (> 10 mL/s); correct is C: normal Qmax is above 15 mL/s, and below 10 mL/s indicates obstruction.",
   "figure": "",
-  "qid": "24-3"
+  "qid": "24-3",
+  "years": [
+   "2016",
+   "2019"
+  ]
  },
  {
   "cids": [
@@ -73,7 +83,10 @@
   "explanation": "Transrectal ultrasound accurately measures prostate volume and assesses the gland, guiding the choice of medical or surgical therapy; PSA, RFTs and urine tests are supportive but not diagnostic of BPH.",
   "key_note": "",
   "figure": "",
-  "qid": "24-4"
+  "qid": "24-4",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -93,7 +106,10 @@
   "explanation": "Alpha-1 blockers (e.g. tamsulosin) relax prostatic and bladder neck smooth muscle and give rapid symptom relief, making them first-line medical therapy for symptomatic BPH; 5-alpha reductase inhibitors are added for large glands, and surgery is for failed medical therapy or complications.",
   "key_note": "",
   "figure": "",
-  "qid": "24-5"
+  "qid": "24-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -112,7 +128,10 @@
   "explanation": "TURP remains the gold-standard operation for BPH; open (Millin retropubic or transvesical) prostatectomy is reserved for very large glands (generally over 80-100 g).",
   "key_note": "",
   "figure": "",
-  "qid": "24-6"
+  "qid": "24-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -131,7 +150,10 @@
   "explanation": "The re-operation rate after TURP is roughly 1-2% per year, about 15% at 8-10 years, due to regrowth of adenoma or bladder neck/urethral stricture.",
   "key_note": "",
   "figure": "",
-  "qid": "24-7"
+  "qid": "24-7",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -150,7 +172,10 @@
   "explanation": "TURP syndrome: absorption of hypotonic glycine irrigant through opened venous sinuses causes dilutional hyponatraemia and fluid overload (hypertension, bradycardia), with confusion and nausea; glycine metabolites can also cause visual disturbance.",
   "key_note": "",
   "figure": "",
-  "qid": "24-8"
+  "qid": "24-8",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -170,7 +195,10 @@
   "explanation": "Acute painful retention needs immediate bladder decompression, and urethral catheterisation is the first choice; suprapubic catheterisation is used only if urethral catheterisation fails or is contraindicated. Alpha-blockers can then be started for a trial without catheter.",
   "key_note": "",
   "figure": "",
-  "qid": "24-9"
+  "qid": "24-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -189,7 +217,10 @@
   "explanation": "Postoperative oliguria with a distended, tender suprapubic area in an elderly man with prostatic enlargement is acute urinary retention until proven otherwise; a bedside bladder ultrasound (bladder scan) confirms it quickly before blood tests.",
   "key_note": "",
   "figure": "",
-  "qid": "24-10"
+  "qid": "24-10",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -208,7 +239,10 @@
   "explanation": "Acute bacterial prostatitis (fever, dysuria, tender boggy prostate) is diagnosed with midstream urine culture and treated with empirical antibiotics (e.g. a quinolone); prostatic massage is contraindicated as it is painful and may cause bacteraemia.",
   "key_note": "",
   "figure": "",
-  "qid": "24-11"
+  "qid": "24-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -227,7 +261,10 @@
   "explanation": "About 70% of prostate cancers arise in the peripheral zone, which is why they are often palpable as a hard nodule on DRE; BPH, by contrast, arises in the transition zone.",
   "key_note": "Not marked in the source paper; answer by reviewer. Compiled key agrees.",
   "figure": "",
-  "qid": "24-12"
+  "qid": "24-12",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -246,7 +283,10 @@
   "explanation": "Prostate cancer is the most common (non-skin) malignancy in older men; family history increases risk, PSA can be normal in some cancers, spread is commonly haematogenous to the axial skeleton (lumbar spine and pelvis), not chiefly the ribs.",
   "key_note": "",
   "figure": "",
-  "qid": "24-13"
+  "qid": "24-13",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -265,7 +305,10 @@
   "explanation": "PSA is a serine protease produced almost exclusively by prostatic epithelium, so a raised PSA suggests prostate cancer (though BPH, prostatitis, retention and instrumentation also raise it).",
   "key_note": "",
   "figure": "",
-  "qid": "24-14"
+  "qid": "24-14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -285,7 +328,11 @@
   "explanation": "PSA is the standard blood test to rule out prostate cancer in a man with LUTS; prostatic acid phosphatase was the old marker and is now obsolete.",
   "key_note": "One copy also had an arrow toward C (alkaline phosphatase); correct is D: PSA.",
   "figure": "",
-  "qid": "24-15"
+  "qid": "24-15",
+  "years": [
+   "2022",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -304,7 +351,10 @@
   "explanation": "A hard nodular prostate, PSA 26 ng/mL and increased uptake in the lumbar spine on bone scan indicate prostate carcinoma with sclerotic skeletal metastases; BPH gives a smooth rubbery gland and does not cause bone lesions.",
   "key_note": "One copy had a pen circle on A (benign prostatic hyperplasia); the answer key marked C, which is correct.",
   "figure": "",
-  "qid": "24-16"
+  "qid": "24-16",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -323,7 +373,11 @@
   "explanation": "Once biopsy confirms adenocarcinoma, the next step is staging: CT (or MRI) for nodes and a bone scan for metastases, because treatment depends on whether disease is localised or metastatic.",
   "key_note": "",
   "figure": "",
-  "qid": "24-17"
+  "qid": "24-17",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -342,7 +396,10 @@
   "explanation": "Gleason 9 without metastasis is high-risk localised disease; radical prostatectomy with pelvic lymphadenectomy (or radiotherapy combined with androgen deprivation) is curative-intent treatment. Radiotherapy alone without ADT, watchful waiting and TURP are inadequate.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "24-18"
+  "qid": "24-18",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -361,7 +418,10 @@
   "explanation": "Bone pain from skeletal metastases in metastatic prostate cancer is managed with bone-protecting agents (bisphosphonates such as zoledronic acid, or denosumab) plus analgesia and palliative radiotherapy; ADT itself also causes bone loss. TURP has no role in bone pain.",
   "key_note": "One copy had a pen circle on B (Switch to TURP); the answer key marked C, which is correct.",
   "figure": "",
-  "qid": "24-19"
+  "qid": "24-19",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -379,7 +439,10 @@
   "explanation": "LUTS comprise storage symptoms (frequency, urgency, nocturia, urge incontinence) and voiding symptoms (hesitancy, weak stream, straining, terminal dribbling). Dysuria suggests infection or inflammation rather than outflow obstruction.",
   "key_note": "",
   "_new": true,
-  "qid": "24-N1"
+  "qid": "24-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -397,7 +460,10 @@
   "explanation": "Urethral stricture (or bladder neck contracture) is a well-recognised late complication of prostatectomy, especially after instrumentation and infection, and presents with a poor stream and straining. Significant regrowth of adenoma within 5 years is uncommon.",
   "key_note": "",
   "_new": true,
-  "qid": "24-N2"
+  "qid": "24-N2",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -416,7 +482,10 @@
   "explanation": "Prostate cancer spreads preferentially to the axial skeleton (lumbar spine, pelvis, femur) via Batson's vertebral venous plexus, producing osteoblastic (sclerotic) deposits. Lung and liver involvement occur later.",
   "key_note": "",
   "_new": true,
-  "qid": "24-N3"
+  "qid": "24-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -434,7 +503,10 @@
   "explanation": "Painful acute retention with a smooth, symmetrically enlarged prostate in an elderly man is due to BPH. Prostate cancer feels hard and nodular, and a normal neurological examination makes a cord lesion unlikely.",
   "key_note": "",
   "_new": true,
-  "qid": "24-N4"
+  "qid": "24-N4",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -452,7 +524,10 @@
   "explanation": "Acute retention in a man with BPH is commonly precipitated by voluntary postponement of micturition, which overdistends the detrusor. Alcohol, constipation, anticholinergic drugs, surgery/anaesthesia and immobility are other triggers.",
   "key_note": "",
   "_new": true,
-  "qid": "24-N5"
+  "qid": "24-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -470,7 +545,10 @@
   "explanation": "Hesitancy, poor stream, intermittency, straining and terminal dribbling are obstructive (voiding) symptoms. Frequency, nocturia, urgency and urge incontinence are irritative (storage) symptoms.",
   "key_note": "",
   "_new": true,
-  "qid": "24-N6"
+  "qid": "24-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -488,6 +566,9 @@
   "explanation": "Over 95% of prostate cancers are acinar adenocarcinomas; the rarer types are ductal, urothelial, small cell and neuroendocrine tumours, and sarcoma is very rare. Bone secondaries are typically osteoblastic.",
   "key_note": "",
   "_new": true,
-  "qid": "24-N7"
+  "qid": "24-N7",
+  "years": [
+   "2016"
+  ]
  }
 ]

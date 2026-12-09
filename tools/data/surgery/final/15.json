@@ -16,7 +16,11 @@
   "explanation": "Gallstones are the commonest cause of acute pancreatitis (about 50% in most series), followed by alcohol (about 25%). ERCP, drugs and viruses are less common causes.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "15-1"
+  "qid": "15-1",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -35,7 +39,10 @@
   "explanation": "Serum amylase (and lipase) rise in acute pancreatitis; a level over 3 times the upper limit of normal supports the diagnosis. Serum calcium falls, owing to fat saponification.",
   "key_note": "",
   "figure": "",
-  "qid": "15-2"
+  "qid": "15-2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -54,7 +61,10 @@
   "explanation": "Serum lipase is more specific and stays elevated longer than amylase, which is also raised in perforated ulcer, ischaemic bowel, salivary disease and others.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "15-3"
+  "qid": "15-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -73,7 +83,10 @@
   "explanation": "Periumbilical (Cullen's sign) and flank (Grey Turner's sign) bruising result from retroperitoneal haemorrhage tracking along tissue planes, classically in severe acute haemorrhagic pancreatitis; it may also occur with a ruptured AAA or ectopic pregnancy.",
   "key_note": "Paper marked B (mesenteric ischaemia); correct is D, as also given by the compiled key.",
   "figure": "",
-  "qid": "15-4"
+  "qid": "15-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -92,7 +105,11 @@
   "explanation": "In suspected gallstone pancreatitis, transabdominal ultrasound is the key early investigation: it confirms gallstones as the cause (which determines ERCP and cholecystectomy). Serum amylase or lipase confirms pancreatitis; CECT is not needed early unless the diagnosis is in doubt or to assess complications after 72 hours.",
   "key_note": "One paper circled B (contrast CT); compiled key gave E. E is preferred because the question asks about confirming the gallstone cause, which CT can miss; CECT is reserved for diagnostic doubt or complications.",
   "figure": "",
-  "qid": "15-5"
+  "qid": "15-5",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -111,7 +128,10 @@
   "explanation": "In a patient presenting late (3 days) with shock, ileus and a tender epigastric mass, contrast-enhanced CT confirms the diagnosis of pancreatitis, shows necrosis and collections, and excludes other catastrophes such as perforation. Enzymes, especially amylase, may already be falling by day 3.",
   "key_note": "Both copies keyed C (contrast CT). This is defensible for a late (day 3) presentation with shock and an epigastric mass; in a typical early presentation serum lipase or amylase over 3 times normal is the usual confirmatory test.",
   "figure": "",
-  "qid": "15-6"
+  "qid": "15-6",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -130,7 +150,10 @@
   "explanation": "New upper abdominal pain radiating to the back with vomiting after ERCP, with no free gas on erect chest X-ray, suggests post-ERCP pancreatitis (the commonest ERCP complication); check serum amylase or lipase. Retroperitoneal perforation is the differential if enzymes are normal (then CT).",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "15-7"
+  "qid": "15-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -149,7 +172,11 @@
   "explanation": "Ranson's admission criteria: age over 55, WBC over 16,000, glucose over 10 mmol/L, LDH over 350 IU/L and AST over 250 IU/L. Serum amylase has no prognostic value and is not part of any severity score.",
   "key_note": "",
   "figure": "",
-  "qid": "15-8"
+  "qid": "15-8",
+  "years": [
+   "2016",
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -168,7 +195,10 @@
   "explanation": "Ranson's criteria are a prognostic (severity) score, assessed on admission and at 48 hours; they have no diagnostic value and do not include amylase or lipase.",
   "key_note": "",
   "figure": "",
-  "qid": "15-9"
+  "qid": "15-9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -187,7 +217,10 @@
   "explanation": "Revised Atlanta classification: mild has no organ failure; moderately severe has transient organ failure (under 48 hours) or local complications; severe has persistent organ failure lasting over 48 hours.",
   "key_note": "",
   "figure": "",
-  "qid": "15-10"
+  "qid": "15-10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -200,7 +233,10 @@
   "explanation": "Pain in acute pancreatitis should be adequately controlled, and opioids are safe and effective. The compiled key gives IV nalbuphine; morphine or pethidine are equally acceptable, and the old fear of morphine causing sphincter of Oddi spasm has no clinical relevance.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "15-11"
+  "qid": "15-11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -219,7 +255,10 @@
   "explanation": "Hypocalcaemia in acute pancreatitis results from calcium soaps forming in areas of fat necrosis; it gives perioral and peripheral paraesthesia, cramps, and Chvostek's and Trousseau's signs. Serum calcium below 2 mmol/L is a poor prognostic sign.",
   "key_note": "",
   "figure": "",
-  "qid": "15-12"
+  "qid": "15-12",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -238,7 +277,10 @@
   "explanation": "Local complications are confined to and around the pancreas: acute fluid collections, pseudocyst, necrosis (sterile or infected), abscess, and splenic or portal vein thrombosis. ARDS is a systemic complication.",
   "key_note": "",
   "figure": "",
-  "qid": "15-13"
+  "qid": "15-13",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -257,7 +299,10 @@
   "explanation": "A pseudocyst needs about 6 weeks for its wall to mature enough to hold sutures or a stent; many resolve spontaneously during this time.",
   "key_note": "",
   "figure": "",
-  "qid": "15-14"
+  "qid": "15-14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -276,7 +321,10 @@
   "explanation": "A large (over 6 cm), enlarging pseudocyst persisting 6 weeks after pancreatitis needs internal drainage into the stomach (cystogastrostomy), now usually done endoscopically under EUS guidance. Excision is not needed as it has no epithelial lining.",
   "key_note": "",
   "figure": "",
-  "qid": "15-15"
+  "qid": "15-15",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -295,7 +343,10 @@
   "explanation": "A symptomatic pseudocyst (pain, early satiety from gastric compression) is drained, and EUS-guided transmural (cyst-gastric) drainage is now first line. Drainage is ideally done once the wall has matured, around 4-6 weeks.",
   "key_note": "",
   "figure": "",
-  "qid": "15-16"
+  "qid": "15-16",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -314,7 +365,10 @@
   "explanation": "In recurrent (gallstone-related) pancreatitis, ERCP is used therapeutically, to clear bile duct stones or relieve obstruction by sphincterotomy. Diagnosis is now made with MRCP, EUS and CT rather than diagnostic ERCP.",
   "key_note": "",
   "figure": "",
-  "qid": "15-17"
+  "qid": "15-17",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -333,7 +387,10 @@
   "explanation": "Alcohol is the commonest cause of chronic pancreatitis (around 70%), whereas gallstones are the commonest cause of acute pancreatitis.",
   "key_note": "",
   "figure": "",
-  "qid": "15-18"
+  "qid": "15-18",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -352,7 +409,10 @@
   "explanation": "Pain is the dominant presenting feature of chronic pancreatitis, occurring in around 85-90%: epigastric, boring, radiating to the back. Steatorrhoea and diabetes are late features, appearing only after more than 90% of exocrine or endocrine function is lost.",
   "key_note": "Paper marked B (steatorrhoea); correct is D, epigastric pain, which is the commonest presentation.",
   "figure": "",
-  "qid": "15-19"
+  "qid": "15-19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -371,7 +431,10 @@
   "explanation": "Contrast-enhanced CT is the main investigation in chronic pancreatitis, showing calcification, duct dilatation, atrophy and complications. MRCP (with secretin) and EUS are more sensitive for early disease. ERCP, the historical gold standard, is now reserved for therapy because of its complication risk.",
   "key_note": "Paper marked D; the compiled key gave B (ERCP), which reflects older teaching. D follows current Bailey & Love teaching.",
   "figure": "",
-  "qid": "15-20"
+  "qid": "15-20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -390,7 +453,10 @@
   "explanation": "Chronic pancreatitis, especially with calcification, raises the risk of pancreatic adenocarcinoma (around 4% at 20 years); new weight loss, jaundice or change in pain should prompt imaging. Diabetes is already present.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "15-21"
+  "qid": "15-21",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -409,7 +475,10 @@
   "explanation": "CA 19-9 is the tumour marker for pancreatic adenocarcinoma, useful for prognosis and follow-up rather than screening; it is also raised in obstructive jaundice. Smoking is the main modifiable risk factor.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "15-22"
+  "qid": "15-22",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -430,7 +499,10 @@
   "explanation": "Painless jaundice with weight loss and a palpable, smooth, non-tender gallbladder (Courvoisier's law) indicates malignant distal biliary obstruction, most often carcinoma of the pancreatic head.",
   "key_note": "One source copy ticked B (choledocholithiasis) but highlighted A; with a palpable gallbladder A (carcinoma head of pancreas) is correct.",
   "figure": "",
-  "qid": "15-23"
+  "qid": "15-23",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -449,7 +521,10 @@
   "explanation": "Courvoisier's sign (law): in painless jaundice a palpable, non-tender gallbladder is unlikely to be due to stones and suggests malignant obstruction such as pancreatic head cancer. Murphy's sign is for acute cholecystitis; Cullen's for haemorrhagic pancreatitis.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "15-24"
+  "qid": "15-24",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -467,7 +542,10 @@
   "explanation": "A resectable (3 cm, no metastases) adenocarcinoma of the pancreatic head is treated by pancreaticoduodenectomy (Whipple), followed by adjuvant chemotherapy. Cholecystojejunostomy is only a palliative bypass.",
   "key_note": "",
   "figure": "",
-  "qid": "15-25"
+  "qid": "15-25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -486,7 +564,10 @@
   "explanation": "A fit patient with a non-metastatic periampullary cancer should undergo pancreaticoduodenectomy (Whipple), i.e. excision of the pancreatic head and duodenum; periampullary cancers have better resectability and prognosis than pancreatic cancer. Stenting is palliative.",
   "key_note": "A pen mark circled B in one copy; the key gave A, which is correct.",
   "figure": "",
-  "qid": "15-26"
+  "qid": "15-26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -505,7 +586,10 @@
   "explanation": "Encasement of the superior mesenteric artery (over 180 degrees) makes a pancreatic cancer locally advanced and unresectable; proceeding risks an R2 resection with no survival benefit. Abort, palliate the jaundice (stent or bypass) and refer for neoadjuvant or systemic therapy.",
   "key_note": "",
   "figure": "",
-  "qid": "15-27"
+  "qid": "15-27",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -525,7 +609,10 @@
   "explanation": "A gallstone patient with epigastric pain radiating to the back, repeated vomiting, shock (pulse 124, BP 90/60), distension (ileus) and a tender epigastric mass has severe acute (gallstone) pancreatitis; serum amylase or lipase over 3 times normal confirms it.",
   "key_note": "The highlight in one copy was on A (acute cholecystitis) while the printed key gave D; correct is D.",
   "figure": "",
-  "qid": "15-28"
+  "qid": "15-28",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -544,7 +631,10 @@
   "explanation": "A pancreatic head mass with a double duct sign (dilated CBD and pancreatic duct) and painless jaundice in an elderly patient is pancreatic ductal adenocarcinoma. Ampullary carcinoma can also give a double duct sign but no separate pancreatic head mass.",
   "key_note": "",
   "figure": "",
-  "qid": "15-29"
+  "qid": "15-29",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -563,7 +653,10 @@
   "explanation": "Painless obstructive jaundice with a pancreatic head mass needs pancreas-protocol contrast-enhanced CT to stage the tumour and assess resectability (vessel involvement, metastases). Routine preoperative ERCP stenting is avoided unless there is cholangitis, severe jaundice or neoadjuvant therapy is planned.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "15-30"
+  "qid": "15-30",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -583,7 +676,10 @@
   "key_note": "Source cluster C1347 wrongly combined this pancreas question with the thyroid imaging question (which stays in the thyroid chapter); this item covers the pancreas members U0372 and U2189.",
   "figure": "",
   "split_from": "C1347",
-  "qid": "15-31"
+  "qid": "15-31",
+  "years": [
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -601,7 +697,10 @@
   "explanation": "A middle-aged woman with prior biliary colic and a very high amylase (often over 1000 IU/L in biliary cases) most likely has gallstone pancreatitis, the commonest cause overall. Ultrasound should be done to confirm gallstones.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N1"
+  "qid": "15-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -620,7 +719,10 @@
   "explanation": "A pseudocyst is a fluid collection with a non-epithelial wall that matures about 4 weeks after pancreatitis and presents as an epigastric mass with persistent hyperamylasaemia. An abscess would cause fever and sepsis.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N2"
+  "qid": "15-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -638,7 +740,10 @@
   "explanation": "Persistent pain and raised amylase weeks after acute pancreatitis, in an afebrile stable patient, suggest a pseudocyst; confirm with ultrasound or CT. An abscess would be febrile and chronic pancreatitis takes longer to develop.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N3"
+  "qid": "15-N3",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -656,7 +761,10 @@
   "explanation": "The intrapancreatic CBD is encased by fibrosis in the inflamed head of the pancreas, giving a smooth tapering stricture; cancer must still be excluded.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N4"
+  "qid": "15-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -674,7 +782,10 @@
   "explanation": "The portal vein forms behind the pancreatic neck. The uncinate process lies behind the SMV but in front of the IVC and aorta, the splenic artery runs along the upper border, the tail reaches the splenic hilum on the left, and the head is supplied by both coeliac (superior pancreaticoduodenal) and SMA (inferior pancreaticoduodenal) branches.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N5"
+  "qid": "15-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -692,7 +803,10 @@
   "explanation": "Early pulmonary complications of pancreatitis are common: basal atelectasis and pleural effusion from splinting and diaphragmatic irritation occur first, while ARDS and pneumonia come later. Normal amylase does not exclude pancreatitis.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N6"
+  "qid": "15-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -710,7 +824,10 @@
   "explanation": "Amylase rises within hours and normalises in about 3 to 5 days, so a late presenter may have a normal amylase; lipase stays raised longer and is preferred.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N7"
+  "qid": "15-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -727,7 +844,10 @@
   "explanation": "Pseudocysts larger than about 5 to 6 cm, persisting beyond 6 weeks, thick-walled or associated with chronic pancreatitis (calcification) or duct obstruction are unlikely to resolve. Small, single, post-acute pseudocysts often resolve spontaneously.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N8"
+  "qid": "15-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -744,7 +864,10 @@
   "explanation": "Late fever and leukocytosis suggest infected pancreatic necrosis: contrast CT with CT-guided fine-needle aspiration for Gram stain and culture confirms infection. Treatment then follows a step-up approach (antibiotics, percutaneous drainage, minimally invasive necrosectomy) rather than early laparotomy.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N9"
+  "qid": "15-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -761,7 +884,10 @@
   "explanation": "Adequate IV fluid resuscitation (Hartmann's) with electrolyte correction is the key early treatment. Analgesia should not be withheld, nasogastric tubes are only for vomiting or ileus, and octreotide has no proven benefit.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N10"
+  "qid": "15-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -779,7 +905,10 @@
   "explanation": "Glasgow criteria (PANCREAS): PaO2 < 8 kPa, Age > 55, Neutrophils (WBC > 15), Calcium < 2 mmol/L, Renal (urea > 16), Enzymes (LDH > 600, AST > 200), Albumin < 32 g/L, Sugar (glucose > 10 mmol/L). It uses PaO2, not PaCO2.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N11"
+  "qid": "15-N11",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -796,7 +925,10 @@
   "explanation": "Serum lipase is both more sensitive and more specific than amylase and stays elevated longer, so it is preferred, especially in late presenters and alcoholic pancreatitis.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "15-N12"
+  "qid": "15-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -815,7 +947,10 @@
   "explanation": "Ranson admission criteria (non-biliary): age > 55, WBC > 16,000, glucose > 200 mg/dL (11 mmol/L), LDH > 350 IU/L, AST > 250 IU/L. She scores 1 each for age, WBC and glucose, giving 3. Amylase is not part of the score.",
   "key_note": "In one copy the bank starred 8 but highlighted 3; the other copy highlighted 3. Correct is 3: age, WBC and glucose each score 1.",
   "_new": true,
-  "qid": "15-N13"
+  "qid": "15-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -833,7 +968,10 @@
   "explanation": "This is most likely a pseudocyst, a common complication; CECT is the investigation of choice to define it. Pseudocysts are not excised urgently (internal drainage after maturation if symptomatic), can mimic cystic neoplasms, and EUS-guided aspiration is used to analyse cyst fluid.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N14"
+  "qid": "15-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -851,7 +989,10 @@
   "explanation": "CECT is not needed when the diagnosis is clear; it is used to assess suspected local complications (necrosis, collections) or clinical deterioration, ideally after 72 hours. Ultrasound, not CT, is used to detect gallstones.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N15"
+  "qid": "15-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -869,7 +1010,10 @@
   "explanation": "Pseudocysts cause pressure effects (pain, early satiety, gastric outlet or biliary obstruction) and may become infected, rupture or bleed into the cyst (pseudoaneurysm). ARDS is a systemic complication of pancreatitis itself.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N16"
+  "qid": "15-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -886,7 +1030,10 @@
   "explanation": "Sudden severe epigastric pain radiating to the back, often eased by leaning forward, is present in almost all patients. Cullen's and Grey Turner's signs occur in only about 1 to 3% of severe cases.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N17"
+  "qid": "15-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -904,7 +1051,10 @@
   "explanation": "Serum amylase rises within 2 to 12 hours of onset and falls within 3 to 5 days; lipase rises slightly later but remains elevated longer.",
   "key_note": "",
   "_new": true,
-  "qid": "15-N18"
+  "qid": "15-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -922,6 +1072,9 @@
   "explanation": "APACHE II is the most accurate validated severity score, and unlike Ranson and Glasgow it can be calculated on admission and repeated daily. POSSUM and Parsonnet are general surgical and cardiac surgical risk scores.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "15-N19"
+  "qid": "15-N19",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

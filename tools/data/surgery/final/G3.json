@@ -16,7 +16,10 @@
   "explanation": "Total body water is about 60% of body weight in an adult man (about 42 L in a 70 kg man) and about 50-55% in women, who have more fat.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-1"
+  "qid": "G3-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,10 @@
   "explanation": "Two-thirds of total body water (about 28 L) is intracellular, almost all of it in cells outside the vessels. The ECF is one-third (about 14 L), split into interstitial (about 10.5 L) and plasma (about 3.5 L).",
   "key_note": "The paper key marked B (extracellular intravascular); correct is D: the intracellular compartment holds about two-thirds of body water, while plasma is only about 3.5 L.",
   "figure": "",
-  "qid": "G3-2"
+  "qid": "G3-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -52,7 +58,10 @@
   "explanation": "Starling forces: hydrostatic pressure falls along the capillary while plasma oncotic pressure (about 25 mmHg) stays constant, so at the venular end oncotic pressure exceeds hydrostatic pressure and fluid is reabsorbed.",
   "key_note": "Not marked in the source paper; answer by reviewer. Options A, B and D were garbled in the source and have been lightly reconstructed.",
   "figure": "",
-  "qid": "G3-3"
+  "qid": "G3-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -71,7 +80,10 @@
   "explanation": "Saliva, gastric juice, bile, pancreatic juice and succus entericus together come to about 8 L a day, almost all reabsorbed. This explains why high fistulae and obstruction cause such large fluid losses.",
   "key_note": "One copy of the paper highlighted E (12 litres) but the printed key gave C; correct is C, about 8 L/day.",
   "figure": "",
-  "qid": "G3-4"
+  "qid": "G3-4",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -90,7 +102,10 @@
   "explanation": "0.9% saline contains 154 mmol/L each of sodium and chloride (308 mOsm/L). Its high chloride compared with plasma (about 100 mmol/L) causes hyperchloraemic acidosis when given in large volumes.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-5"
+  "qid": "G3-5",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -103,7 +118,10 @@
   "explanation": "Hartmann's (compound sodium lactate) contains Na+ 131, K+ 5, Ca2+ 2, Cl- 111 and lactate 29 mmol/L. It contains no fluoride, magnesium, glucose or bicarbonate as such: lactate is converted to bicarbonate in the liver.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G3-6"
+  "qid": "G3-6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -122,7 +140,10 @@
   "explanation": "The excess chloride in saline lowers the strong ion difference, causing hyperchloraemic (normal anion gap) acidosis, and hyperchloraemia causes renal vasoconstriction. Large volumes also cause interstitial oedema (anasarca). Saline contains no lactate and does not cause lactic acidosis.",
   "key_note": "The paper key marked D (anasarca); correct is C: large-volume saline causes oedema and hyperchloraemic acidosis, not lactic acidosis.",
   "figure": "",
-  "qid": "G3-7"
+  "qid": "G3-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -141,7 +162,11 @@
   "explanation": "Small bowel effluent is roughly isotonic, with sodium around 100-140 mmol/L plus potassium and bicarbonate, so it is replaced volume for volume with an isotonic balanced crystalloid such as Ringer's lactate. Hypertonic saline is for symptomatic severe hyponatraemia.",
   "key_note": "One paper key marked hypertonic saline; correct is D, Ringer's lactate (isotonic crystalloid).",
   "figure": "",
-  "qid": "G3-8"
+  "qid": "G3-8",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -161,7 +186,10 @@
   "explanation": "Holliday-Segar maintenance is 100 ml/kg/day for the first 10 kg (1000 ml/day for a 10 kg child). The dehydration deficit is calculated and given on top of this.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-9"
+  "qid": "G3-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -180,7 +208,10 @@
   "explanation": "Daily sodium maintenance is about 1 mmol/kg/day (70 mmol for a 70 kg adult). In chronic hyponatraemia the serum sodium should not rise by more than 8-10 mmol/L in 24 hours, to avoid osmotic demyelination.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-10"
+  "qid": "G3-10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -199,7 +230,10 @@
   "explanation": "Severe symptomatic hyponatraemia (seizures) needs hypertonic 3% saline boluses to raise sodium by 4-6 mmol/L and stop the seizures, then slow correction (no more than 8-10 mmol/L in 24 hours). Normal saline is too weak, and vasopressin worsens water retention.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-11"
+  "qid": "G3-11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -218,7 +252,10 @@
   "explanation": "Normal serum potassium is about 3.5-5.0 (up to 5.5 in some labs) mmol/L. Potassium is mainly intracellular (about 150 mmol/L inside cells).",
   "key_note": "",
   "figure": "",
-  "qid": "G3-12"
+  "qid": "G3-12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -237,7 +274,10 @@
   "explanation": "Maintenance potassium is about 1 mmol/kg/day (NICE, Bailey & Love), i.e. about 70 mmol/day for a 70 kg man. 40-45 mmol is too little to replace normal daily urinary losses.",
   "key_note": "One paper key and the compiled key marked 40-45 mmol/day, another paper marked 70-80 mmol/day; correct is 70-80 mmol/day, since 1 mmol/kg/day x 70 kg = 70 mmol.",
   "figure": "",
-  "qid": "G3-13"
+  "qid": "G3-13",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -256,7 +296,10 @@
   "explanation": "At about 1 mmol/kg/day, a 50 kg woman needs about 50 mmol of potassium daily.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-14"
+  "qid": "G3-14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -274,7 +317,10 @@
   "explanation": "Hypokalaemia causes smooth and skeletal muscle weakness, so it prolongs postoperative ileus and causes hyporeflexia. Tented T waves and renal failure point to hyperkalaemia.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-15"
+  "qid": "G3-15",
+  "years": [
+   "2016"
+  ]
  },
  {
   "cids": [
@@ -293,7 +339,10 @@
   "explanation": "Nil by mouth without potassium replacement plus vomiting causes hypokalaemia: muscle weakness, paralytic ileus and ECG changes of flattened T waves, ST depression and prominent U waves.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-16"
+  "qid": "G3-16",
+  "years": [
+   "2015"
+  ]
  },
  {
   "cids": [
@@ -312,7 +361,10 @@
   "explanation": "Alkalosis drives potassium into cells in exchange for H+, and the kidney exchanges K+ for Na+ to conserve H+, so hypokalaemia goes with metabolic alkalosis (e.g. gastric outlet obstruction).",
   "key_note": "",
   "figure": "",
-  "qid": "G3-17"
+  "qid": "G3-17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -330,7 +382,10 @@
   "explanation": "Severe hyperkalaemia depolarises the resting membrane potential and causes conduction block, ventricular fibrillation and asystole. It is a consequence of renal failure, not a cause.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-18"
+  "qid": "G3-18",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -349,7 +404,10 @@
   "explanation": "The earliest ECG change of hyperkalaemia is tall peaked (tented) T waves. Later come PR prolongation, P wave loss, QRS widening, a sine wave pattern and VF. U waves and flat T waves mean hypokalaemia.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-19"
+  "qid": "G3-19",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -368,7 +426,10 @@
   "explanation": "Insulin with dextrose (e.g. 10 units soluble insulin in 50 ml of 50% glucose) shifts potassium into cells, lowering serum K+ within 15-30 minutes. Calcium gluconate is given first to protect the myocardium.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-20"
+  "qid": "G3-20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -387,7 +448,10 @@
   "explanation": "Repeated vomiting loses H+ and Cl- from the stomach, causing hypochloraemic hypokalaemic metabolic alkalosis. Metabolic acidosis would point to strangulation or ischaemia with lactate.",
   "key_note": "Not marked in the source paper; the compiled key gave two answers (D and B); correct is B, metabolic alkalosis from vomiting.",
   "figure": "",
-  "qid": "G3-21"
+  "qid": "G3-21",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -406,7 +470,10 @@
   "explanation": "Bailey & Love describes covert compensated hypovolaemia (occult hypoperfusion): normal pulse, BP and urine output but ongoing splanchnic underperfusion and acidosis. It is common after trauma and surgery, and is missed unless lactate or base deficit is checked.",
   "key_note": "Paper keys disagreed (B and C); B is the reviewer's choice, but the question is ambiguous and poorly referenced.",
   "figure": "",
-  "qid": "G3-22"
+  "qid": "G3-22",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -425,7 +492,10 @@
   "explanation": "In mild (compensated) hypovolaemia, tachycardia is often the only sign as sympathetic drive keeps BP up. Marked oliguria, tachypnoea and lactic acidosis appear in moderate to severe shock.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-23"
+  "qid": "G3-23",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -444,7 +514,10 @@
   "explanation": "ATLS classes by blood volume lost: I up to 15%, II 15-30%, III 31-40%, IV over 40%. Class III is the first class with a consistent fall in systolic BP.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-24"
+  "qid": "G3-24",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -463,7 +536,10 @@
   "explanation": "Class I is up to 15%, class II 15-30% (750-1500 ml in a 70 kg adult), class III 31-40% and class IV over 40% of blood volume.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-25"
+  "qid": "G3-25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -483,7 +559,10 @@
   "explanation": "Adult blood volume is about 70 ml/kg (about 5 L in 70 kg). 1000 ml is about 20%, within class II (15-30%, 750-1500 ml).",
   "key_note": "A merged reverse-format variant asked which volume is class II; its paper key D (1500 ml) is the class II/III boundary, so 1000 ml is the unequivocal class II volume.",
   "figure": "",
-  "qid": "G3-26"
+  "qid": "G3-26",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -502,7 +581,10 @@
   "explanation": "A closed femoral shaft fracture can hide 1-1.5 L of blood in the thigh, enough for class II shock (750-1500 ml). A pelvic fracture can lose much more.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-27"
+  "qid": "G3-27",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -521,7 +603,10 @@
   "explanation": "Pulse over 120, hypotension, RR 30-40, urine output 5-15 ml/h and anxiety or confusion fit ATLS class III, 31-40% or 1500-2000 ml. Class IV (over 2000 ml) has negligible urine output and lethargy.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-28"
+  "qid": "G3-28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -541,7 +626,10 @@
   "explanation": "Pelvic fractures can bleed several litres into the retroperitoneum from venous plexuses and fracture surfaces, causing hypovolaemic (haemorrhagic) shock. Management is a pelvic binder, blood and angioembolisation or packing.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-29"
+  "qid": "G3-29",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -561,7 +649,10 @@
   "explanation": "Obstructive shock comes from mechanical obstruction to cardiac filling or outflow: cardiac tamponade, tension pneumothorax and massive pulmonary embolism. A simple pneumothorax does not cause it, haemothorax causes hypovolaemic shock, and cardiomyopathy causes cardiogenic shock.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-30"
+  "qid": "G3-30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -580,7 +671,10 @@
   "explanation": "Nut exposure followed by airway oedema (stridor) and hypotension is anaphylaxis, an IgE-mediated distributive shock. Treatment is IM adrenaline 0.5 mg (1:1000) in adults (300 micrograms in a 6-12-year-old child), airway support and fluids.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-31"
+  "qid": "G3-31",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -599,7 +693,11 @@
   "explanation": "Cervical cord injury (quadriplegia) cuts sympathetic outflow, causing vasodilatation with warm pink peripheries, hypotension and relative bradycardia from unopposed vagal tone. Haemorrhage must still be excluded before hypotension is attributed to the cord injury.",
   "key_note": "Most papers printed pulse 110/min (one 54/min) and some had E as Irreversible shock; the answer in every version is C, neurogenic shock, but tachycardia should prompt a search for concurrent haemorrhage.",
   "figure": "",
-  "qid": "G3-32"
+  "qid": "G3-32",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -618,7 +716,11 @@
   "explanation": "Loss of sympathetic vasomotor tone after cord injury (usually above T6) causes vasodilatation and low systemic vascular resistance. Blood volume is normal but relatively underfilled.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-33"
+  "qid": "G3-33",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -637,7 +739,10 @@
   "explanation": "Vasovagal (neurogenic) syncope comes from a sudden vagal surge, so its hallmark is bradycardia with hypotension, unlike the tachycardia of hypovolaemia. It recovers rapidly once the patient lies flat.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-34"
+  "qid": "G3-34",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -656,7 +761,10 @@
   "explanation": "In perforation peritonitis, Gram-negative endotoxin (LPS) triggers a cytokine cascade, causing vasodilatation and capillary leak: warm, hyperdynamic distributive shock. Hypovolaemia and myocardial depression contribute but are not the root cause.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-35"
+  "qid": "G3-35",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -674,7 +782,10 @@
   "explanation": "Sepsis impairs tissue oxygen extraction and mitochondrial use (cytopathic hypoxia), so cells are hypoxic despite high flow. Gram-positive and fungal organisms also cause it, and early septic shock has a high cardiac output.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-36"
+  "qid": "G3-36",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -693,7 +804,10 @@
   "explanation": "In septic shock, tissues fail to extract oxygen and blood is shunted, so SvO2 rises (often above 75-80%). In hypovolaemic and cardiogenic shock, increased extraction lowers SvO2.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-37"
+  "qid": "G3-37",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -712,7 +826,10 @@
   "explanation": "The Surviving Sepsis Campaign recommends 30 ml/kg of crystalloid for sepsis-induced hypotension or lactate of 4 mmol/L or more, started rapidly in the first hour and completed within 3 hours, with reassessment after each bolus.",
   "key_note": "Paper key B accepted; strictly, guidelines say 30 ml/kg started within the first hour and completed within 3 hours, so no option is exact.",
   "figure": "",
-  "qid": "G3-38"
+  "qid": "G3-38",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -731,7 +848,10 @@
   "explanation": "On reperfusion, Na+/H+ and then Na+/Ca2+ exchange cause intracellular calcium overload, which with oxygen free radicals causes myocardial stunning and contractile dysfunction.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-39"
+  "qid": "G3-39",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -750,7 +870,10 @@
   "explanation": "CVP approximates right atrial pressure, so it reflects both venous return (intravascular volume) and right heart function. A single value is a poor guide, and the trend after a fluid challenge is more useful.",
   "key_note": "Paper keys disagreed (C and D); correct is C, since CVP depends on both volume and right ventricular performance.",
   "figure": "",
-  "qid": "G3-40"
+  "qid": "G3-40",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -769,7 +892,10 @@
   "explanation": "Hourly urine output (at least 0.5 ml/kg/h in adults) via a catheter is a simple, reliable reflection of renal and end-organ perfusion. BP can be maintained by vasoconstriction while organs remain underperfused.",
   "key_note": "The compiled key gave C (mean arterial pressure); the paper's E (urine output) is correct.",
   "figure": "",
-  "qid": "G3-41"
+  "qid": "G3-41",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -788,7 +914,10 @@
   "explanation": "Tachycardia is the earliest compensatory sign of hypovolaemia, and falling heart rate is the earliest clinical sign of response to a fluid bolus, followed by BP and then urine output. A transient CVP rise only shows the bolus was given, not that perfusion has improved.",
   "key_note": "The paper key marked B (increased CVP) and the compiled key E (urine output); the reviewer's answer is C (falling heart rate) as the earliest sign of response, but urine output is the best ongoing measure of perfusion, so the question is ambiguous.",
   "figure": "",
-  "qid": "G3-42"
+  "qid": "G3-42",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -806,7 +935,11 @@
   "explanation": "Primary haemorrhage happens at the time of injury or operation. Reactionary is within 24 hours (slipped ligature or dislodged clot as BP rises), and secondary is at 7-14 days from infection eroding a vessel.",
   "key_note": "Not marked in the source paper; the compiled key letter (C) contradicts its own text (primary haemorrhage); correct is A.",
   "figure": "",
-  "qid": "G3-43"
+  "qid": "G3-43",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -819,7 +952,10 @@
   "explanation": "Reactionary haemorrhage occurs within 24 hours of surgery when rising BP and vasodilatation after recovery dislodge a clot or a ligature slips. It usually needs re-exploration.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G3-44"
+  "qid": "G3-44",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -832,7 +968,10 @@
   "explanation": "Secondary haemorrhage occurs about 7-14 days after surgery or injury when infection erodes a vessel wall (e.g. after an infected wound or pelvic surgery), and is often heralded by a small warning bleed.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G3-45"
+  "qid": "G3-45",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -851,7 +990,10 @@
   "explanation": "The intrinsic (tenase IXa-VIIIa) and extrinsic (tissue factor-VIIa) pathways both activate factor X, the start of the common pathway (X, V, II, I).",
   "key_note": "",
   "figure": "",
-  "qid": "G3-46"
+  "qid": "G3-46",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -870,7 +1012,10 @@
   "explanation": "Uraemic toxins impair platelet adhesion and aggregation (a qualitative defect) even with a normal count. It responds to dialysis and desmopressin.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-47"
+  "qid": "G3-47",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -889,7 +1034,10 @@
   "explanation": "With a very high INR and only minor bleeding in a stable patient, warfarin is withheld and vitamin K given (low dose, IV preferred when bleeding, to avoid valve thrombosis from over-reversal). Prothrombin complex concentrate (or FFP if unavailable) is for major bleeding, and protamine reverses heparin.",
   "key_note": "Paper key A accepted; current guidance prefers low-dose IV vitamin K when there is bleeding.",
   "figure": "",
-  "qid": "G3-48"
+  "qid": "G3-48",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -908,7 +1056,10 @@
   "explanation": "Haemophilia A is factor VIII deficiency; the treatment of choice is recombinant factor VIII concentrate. Among these options, cryoprecipitate is the richest source of factor VIII (with fibrinogen and vWF). Factor IX is for haemophilia B.",
   "key_note": "Paper key B accepted as best among the options; the ideal answer, factor VIII concentrate, is not offered.",
   "figure": "",
-  "qid": "G3-49"
+  "qid": "G3-49",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -927,7 +1078,10 @@
   "explanation": "Desmopressin releases stored factor VIII and vWF and works only in mild haemophilia A; in severe disease there is no factor VIII to release. Without factor VIII concentrate, FFP is the only option here that supplies factor VIII. Factor IX is for haemophilia B.",
   "key_note": "The paper key marked C (DDAVP); this is wrong for severe haemophilia A, where desmopressin is ineffective. A (FFP) is the best of the options, and the ideal answer, recombinant factor VIII, is missing.",
   "figure": "",
-  "qid": "G3-50"
+  "qid": "G3-50",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -945,7 +1099,10 @@
   "explanation": "Red cells are stored at 2-6 C (4 +/- 2 C) for up to 35 days in CPDA-1 or 42 days in SAGM. Platelets are kept at 20-24 C with agitation, and FFP is frozen at -25 C or below.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-51"
+  "qid": "G3-51",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -964,7 +1121,10 @@
   "explanation": "CPDA-1 is the standard anticoagulant-preservative in blood bags (as in Pakistan): citrate anticoagulates, phosphate buffers, dextrose fuels red cell glycolysis and adenine maintains ATP, extending shelf life to 35 days, against 21 days for CPD alone.",
   "key_note": "The paper key marked B (CPD); correct is C, since CPDA-1 (or SAGM additive) is the solution in common use and adenine extends red cell storage.",
   "figure": "",
-  "qid": "G3-52"
+  "qid": "G3-52",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -983,7 +1143,10 @@
   "explanation": "The labile factors V and VIII decay rapidly in stored blood, and platelets are non-functional after about 48 hours at 4 C. That is why massive transfusion needs FFP and platelets.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-53"
+  "qid": "G3-53",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1002,7 +1165,10 @@
   "explanation": "Pakistan has one of the highest hepatitis C prevalences in the world, and screening is inconsistent in some centres, so HCV is the main transfusion-transmitted infection risk.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-54"
+  "qid": "G3-54",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1020,7 +1186,10 @@
   "explanation": "Dextrans coat red cells, causing rouleaux and interfering with grouping and cross-matching, so a sample should be taken before they are given. Group O is the universal donor, and the cross-match sample should be fresh (within 72 hours).",
   "key_note": "",
   "figure": "",
-  "qid": "G3-55"
+  "qid": "G3-55",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1033,7 +1202,10 @@
   "explanation": "Group O RhD-negative red cells lack A, B and D antigens, so they can be given to anyone in an emergency (O RhD-positive is acceptable for males and older women). Type-specific blood is used as soon as the group is known.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G3-56"
+  "qid": "G3-56",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1046,7 +1218,10 @@
   "explanation": "In class III/IV haemorrhage, oxygen delivery is restored with blood, not crystalloid: uncross-matched O-negative red cells immediately, followed by balanced blood components and definitive control of bleeding.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G3-57"
+  "qid": "G3-57",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1064,7 +1239,11 @@
   "explanation": "Traditional teaching: FFP is not a volume expander and is given only to correct coagulopathy, while crystalloid, colloid and blood restore volume.",
   "key_note": "Not marked in the source paper; C follows the compiled key and traditional teaching, but under modern ATLS damage control resuscitation FFP is given with red cells in haemorrhagic shock, so the question is dated.",
   "figure": "",
-  "qid": "G3-58"
+  "qid": "G3-58",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1083,7 +1262,10 @@
   "explanation": "Damage control resuscitation uses plasma, platelets and red cells in a 1:1:1 ratio (PROPPR trial) to mimic whole blood and prevent dilutional coagulopathy, with tranexamic acid and minimal crystalloid.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-59"
+  "qid": "G3-59",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1102,7 +1284,11 @@
   "explanation": "Generalised oozing in a massively bleeding trauma patient means dilutional and consumptive coagulopathy, and FFP replaces all clotting factors. Platelets and cryoprecipitate are added when the count is below 50-75 x 10^9/L or fibrinogen is below 1.5 g/L.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-60"
+  "qid": "G3-60",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -1121,7 +1307,10 @@
   "explanation": "FFP contains all the plasma coagulation factors (including the labile V and VIII, fibrinogen and XII), plus albumin and immunoglobulins, but no platelets.",
   "key_note": "Not marked in the source paper; the compiled key gave C (both A and B); the question is flawed because factor XII and factor VIII/fibrinogen are themselves coagulation factors, so B is the most complete single answer.",
   "figure": "",
-  "qid": "G3-61"
+  "qid": "G3-61",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1139,7 +1328,10 @@
   "explanation": "Massive transfusion (e.g. replacing one blood volume in 24 hours) causes dilutional coagulopathy and thrombocytopenia. Other complications are hypothermia, hypocalcaemia (citrate), hyperkalaemia and acidosis.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-62"
+  "qid": "G3-62",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1158,7 +1350,10 @@
   "explanation": "Potassium leaks from stored red cells (high K+ in old units), so rapid massive transfusion can cause hyperkalaemia. Cold blood causes hypothermia, not hyperthermia, and citrate causes hypocalcaemia.",
   "key_note": "The compiled key gave hypothermia, which is not among the options; the paper's B (hyperkalaemia) is correct.",
   "figure": "",
-  "qid": "G3-63"
+  "qid": "G3-63",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -1177,7 +1372,10 @@
   "explanation": "Citrate in stored blood chelates ionised calcium, and hypocalcaemia causes myocardial depression, hypotension, arrhythmias and worsened coagulopathy (part of the lethal diamond). Ionised calcium is monitored and replaced with IV calcium.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-64"
+  "qid": "G3-64",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -1196,7 +1394,11 @@
   "explanation": "Rapid transfusion in an elderly patient with chronic anaemia causes transfusion-associated circulatory overload (TACO), i.e. pulmonary oedema. Such patients should be transfused slowly (e.g. 1 unit over 3-4 hours) with diuretic cover.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G3-65"
+  "qid": "G3-65",
+  "years": [
+   "2017",
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -1215,7 +1417,10 @@
   "explanation": "Clerical and identification errors (wrong blood in tube, wrong patient) are the commonest cause of ABO-incompatible haemolytic reactions, as SHOT data consistently show. The commonest reaction overall is febrile non-haemolytic.",
   "key_note": "",
   "figure": "",
-  "qid": "G3-66"
+  "qid": "G3-66",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -1234,7 +1439,10 @@
   "explanation": "Flow through a cannula is proportional to the fourth power of the radius and inversely proportional to its length (Poiseuille's law), so short, wide-bore cannulas give the fastest infusion. Colloids are not superior to crystalloids, and resuscitation is not delayed while the cause is sought.",
   "key_note": "Not marked in the source paper; compiled key E agrees.",
   "figure": "",
-  "qid": "G3-67"
+  "qid": "G3-67",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -1252,7 +1460,10 @@
   "explanation": "In haemorrhagic shock sympathetic vasoconstriction diverts flow away from skin, gut, kidneys and liver, while coronary (and cerebral) flow is preserved by autoregulation and local metabolic vasodilatation, so the heart receives a proportionately greater share of cardiac output.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N1"
+  "qid": "G3-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1270,7 +1481,10 @@
   "explanation": "Peripheral vasoconstriction is a compensatory mechanism that maintains blood pressure, it does not lower it. Blood pressure is a poor, late marker of shock: young patients compensate until late, hypertensives may look 'normal' and beta-blockers blunt tachycardia.",
   "key_note": "As printed, option A read 'Hypotension is one of the first signs of shock', which is also false; it was reworded to 'a late sign' so that C (the bank's starred and highlighted answer) is the single false statement.",
   "_new": true,
-  "qid": "G3-N2"
+  "qid": "G3-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1292,7 +1506,10 @@
   "explanation": "A warmed isotonic balanced crystalloid (Ringer's lactate/Hartmann's) is the initial fluid in trauma while blood is arranged; dextrose solutions distribute into the intracellular space and do not expand the circulation, and starches/colloids offer no survival benefit and carry renal and coagulation risks.",
   "key_note": "Copies of this question carried conflicting marks: one copy starred normal saline but highlighted Ringer's lactate, another starred sodium chloride but highlighted Ringer's lactate. Correct is Ringer's lactate, the balanced crystalloid of choice (large volumes of saline cause hyperchloraemic acidosis).",
   "_new": true,
-  "qid": "G3-N3"
+  "qid": "G3-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1310,7 +1527,10 @@
   "explanation": "Maintenance is about 35 ml/kg/day: 35 x 70 = 2450 ml. The Holliday-Segar 4-2-1 rule gives the same: 1000 + 500 + (50 x 20) = 2500 ml/day, i.e. about 2.5 L.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N4"
+  "qid": "G3-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1328,7 +1548,10 @@
   "explanation": "Sodium deficit = total body water x (desired Na minus actual Na) = (0.6 x 60) x (140 - 120) = 36 x 20 = 720 mEq. Correction must be slow (no more than about 8-10 mEq/L in 24 hours) to avoid osmotic demyelination.",
   "key_note": "Bank starred A (20 mEq); correct is D, because 20 is only the concentration gap and must be multiplied by total body water (36 L): 36 x 20 = 720 mEq.",
   "_new": true,
-  "qid": "G3-N5"
+  "qid": "G3-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1346,7 +1569,10 @@
   "explanation": "Cord injury above T6 interrupts the thoracolumbar sympathetic outflow, causing loss of vasomotor tone (vasodilatation, hypotension) and unopposed vagal bradycardia; the parasympathetic supply is preserved.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N6"
+  "qid": "G3-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1364,7 +1590,10 @@
   "explanation": "Excess free water (oral water plus hypotonic IV fluid) on top of stress-related ADH release in an elderly patient causes dilutional hyponatraemia, presenting with confusion and drowsiness.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N7"
+  "qid": "G3-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1382,7 +1611,10 @@
   "explanation": "Back pain, collapse and a distended abdomen in an elderly man suggest a ruptured abdominal aortic aneurysm: haemorrhagic (hypovolaemic) shock, which partly responds to fluid.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N8"
+  "qid": "G3-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1400,7 +1632,10 @@
   "explanation": "Haemoglobin does not fall immediately after acute bleeding (haemodilution takes hours), so a low value 15 minutes after injury in a haemodynamically normal patient reflects pre-existing anaemia, which needs investigation rather than transfusion (while he is observed for abdominal injury).",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N9"
+  "qid": "G3-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1418,7 +1653,11 @@
   "explanation": "After trauma, shock is haemorrhagic (hypovolaemic) until proven otherwise; tachycardia and tachypnoea with a preserved BP indicate compensated (class II) haemorrhage, as young patients maintain BP until late.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N10"
+  "qid": "G3-N10",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -1436,7 +1675,10 @@
   "explanation": "Flattened T waves with lethargy after bowel surgery indicate hypokalaemia; treat with potassium chloride added to saline, infused no faster than about 10-20 mmol/hour peripherally.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N11"
+  "qid": "G3-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1455,7 +1697,10 @@
   "explanation": "Citrate in stored blood chelates ionised calcium, causing symptomatic hypocalcaemia (perioral paraesthesia, tetany, Chvostek sign) during massive transfusion; treat with IV 10% calcium gluconate (or chloride).",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N12"
+  "qid": "G3-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1473,7 +1718,10 @@
   "explanation": "ATLS class I haemorrhage is loss of up to 15% of blood volume (up to 750 ml), with minimal physiological change; class II is 15-30%, class III 30-40% and class IV more than 40%.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N13"
+  "qid": "G3-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1491,7 +1739,10 @@
   "explanation": "Massive transfusion protocols deliver red cells with plasma and platelets in a balanced (about 1:1:1) ratio to prevent dilutional coagulopathy; uncross-matched O blood is used without waiting for typing, and coagulopathy is common (around a quarter or more of severely injured patients).",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N14"
+  "qid": "G3-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1509,7 +1760,10 @@
   "explanation": "Hypotension with marked tachycardia and confusion is ATLS class III haemorrhage, 30-40% of blood volume (about 1500-2000 ml in a 70 kg adult). Class IV (over 40%) produces lethargy and a markedly decreased BP, and 55% is near-fatal.",
   "key_note": "Bank starred E (55%); correct is D, because hypotension, marked tachycardia and confusion define class III (30-40%) haemorrhage.",
   "_new": true,
-  "qid": "G3-N15"
+  "qid": "G3-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1527,7 +1781,10 @@
   "explanation": "When peripheral and central access fail in a shocked infant, intraosseous cannulation (proximal tibia) is quick and reliable, and all resuscitation fluids and drugs can be given through it.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N16"
+  "qid": "G3-N16",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1546,7 +1803,10 @@
   "explanation": "Total body water is about 60% of body weight, roughly 42 litres in a 70 kg man. ECF is about 14 litres and plasma about 3 litres (5 litres is total blood volume), sodium requirement is about 1 mmol/kg/day, and energy expenditure rises after major surgery.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N17"
+  "qid": "G3-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1564,7 +1824,10 @@
   "explanation": "Normal ECF pH is 7.35-7.45; shock, cardiac arrest and peritonitis cause metabolic (lactic) acidosis, which lowers pH, so acid-base status (arterial blood gases) should be monitored in critically ill patients.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N18"
+  "qid": "G3-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1582,7 +1845,10 @@
   "explanation": "Obstruction, burns, peritonitis and pancreatitis cause large third-space and external ECF losses; hepatic coma is not a cause of acute ECF loss.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N19"
+  "qid": "G3-N19",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1600,7 +1866,10 @@
   "explanation": "Reduced circulating volume gives a low CVP with collapsed neck veins, cold clammy peripheries and oliguria; hypovolaemia can also follow non-haemorrhagic losses such as vomiting, diarrhoea or burns.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N20"
+  "qid": "G3-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1619,7 +1888,10 @@
   "explanation": "Water is lost in urine, faeces and insensibly through skin and lungs; saliva is swallowed and reabsorbed in the gut, so it is not a net route of loss.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N21"
+  "qid": "G3-N21",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1638,7 +1910,10 @@
   "explanation": "CPDA-1 contains sodium citrate (and citric acid), sodium phosphate, dextrose and adenine. Citrate works by chelating calcium, so calcium is never added.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N22"
+  "qid": "G3-N22",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1657,7 +1932,10 @@
   "explanation": "0.9% saline (about 308 mOsm/L) plus 5% dextrose (about 278 mOsm/L) gives roughly 586 mOsm/L, hypertonic in the bag; its 200 kcal/L has little nutritive value and it is not a resuscitation fluid.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N23"
+  "qid": "G3-N23",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1674,7 +1952,10 @@
   "explanation": "Massive pulmonary embolism causes obstructive shock by blocking right ventricular outflow; the others cause hypovolaemia through third-space or vomiting losses.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N24"
+  "qid": "G3-N24",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1692,7 +1973,10 @@
   "explanation": "Surgical septic shock most often follows gastrointestinal (peritonitis, anastomotic leak) and genitourinary infections; it can be caused by Gram-positive, Gram-negative or fungal organisms, carries high mortality and needs source control plus resuscitation as well as antibiotics.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N25"
+  "qid": "G3-N25",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1710,7 +1994,10 @@
   "explanation": "Acute haemolytic reactions result from ABO incompatibility (usually clerical error), start early in the transfusion and cause fever, loin pain, hypotension and haemoglobinuria; thrombophlebitis at the cannula site is a local cannula complication, not a transfusion reaction.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N26"
+  "qid": "G3-N26",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1729,7 +2016,10 @@
   "explanation": "Peripheral oedema is water excess (retention) in the interstitial space; diabetes insipidus (including after head injury), sweating and poor intake all cause water depletion.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N27"
+  "qid": "G3-N27",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1747,7 +2037,10 @@
   "explanation": "Repeated vomiting loses gastric HCl and causes hypochloraemic hypokalaemic metabolic alkalosis; diarrhoea and intestinal fistulae lose bicarbonate, renal failure retains acid and shock produces lactic acidosis.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N28"
+  "qid": "G3-N28",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1764,7 +2057,10 @@
   "explanation": "Protamine sulphate binds and neutralises unfractionated heparin (1 mg per 100 units, maximum 50 mg); FFP and vitamin K are used for warfarin reversal.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N29"
+  "qid": "G3-N29",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1781,7 +2077,10 @@
   "explanation": "Bleeding into a body cavity after blunt abdominal trauma is concealed (internal) haemorrhage. Venous blood is dark red, bleeding during surgery is primary haemorrhage and secondary haemorrhage occurs 7-14 days later due to infection.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N30"
+  "qid": "G3-N30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1798,7 +2097,10 @@
   "explanation": "Insensible loss is roughly 500-600 ml from the skin plus about 400 ml from the lungs, i.e. about 800-1000 ml/day, increasing by about 10% per degree Celsius of fever.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N31"
+  "qid": "G3-N31",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1817,7 +2119,10 @@
   "explanation": "The incubation period of hepatitis B is 6 weeks to 6 months, averaging about 60-90 days (around three months).",
   "key_note": "Copies of this question disagree: one copy underlined three months, another starred six weeks. Correct is three months, the average incubation period; six weeks is only the lower limit.",
   "_new": true,
-  "qid": "G3-N32"
+  "qid": "G3-N32",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1835,7 +2140,10 @@
   "explanation": "Thrombocytopenia is the commonest cause of abnormal bleeding in surgical patients and the platelet count is a quick, reliable screen; bleeding and clotting times are crude and poorly reproducible, and PT/APTT each test only part of the cascade.",
   "key_note": "Not marked with * or highlight in the source bank (platelet count is in bold); answer by reviewer.",
   "_new": true,
-  "qid": "G3-N33"
+  "qid": "G3-N33",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1854,7 +2162,10 @@
   "explanation": "Normal CVP is about 3-8 cmH2O (roughly 2-6 mmHg) measured from the mid-axillary line; 8-12 mmHg is the resuscitation target in septic shock, not the normal value.",
   "key_note": "Copies disagree: one copy highlighted 8-12 cm saline, the other starred (and bolded) 5-8 cm saline. Correct is B, 5-8 cm saline; 8-12 is a resuscitation target in mmHg, not the normal range.",
   "_new": true,
-  "qid": "G3-N34"
+  "qid": "G3-N34",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1872,7 +2183,10 @@
   "explanation": "She is in hypovolaemic shock from vomiting and needs rapid isotonic crystalloid; Ringer's lactate is the only isotonic crystalloid offered (0.9% saline with added potassium would also suit gastric losses). Dextrose solutions do not stay intravascular and blood is not needed for non-haemorrhagic loss.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N35"
+  "qid": "G3-N35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1890,7 +2204,10 @@
   "explanation": "Normal urine output is about 0.5-1 ml/kg/hour, i.e. about 1-2 L/day. Insensible loss is about 800-1000 ml/day, sodium requirement about 1 mmol/kg/day (70 mmol), protein about 1 g/kg/day and tidal volume about 500 ml.",
   "key_note": "Bank starred C (agreed). Option B originally read 'Sodium requirement is 70 mEq/day', which is also correct (1 mmol/kg/day x 70 kg), so it was changed to 300 mEq/day to leave one best answer.",
   "_new": true,
-  "qid": "G3-N36"
+  "qid": "G3-N36",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1908,7 +2225,10 @@
   "explanation": "Normal serum sodium is 135-145 mEq/L; 3.5-5.5 mEq/L is the normal potassium range.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N37"
+  "qid": "G3-N37",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1926,7 +2246,10 @@
   "explanation": "Stored blood is acidic and potassium-rich (hyperkalaemia, acidosis) and its citrate causes hypocalcaemia, while ABO incompatibility causes haemolytic reactions; serum sickness is a reaction to foreign (animal) serum such as antitoxins, not a feature of blood transfusion.",
   "key_note": "Bank underlined hyperkalaemia; correct is A, because hyperkalaemia is a well-recognised complication of stored or massive transfusion, whereas serum sickness is not.",
   "_new": true,
-  "qid": "G3-N38"
+  "qid": "G3-N38",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1945,7 +2268,10 @@
   "explanation": "Shock is defined as inadequate tissue perfusion and cellular oxygenation leading to anaerobic metabolism; volume may be normal (cardiogenic), BP preserved early, vessels dilated (septic, neurogenic), cardiac output high in septic shock, and the tissues become acidotic.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N39"
+  "qid": "G3-N39",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1963,7 +2289,10 @@
   "explanation": "Hypovolaemia triggers sympathetic tachycardia, vasoconstriction, sweating and air hunger; bradycardia suggests neurogenic or vasovagal shock (or a pre-terminal state).",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N40"
+  "qid": "G3-N40",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1981,7 +2310,12 @@
   "explanation": "Haemorrhagic shock causes anaerobic metabolism and lactic acidosis, which consumes bicarbonate; tachypnoea is respiratory compensation and does not raise pH above normal. ADH and aldosterone increase water and sodium retention, and catecholamines promote glycogenolysis, not glycogen synthesis.",
   "key_note": "Copies disagree: one highlighted respiratory alkalosis / increased pH, another starred and highlighted decreased serum bicarbonate. Correct is B, because the primary disturbance in class III shock is lactic metabolic acidosis; the tachypnoea is compensatory.",
   "_new": true,
-  "qid": "G3-N41"
+  "qid": "G3-N41",
+  "years": [
+   "2016",
+   "2019",
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -1999,7 +2333,10 @@
   "explanation": "Allergic, febrile and haemolytic reactions and infection can follow any single unit; hypothermia is a complication of rapid massive transfusion of cold blood.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N42"
+  "qid": "G3-N42",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -2017,7 +2354,10 @@
   "explanation": "Massive transfusion is replacement of one blood volume (about 10 units) in 24 hours; alternative definitions are 50% of blood volume in 3 hours or 4 units in 1 hour.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N43"
+  "qid": "G3-N43",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2036,7 +2376,10 @@
   "explanation": "Tall peaked (tented) T waves are the earliest ECG sign of hyperkalaemia, common in renal failure; hypokalaemia gives flat T waves and U waves.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N44"
+  "qid": "G3-N44",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -2054,7 +2397,10 @@
   "explanation": "Restrictive transfusion practice transfuses at Hb below 7-8 g/dl (higher thresholds only with cardiac disease or active bleeding); the old '10/30 rule' is obsolete.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N45"
+  "qid": "G3-N45",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2072,7 +2418,10 @@
   "explanation": "Haemorrhage is controlled by pressure, ligation or repair, with fluids and blood to restore volume; antibiotics may prevent wound infection but play no part in treating the bleeding.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N46"
+  "qid": "G3-N46",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2090,7 +2439,10 @@
   "explanation": "A femoral shaft fracture can lose up to 1500 ml; tachycardia with a normal BP indicates compensated (class I to II) haemorrhage, since BP falls only in class III.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N47"
+  "qid": "G3-N47",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -2108,7 +2460,10 @@
   "explanation": "HBsAg becomes detectable 1-10 weeks after exposure, weeks before symptoms; persistence beyond six months defines chronic infection. Of the options, two weeks is the best fit.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N48"
+  "qid": "G3-N48",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2126,7 +2481,10 @@
   "explanation": "Vomiting and intestinal obstruction lose potassium (in vomitus and via renal compensation for alkalosis), giving hypokalaemic hypochloraemic metabolic alkalosis.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N49"
+  "qid": "G3-N49",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -2144,7 +2502,11 @@
   "explanation": "Bleeding about 7-14 days after surgery (here day six) is secondary haemorrhage, due to infection eroding vessels or sloughing of ligatures; reactionary haemorrhage occurs within 24 hours.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N50"
+  "qid": "G3-N50",
+  "years": [
+   "2016",
+   "2019"
+  ]
  },
  {
   "ncids": [
@@ -2162,7 +2524,10 @@
   "explanation": "The long saphenous vein just anterior to the medial malleolus is the classic venous cutdown site because its position is constant and superficial.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N51"
+  "qid": "G3-N51",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2180,7 +2545,10 @@
   "explanation": "Children need glucose as well as sodium in maintenance fluid, traditionally 0.45% saline with glucose; current guidance (NICE) prefers isotonic saline with glucose to reduce hyponatraemia, while plain 5% dextrose is dangerous.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N52"
+  "qid": "G3-N52",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2198,7 +2566,10 @@
   "explanation": "Group AB has no anti-A or anti-B antibodies in plasma so can receive red cells of any ABO group; group O negative is the universal red cell donor.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N53"
+  "qid": "G3-N53",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2216,7 +2587,10 @@
   "explanation": "Pancreatic juice contains about 100-120 mmol/L of bicarbonate to neutralise gastric acid, so pancreatic fistulae cause metabolic acidosis.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N54"
+  "qid": "G3-N54",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2233,7 +2607,10 @@
   "explanation": "Hypokalaemia causes muscle weakness, hypotonia, paralytic ileus (distension), arrhythmias and ECG changes (flat T, ST depression, U waves, apparent QT prolongation); it does not cause hyperkinetic movements.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N55"
+  "qid": "G3-N55",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2250,7 +2627,10 @@
   "explanation": "Alkalosis increases albumin binding of calcium, lowering ionised calcium (tetany); hypokalaemia drives H+ into cells and increases renal H+ excretion, perpetuating alkalosis.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N56"
+  "qid": "G3-N56",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2267,7 +2647,10 @@
   "explanation": "Reactionary haemorrhage occurs within 24 hours of surgery, when BP rises and vessels open up or a ligature slips; after thyroidectomy it can cause airway-compressing haematoma.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N57"
+  "qid": "G3-N57",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2285,7 +2668,10 @@
   "explanation": "A clot the size of a clenched fist represents about 500 ml of blood loss, a useful bedside rule for estimating haemorrhage.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N58"
+  "qid": "G3-N58",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2303,7 +2689,10 @@
   "explanation": "A standard donation in Pakistani blood banks is about 350 ml (450 ml in many Western services), collected into about 49-63 ml of CPDA-1 anticoagulant.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N59"
+  "qid": "G3-N59",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2320,7 +2709,10 @@
   "explanation": "Isolated fever and mild tachycardia without hypotension, loin pain or rash is a febrile non-haemolytic reaction to donor leucocyte cytokines; slow the transfusion and give paracetamol after excluding haemolysis.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N60"
+  "qid": "G3-N60",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2337,7 +2729,10 @@
   "explanation": "Dilutional and consumptive coagulopathy after massive transfusion is managed with platelets, FFP, cryoprecipitate and calcium (to replace citrate-bound calcium); heparin is reserved for selected DIC with thrombosis, while steroids have no role.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N61"
+  "qid": "G3-N61",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2356,7 +2751,10 @@
   "explanation": "Asymptomatic postoperative dilutional hyponatraemia is treated by stopping hypotonic fluids and restricting free water; hypertonic saline is reserved for severe symptoms such as seizures or coma.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N62"
+  "qid": "G3-N62",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2373,7 +2771,10 @@
   "explanation": "High pH with high bicarbonate is metabolic alkalosis; a normal PCO2 means it is not yet respiratory compensated (compensation would raise PCO2 by hypoventilation).",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N63"
+  "qid": "G3-N63",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2391,7 +2792,10 @@
   "explanation": "Treatment aims to interrupt the inflammatory cascade (hypoxia, mediator release, coagulation and complement activation) before damage is fixed; once microvascular occlusion is established it is not reversible by intervention.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N64"
+  "qid": "G3-N64",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2409,7 +2813,10 @@
   "explanation": "Central diabetes insipidus causes loss of free water and hypernatraemia; GI losses replaced with water and SIADH cause hyponatraemia.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N65"
+  "qid": "G3-N65",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2427,7 +2834,10 @@
   "explanation": "Respiratory alkalosis results from hyperventilation lowering PaCO2 (anxiety, altitude, fever, sepsis, excessive mechanical ventilation); pituitary adenomas are not a cause.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N66"
+  "qid": "G3-N66",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2445,7 +2855,10 @@
   "explanation": "Respiratory acidosis is CO2 retention from hypoventilation (residual neuromuscular block, opioids, inadequate ventilation, cardiac arrest); full reversal of muscle relaxants restores ventilation and prevents it.",
   "key_note": "Bank highlighted D but the 'Correct Answer' line says E; correct is D, because prolonged cardiac arrest does cause CO2 retention (respiratory acidosis), whereas full reversal of relaxants does not.",
   "_new": true,
-  "qid": "G3-N67"
+  "qid": "G3-N67",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2462,7 +2875,10 @@
   "explanation": "Gut-derived Gram-negative bacteria, chiefly E. coli, release lipopolysaccharide endotoxin, the classic trigger of septic shock and MODS in surgical patients.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N68"
+  "qid": "G3-N68",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2480,7 +2896,10 @@
   "explanation": "PaCO2 is inversely proportional to alveolar ventilation; a normal value (35-45 mmHg) means ventilation is adequate. Oxygenation is judged from PaO2, not PaCO2.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N69"
+  "qid": "G3-N69",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2498,7 +2917,10 @@
   "explanation": "IV calcium gluconate stabilises the myocardial membrane within minutes but does not change serum potassium; insulin-dextrose and bicarbonate shift potassium into cells and resins remove it from the body.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N70"
+  "qid": "G3-N70",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2515,7 +2937,10 @@
   "explanation": "Baroreceptors work mainly at 60-160 mmHg and chemoreceptors below about 80 mmHg, but when arterial pressure falls below about 60 mmHg (maximal at 15-20 mmHg) the CNS ischaemic response produces the most powerful sympathetic discharge.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N71"
+  "qid": "G3-N71",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2533,7 +2958,10 @@
   "explanation": "Prolonged hypoperfusion forces anaerobic glycolysis (lactic acidosis), and failure of the Na/K ATPase with cell injury releases potassium (hyperkalaemia).",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N72"
+  "qid": "G3-N72",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2551,7 +2979,10 @@
   "explanation": "Early distributive (septic) shock causes peripheral vasodilatation, so the peripheries are warm with a brisk capillary refill despite inadequate tissue oxygenation.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N73"
+  "qid": "G3-N73",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -2569,7 +3000,10 @@
   "explanation": "Ongoing bleeding leads to the lethal triad and physiological exhaustion; the priority is early haemorrhage control (surgery or angioembolisation) with damage control resuscitation, while tranexamic acid is only an adjunct and cold fluids worsen coagulopathy.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N74"
+  "qid": "G3-N74",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -2587,7 +3021,10 @@
   "explanation": "Circulating platelets survive about 7-10 days before removal by the spleen; stored platelet concentrates last only 5-7 days at 22 C.",
   "key_note": "Bank bolded E (10-15 days); correct is D, because platelet lifespan is 7-10 days.",
   "_new": true,
-  "qid": "G3-N75"
+  "qid": "G3-N75",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -2605,7 +3042,10 @@
   "explanation": "Among these options, transfusion-transmitted viral hepatitis (especially hepatitis C in Pakistan) is the most common serious infectious risk; in screened Western supplies bacterial contamination of platelets is now the leading infectious cause of death.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N76"
+  "qid": "G3-N76",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -2623,7 +3063,10 @@
   "explanation": "Insensible loss is about 900-1000 ml/day: roughly 500-600 ml through the skin and 300-400 ml through the lungs, so about 60% (two-thirds) is via the skin.",
   "key_note": "Bank bolded D (75%); correct is C, because standard figures give about 600 ml of 1000 ml (about 60%) through the skin.",
   "_new": true,
-  "qid": "G3-N77"
+  "qid": "G3-N77",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2640,7 +3083,10 @@
   "explanation": "Septic shock results from bacterial toxins (classically Gram-negative endotoxin) triggering a dysregulated cytokine and inflammatory response, not from antibodies. Warm (hyperdynamic) shock progresses to cold (hypodynamic) shock in late stages.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N78"
+  "qid": "G3-N78",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -2657,6 +3103,9 @@
   "explanation": "Incompatibility reactions, viral transmission and dilutional coagulopathy (after massive transfusion) are well-recognised transfusion complications. Septic shock from bacterially contaminated blood is possible but very rare, so it is the least likely.",
   "key_note": "",
   "_new": true,
-  "qid": "G3-N79"
+  "qid": "G3-N79",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

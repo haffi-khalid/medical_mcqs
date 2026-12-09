@@ -17,7 +17,10 @@
   "explanation": "Polyhydramnios plus bile-stained vomiting on day 1 and gas only in the stomach and first part of duodenum (double bubble) means duodenal atresia distal to the ampulla. Pyloric stenosis causes non-bilious vomiting at 3-6 weeks.",
   "key_note": "One paper version keyed B (duodenal atresia); the other source paper was unmarked.",
   "figure": "",
-  "qid": "G13-1"
+  "qid": "G13-1",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -36,7 +39,10 @@
   "explanation": "Duodenal atresia is treated, after resuscitation and NG decompression, by duodenoduodenostomy (Kimura diamond-shaped anastomosis) bypassing the obstruction. Gastrojejunostomy is avoided because of blind loop and marginal ulcer problems; pyloromyotomy is for pyloric stenosis.",
   "key_note": "",
   "figure": "",
-  "qid": "G13-2"
+  "qid": "G13-2",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -56,7 +62,10 @@
   "explanation": "Failure to pass meconium in the first 48 hours, chronic constipation since birth, abdominal distension and an empty rectum on examination (often with explosive decompression) with dilated colon and a transition zone to a narrow distal segment is Hirschsprung disease (aganglionosis of the distal bowel starting at the internal sphincter). Functional constipation typically has a loaded rectum.",
   "key_note": "",
   "figure": "",
-  "qid": "G13-3"
+  "qid": "G13-3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -76,7 +85,10 @@
   "explanation": "Rectal biopsy showing absent ganglion cells and increased acetylcholinesterase-positive nerve fibres confirms Hirschsprung disease. Suction rectal biopsy is the test of choice in infants as it needs no anaesthetic; full thickness biopsy is reserved for older children or equivocal results. Barium enema shows the transition zone but does not confirm the diagnosis.",
   "key_note": "",
   "figure": "",
-  "qid": "G13-4"
+  "qid": "G13-4",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -95,7 +107,10 @@
   "explanation": "An ingested coin in an asymptomatic child is located with plain X-rays of the chest (including neck) and abdomen; a coin seen en face in the oesophagus needs endoscopic removal, while one beyond the stomach is usually left to pass. Barium is unnecessary and can obscure later endoscopy.",
   "key_note": "",
   "figure": "",
-  "qid": "G13-5"
+  "qid": "G13-5",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -114,7 +129,12 @@
   "explanation": "Young children have a large surface area to body weight ratio, little subcutaneous fat and limited thermoregulation, so they lose heat rapidly in the cold theatre under anaesthesia; warm the theatre, fluids and use warming blankets.",
   "key_note": "",
   "figure": "",
-  "qid": "G13-6"
+  "qid": "G13-6",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -132,7 +152,10 @@
   "explanation": "Absence of ganglion cells in the submucosal and myenteric plexuses on rectal biopsy is diagnostic of Hirschsprung disease. Ogilvie's syndrome is colonic pseudo-obstruction in elderly ill adults.",
   "key_note": "",
   "_new": true,
-  "qid": "G13-N1"
+  "qid": "G13-N1",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -150,7 +173,10 @@
   "explanation": "Aganglionosis always starts at the anus and extends proximally; in about 75% it is confined to the rectum and sigmoid (short segment). Total colonic disease is uncommon.",
   "key_note": "",
   "_new": true,
-  "qid": "G13-N2"
+  "qid": "G13-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -168,7 +194,10 @@
   "explanation": "Neuroblastoma is the commonest extracranial solid malignancy of childhood (and the commonest malignancy in infancy); Wilms tumour (nephroblastoma) is the commonest renal tumour of childhood. Brain tumours are the commonest solid tumours overall.",
   "key_note": "Bank marked C (nephroblastoma); correct is D because neuroblastoma is the most common extracranial solid tumour in children, while nephroblastoma is the most common primary renal tumour.",
   "_new": true,
-  "qid": "G13-N3"
+  "qid": "G13-N3",
+  "years": [
+   "2014"
+  ]
  },
  {
   "ncids": [
@@ -186,7 +215,10 @@
   "explanation": "Hirschsprung disease is about four times more common in boys and has a familial tendency (RET mutations, association with Down syndrome), so D is wrong on both counts. It presents with delayed meconium, neonatal obstruction or chronic constipation. (Option E was originally 'common to male child and no familial tendency', which was also partly wrong.)",
   "key_note": "",
   "_new": true,
-  "qid": "G13-N4"
+  "qid": "G13-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -202,6 +234,9 @@
   "explanation": "The neonate cannot swallow saliva, so frothy saliva continuously dribbles from the mouth; choking and cyanosis follow any attempted feed. Inability to pass a nasogastric tube confirms it.",
   "key_note": "",
   "_new": true,
-  "qid": "G13-N5"
+  "qid": "G13-N5",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

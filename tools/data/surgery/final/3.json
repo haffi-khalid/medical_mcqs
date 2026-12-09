@@ -16,7 +16,11 @@
   "explanation": "Unstable pelvic fractures can bleed several litres into the retroperitoneum from the presacral venous plexus, fracture surfaces and pelvic arteries, causing haemorrhagic shock. Haemorrhage is the main cause of early death in pelvic fractures.",
   "key_note": "",
   "figure": "",
-  "qid": "3-1"
+  "qid": "3-1",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -35,7 +39,10 @@
   "explanation": "A pelvic binder applied at the level of the greater trochanters closes the open book, reduces pelvic volume and tamponades venous bleeding; it is the immediate ER measure (ATLS). External fixation, angioembolisation or preperitoneal packing follow if bleeding continues.",
   "key_note": "",
   "figure": "",
-  "qid": "3-2"
+  "qid": "3-2",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -54,7 +61,10 @@
   "explanation": "In a high-energy polytrauma patient with a pelvic fracture, mechanical stabilisation with a pelvic binder is part of haemorrhage control and stabilisation. Note that an isolated, stable pubic ramus fracture (e.g. low-energy fall in the elderly) is treated with analgesia and early mobilisation.",
   "key_note": "Paper keys agree on A; this fits a high-energy polytrauma pelvic injury, whereas an isolated stable rami fracture would be managed with rest and analgesia (E).",
   "figure": "",
-  "qid": "3-3"
+  "qid": "3-3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -73,7 +83,12 @@
   "explanation": "The retinacular (lateral epiphyseal) branches of the medial circumflex femoral artery run up the femoral neck and supply most of the adult femoral head; the artery of the ligamentum teres contributes little. Displaced intracapsular fractures tear these vessels, causing AVN.",
   "key_note": "",
   "figure": "",
-  "qid": "3-4"
+  "qid": "3-4",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -92,7 +107,11 @@
   "explanation": "About 90% of traumatic hip dislocations are posterior, typically from a dashboard injury to the flexed, adducted hip; the limb is shortened, flexed, adducted and internally rotated, and the sciatic nerve is at risk.",
   "key_note": "",
   "figure": "",
-  "qid": "3-5"
+  "qid": "3-5",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -111,7 +130,10 @@
   "explanation": "An elderly, osteoporotic patient who stops weight bearing with a shortened, externally rotated leg has a hip (femoral neck) fracture until proven otherwise; a fall may not be reported in dementia. Posterior dislocation gives internal rotation.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees).",
   "figure": "",
-  "qid": "3-6"
+  "qid": "3-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -130,7 +152,10 @@
   "explanation": "Plain AP pelvis and lateral hip X-rays diagnose almost all hip fractures and are always the first investigation. MRI is reserved for suspected occult fracture when X-rays are normal.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees).",
   "figure": "",
-  "qid": "3-7"
+  "qid": "3-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -150,7 +175,10 @@
   "explanation": "The more proximal and displaced the intracapsular fracture, the more retinacular vessels are torn, so subcapital fractures have the highest AVN risk. Extracapsular (intertrochanteric) fractures have a rich blood supply and rarely cause AVN.",
   "key_note": "C0629 was a fragment (only option E 'Transcervical fracture' visible) of this same question in another paper.",
   "figure": "",
-  "qid": "3-8"
+  "qid": "3-8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -169,7 +197,10 @@
   "explanation": "AVN of the femoral head follows intracapsular (subcapital or transcervical) neck fractures, which disrupt the retinacular vessels. Intertrochanteric fractures are extracapsular, well vascularised and seldom cause AVN.",
   "key_note": "The paper key marked B (Intertrochanteric fracture); correct is C: AVN complicates intracapsular, not extracapsular, fractures.",
   "figure": "",
-  "qid": "3-9"
+  "qid": "3-9",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -188,7 +219,10 @@
   "explanation": "Caput femoris means the femoral head; AVN is death of bone from interruption of its blood supply. Causes include intracapsular fracture, steroids, alcohol, sickle cell disease and caisson disease.",
   "key_note": "",
   "figure": "",
-  "qid": "3-10"
+  "qid": "3-10",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -207,7 +241,10 @@
   "explanation": "Displaced intracapsular neck of femur fractures disrupt the femoral head blood supply, so AVN and non-union are the characteristic complications; this is why displaced fractures in the elderly are treated by arthroplasty rather than fixation.",
   "key_note": "",
   "figure": "",
-  "qid": "3-11"
+  "qid": "3-11",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -226,7 +263,10 @@
   "explanation": "In young adults the femoral head must be preserved, so the fracture is treated as an emergency by urgent anatomical reduction and internal fixation (cannulated screws or sliding hip screw) to minimise AVN and non-union.",
   "key_note": "",
   "figure": "",
-  "qid": "3-12"
+  "qid": "3-12",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -245,7 +285,10 @@
   "explanation": "For displaced intracapsular fractures, NICE and B&L recommend total hip replacement for patients who were independently mobile, medically fit and cognitively intact, and hemiarthroplasty for frailer, less active patients. Spica and traction have no role in adults.",
   "key_note": "",
   "figure": "",
-  "qid": "3-13"
+  "qid": "3-13",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -264,7 +307,10 @@
   "explanation": "Displaced intracapsular fractures in the elderly have a high risk of AVN and non-union after fixation, so they are treated by arthroplasty (hemi or total), allowing immediate weight bearing. DHS and nails are used for extracapsular fractures.",
   "key_note": "",
   "figure": "",
-  "qid": "3-14"
+  "qid": "3-14",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -283,7 +329,10 @@
   "explanation": "A dynamic hip screw depends on an intact lateral femoral wall; when the wall is comminuted the fracture collapses and medialises, so an intramedullary device (proximal femoral nail) is preferred. DHS remains standard for stable intertrochanteric fractures with an intact lateral wall.",
   "key_note": "Paper keys differed (one marked E Reconstruction nail, another B Dynamic hip screw); correct is A per the compiled key: lateral wall comminution needs a cephalomedullary nail, not a DHS.",
   "figure": "",
-  "qid": "3-15"
+  "qid": "3-15",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -302,7 +351,10 @@
   "explanation": "Closed locked intramedullary nailing is the gold standard for adult femoral shaft fractures: high union rates, early mobilisation and fewer complications of recumbency. Traction is only temporary.",
   "key_note": "",
   "figure": "",
-  "qid": "3-16"
+  "qid": "3-16",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -321,7 +373,10 @@
   "explanation": "An interlocking intramedullary nail is the standard for adult femoral shaft fractures and is a load-sharing device, which suits osteopenic bone better than a plate. Proximal and distal locking screws control length and rotation.",
   "key_note": "The 2025 copies (with option C reworded as 'Intramedullary nailing') were marked D (LCP) and C; correct is B per the 2024 key and compiled key.",
   "figure": "",
-  "qid": "3-17"
+  "qid": "3-17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -340,7 +395,10 @@
   "explanation": "Anterior bowing from an old malunion blocks passage of an intramedullary nail, and the fracture is distal; a locking compression plate gives angular-stable fixation that holds well in osteopenic bone. A conventional DCP relies on screw purchase, which is poor in osteopenic bone.",
   "key_note": "The paper key marked B (Interlocking nail); the compiled key's D is correct because the bowed malunited canal will not accept a nail. Split from the 25-year-old proximal-third version, which has a different answer.",
   "figure": "",
-  "qid": "3-18"
+  "qid": "3-18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -358,7 +416,10 @@
   "explanation": "Early stabilisation of femoral fractures in polytrauma reduces pulmonary complications, fat embolism and nursing problems, and allows mobilisation; a supracondylar fracture is periarticular and needs anatomical reduction and internal fixation. Traction and casts mean prolonged recumbency.",
   "key_note": "",
   "figure": "",
-  "qid": "3-19"
+  "qid": "3-19",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -377,7 +438,10 @@
   "explanation": "A closed, undisplaced (stable) tibial shaft fracture can be treated conservatively in an above-knee cast, later converted to a functional brace. IM nailing is the standard for displaced or unstable fractures, or when early mobilisation is a priority.",
   "key_note": "The paper key marked C (Closed reduction and IM nail); A is the textbook answer for an undisplaced fracture, though nailing is also widely used and some examiners accept it.",
   "figure": "",
-  "qid": "3-20"
+  "qid": "3-20",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -396,7 +460,10 @@
   "explanation": "A contaminated open tibial fracture (Gustilo III with exposed bone) is treated with antibiotics, thorough debridement and stabilisation with an external fixator, which avoids implants in a dirty wound and allows soft-tissue care.",
   "key_note": "",
   "figure": "",
-  "qid": "3-21"
+  "qid": "3-21",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -415,7 +482,11 @@
   "explanation": "Severe pain after casting must be presumed to be early compartment syndrome; the cast and padding must be split down to skin (or removed) immediately, then the limb reassessed. Giving more analgesia masks the warning sign.",
   "key_note": "Option letters differ between papers (one 4-option version), but all keys marked Remove the cast.",
   "figure": "",
-  "qid": "3-22"
+  "qid": "3-22",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -434,7 +505,10 @@
   "explanation": "Suspected compartment syndrome: the first step is to remove all constricting dressings or casts down to skin and keep the limb at heart level, then reassess; if symptoms persist, urgent fasciotomy follows. Pressure measurement helps only when the clinical picture is unclear.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees).",
   "figure": "",
-  "qid": "3-23"
+  "qid": "3-23",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -454,7 +528,10 @@
   "explanation": "The common peroneal nerve winds around the fibular neck; its injury paralyses ankle dorsiflexors and evertors, giving foot drop with high-stepping gait and numbness over the dorsum of the foot. Knee extension (femoral) and reflexes are unaffected.",
   "key_note": "",
   "figure": "",
-  "qid": "3-24"
+  "qid": "3-24",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -473,7 +550,10 @@
   "explanation": "Displaced intra-articular calcaneal fractures in a fit young adult are commonly treated by open reduction and internal fixation with a contoured calcaneal plate once swelling settles (wrinkle sign). Tongue-type fractures can also be reduced percutaneously (Essex-Lopresti), so E is a recognised alternative.",
   "key_note": "Paper and compiled keys agree on B; E (percutaneous screws) is also accepted for tongue-type fractures in some centres.",
   "figure": "",
-  "qid": "3-25"
+  "qid": "3-25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -491,7 +571,10 @@
   "explanation": "After the primary survey, every limb fracture must have the distal pulses, capillary refill, sensation and motor function assessed and documented before splinting or X-ray, since vascular or nerve injury changes management urgently.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N1"
+  "qid": "3-N1",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -509,7 +592,10 @@
   "explanation": "A displaced intracapsular fracture in the elderly is treated by early replacement arthroplasty (within 36 to 48 hours) with mobilisation the next day, because fixation has high rates of nonunion and AVN. Prolonged bed rest or traction causes pneumonia, pressure sores and thromboembolism.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N2"
+  "qid": "3-N2",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -527,7 +613,10 @@
   "explanation": "Extracapsular fractures occur through well-vascularised cancellous bone and usually unite, but untreated they unite in malposition, typically coxa vara with shortening and external rotation. AVN and nonunion are complications of intracapsular fractures.",
   "key_note": "Bank marked C (avascular necrosis); correct is B because AVN complicates intracapsular fractures, whereas extracapsular fractures unite but malunite into varus and external rotation.",
   "_new": true,
-  "qid": "3-N3"
+  "qid": "3-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -545,7 +634,10 @@
   "explanation": "Open fracture wounds are not closed primarily after debridement when contaminated; they are left open or covered with VAC dressing and closed or covered after re-look debridement. Early antibiotics, debridement and skeletal stabilisation are standard.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N4"
+  "qid": "3-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -563,7 +655,10 @@
   "explanation": "In a supracondylar femoral fracture the gastrocnemius pulls the distal fragment backwards into the popliteal fossa, where it can injure the popliteal artery.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N5"
+  "qid": "3-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -581,7 +676,10 @@
   "explanation": "An elderly osteoporotic woman who cannot bear weight after a trivial fall has a fracture of the neck of the femur until proved otherwise; intracapsular neck fractures are the commonest hip fractures. Long-term bisphosphonates are linked with atypical subtrochanteric fractures, not specifically intertrochanteric ones, and an intertrochanteric fracture cannot be distinguished without X-ray.",
   "key_note": "Bank marked E (intertrochanteric fracture); correct is D because without imaging the provisional diagnosis in an elderly osteoporotic woman unable to bear weight after a minor fall is fracture neck of femur, and nothing in the history points specifically to an intertrochanteric fracture.",
   "_new": true,
-  "qid": "3-N6"
+  "qid": "3-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -599,7 +697,10 @@
   "explanation": "A closed femoral shaft fracture can conceal 1 to 1.5 litres of blood in the thigh, enough to cause hypovolaemic shock. These fractures are usually high-energy injuries in young adults and may be open or closed.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N7"
+  "qid": "3-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -617,7 +718,10 @@
   "explanation": "Intracapsular femoral neck fractures, bathed in synovial fluid with a poor blood supply and shear forces, have a high rate of nonunion and AVN if not fixed or replaced. Fracture of necessity refers to Galeazzi fractures, and neck of femur fractures are commonest in elderly osteoporotic women.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N8"
+  "qid": "3-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -635,7 +739,10 @@
   "explanation": "Posterior hip dislocation results from a high-energy dashboard injury in young adults and injures the sciatic nerve (mainly its peroneal division) in about 10 to 20% of cases; posterior acetabular wall fractures are the usual associated fracture.",
   "key_note": "Bank marked D (common in elderly); correct is B because posterior hip dislocation is a high-energy injury of young adults and sciatic nerve injury is its classic complication.",
   "_new": true,
-  "qid": "3-N9"
+  "qid": "3-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -653,7 +760,10 @@
   "explanation": "The Thomas splint is used for femoral shaft fractures, particularly for first aid and transport and for fixed traction, as it reduces pain and blood loss by maintaining length.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N10"
+  "qid": "3-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -671,7 +781,10 @@
   "explanation": "A Gustilo grade II open tibial fracture (laceration over 1 cm without extensive soft tissue damage) is treated with early IV antibiotics, thorough debridement and skeletal stabilisation, usually by reamed intramedullary nailing when soft tissue cover can be achieved. External fixation is preferred for heavily contaminated or grade III injuries and in damage control.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N11"
+  "qid": "3-N11",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -689,7 +802,11 @@
   "explanation": "CT with 3D reconstruction defines the fracture pattern, acetabular and sacroiliac involvement and displacement, and is the investigation of choice for planning pelvic and acetabular fixation in a stable patient.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N12"
+  "qid": "3-N12",
+  "years": [
+   "2015",
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -707,7 +824,10 @@
   "explanation": "Crepitus, foul discharge, blistering and black skin indicate gas gangrene (clostridial myonecrosis). With necrosis extending to the knee, a life-saving amputation above the level of involvement (above knee) with high-dose penicillin and resuscitation is needed.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N13"
+  "qid": "3-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -725,7 +845,10 @@
   "explanation": "Hip fracture surgery should be done on a planned daytime list within 36 to 48 hours after assessment and optimisation (bloods, electrolytes in a patient on diuretics, BP). Night-time surgery by junior teams increases risk, and preoperative traction is no longer recommended.",
   "key_note": "Bank marked E (traction); correct is B because preoperative traction gives no benefit and the patient should be optimised and operated on the next planned daytime list.",
   "_new": true,
-  "qid": "3-N14"
+  "qid": "3-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -742,7 +865,10 @@
   "explanation": "Tension band wiring (K-wires with a figure of eight wire) converts the distracting pull of the quadriceps into compression at the fracture site and is used for displaced transverse patellar and olecranon fractures.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N15"
+  "qid": "3-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -760,7 +886,10 @@
   "explanation": "Causes of femoral head AVN include trauma (intracapsular neck fracture, dislocation), corticosteroids, alcohol, sickle cell disease, caisson disease and idiopathic cases.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N16"
+  "qid": "3-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -778,6 +907,9 @@
   "explanation": "Transverse fractures result from a direct blow or bending force at the fracture site; twisting produces spiral fractures, axial compression produces compression or burst fractures, and crush injuries produce comminution.",
   "key_note": "",
   "_new": true,
-  "qid": "3-N17"
+  "qid": "3-N17",
+  "years": [
+   "2016"
+  ]
  }
 ]

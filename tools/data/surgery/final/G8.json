@@ -15,7 +15,10 @@
   "explanation": "The superior phrenic arteries arise from the thoracic aorta just above the diaphragm. The inferior phrenic arteries are the first branches of the abdominal aorta.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G8-1"
+  "qid": "G8-1",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "explanation": "The coeliac trunk arises from the anterior aorta at T12, just below the aortic hiatus. The SMA arises at L1, the renal arteries at L1-L2, the IMA at L3 and the bifurcation is at L4.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G8-2"
+  "qid": "G8-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,10 @@
   "explanation": "The inferior phrenic arteries are the first branches of the abdominal aorta, arising just below the aortic hiatus, so a clamp placed immediately under the diaphragm can injure them. The superior phrenic arteries are thoracic.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G8-3"
+  "qid": "G8-3",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -70,7 +79,10 @@
   "explanation": "Claudication with an ABPI below 0.9 in an elderly smoker is atherosclerotic peripheral arterial disease. An ABPI of 0.5-0.9 is typical of claudication.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-4"
+  "qid": "G8-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -88,7 +100,10 @@
   "explanation": "A normal ABPI is about 0.9-1.3. Below 0.9 indicates arterial disease, below 0.5 suggests critical ischaemia, and above 1.3 suggests incompressible calcified vessels, as in diabetics.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G8-5"
+  "qid": "G8-5",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -106,7 +121,10 @@
   "explanation": "Critical limb ischaemia (rest pain or tissue loss) is usually associated with an ABPI below 0.5 or an ankle pressure below 50 mmHg. Values of 0.5-0.9 correspond to claudication.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-6"
+  "qid": "G8-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -125,7 +143,11 @@
   "explanation": "Ischaemic rest pain is worst at night when the leg is horizontal and is relieved by hanging the foot over the side of the bed, as gravity improves perfusion pressure. Elevation makes it worse.",
   "key_note": "One paper key marked B (improves on elevating the legs); correct is C: elevation worsens ischaemic rest pain and dependency relieves it.",
   "figure": "",
-  "qid": "G8-7"
+  "qid": "G8-7",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -143,7 +165,10 @@
   "explanation": "Calf claudication with a normal femoral pulse but absent popliteal pulse localises the disease to the superficial femoral artery, the commonest site of occlusion (adductor canal). Iliac disease would weaken the femoral pulse and cause buttock or thigh pain.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-8"
+  "qid": "G8-8",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -161,7 +186,12 @@
   "explanation": "Angioplasty is a therapeutic endovascular procedure, not an investigation. Auscultation for bruits, duplex, CT angiography and angiography are all diagnostic.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-9"
+  "qid": "G8-9",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -179,7 +209,10 @@
   "explanation": "This is intermittent claudication. Non-selective beta-blockers were classically avoided because they may reduce peripheral blood flow, whereas statins and antiplatelet agents are mandatory secondary prevention.",
   "key_note": "Classic exam answer; current evidence shows cardioselective beta-blockers are safe in PAD, but A remains the intended answer.",
   "figure": "",
-  "qid": "G8-10"
+  "qid": "G8-10",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -197,7 +230,10 @@
   "explanation": "Autologous great saphenous vein has the best long-term patency for infrainguinal bypass, especially below the knee. Prosthetic grafts (Dacron, PTFE) are used for large-calibre aorto-iliac reconstruction.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-11"
+  "qid": "G8-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -215,7 +251,11 @@
   "explanation": "In a high-risk cardiac patient who cannot tolerate laparotomy and aortic cross-clamping, an extra-anatomic axillobifemoral bypass is the acceptable option. Aortobifemoral bypass is the gold standard only in fit patients.",
   "key_note": "One paper key marked B (aortobifemoral bypass); correct is D: severe coronary disease makes aortic clamping too risky, so an extra-anatomic bypass is preferred.",
   "figure": "",
-  "qid": "G8-12"
+  "qid": "G8-12",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -233,7 +273,10 @@
   "explanation": "With multilevel disease the inflow (aortoiliac) lesion is corrected first; aortofemoral bypass, with profunda flow, relieves rest pain in most patients. A distal bypass is added only if ischaemia persists.",
   "key_note": "The compiled answer book gave C (combined bypass); the paper key A is correct: inflow is restored first and a simultaneous distal bypass is rarely needed.",
   "figure": "",
-  "qid": "G8-13"
+  "qid": "G8-13",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -251,7 +294,11 @@
   "explanation": "This is critical limb ischaemia with tissue loss, so revascularisation is needed before the wound can heal. Focal tibial stenoses are well suited to endovascular angioplasty, which is less invasive than distal bypass.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-14"
+  "qid": "G8-14",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -269,7 +316,10 @@
   "explanation": "The 6 Ps (pain, pallor, pulselessness, paraesthesia, paralysis, perishing cold) are the hallmark of acute limb ischaemia. Thrombosis usually occurs on a chronic stenosis where collaterals have already formed, and claudication is a chronic symptom.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-15"
+  "qid": "G8-15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -287,7 +337,10 @@
   "explanation": "Patients with pre-existing occlusive disease have developed collaterals, so acute thrombosis is less dramatic than embolism into a normal arterial tree. Embolism is linked to atrial fibrillation, sensory loss demands urgent revascularisation, and fixed staining is a late sign of irreversibility.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-16"
+  "qid": "G8-16",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -305,7 +358,10 @@
   "explanation": "Skeletal muscle and nerve tolerate complete ischaemia for about 4-6 hours, after which irreversible necrosis develops. Revascularisation should therefore be achieved within 6 hours.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G8-17"
+  "qid": "G8-17",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -323,7 +379,10 @@
   "explanation": "Blue toe syndrome with palpable foot pulses is due to cholesterol microemboli from a proximal ulcerated plaque or aneurysm. A cardiac embolus would usually lodge proximally and abolish the pulses.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-18"
+  "qid": "G8-18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -342,7 +401,10 @@
   "explanation": "Sudden onset in a patient with a recent MI (mural thrombus) indicates an embolus, and a limb seen within an hour is salvageable by Fogarty embolectomy. Heparin is started immediately but is not the surgical treatment.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G8-19"
+  "qid": "G8-19",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -360,7 +422,10 @@
   "explanation": "Peripheral nerve is the most ischaemia-sensitive tissue, so paraesthesia and sensory loss appear first; muscle follows within about 4-6 hours, while skin and bone tolerate ischaemia much longer.",
   "key_note": "One paper key marked A (muscle); correct is B: nerves show the earliest ischaemic dysfunction.",
   "figure": "",
-  "qid": "G8-20"
+  "qid": "G8-20",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -378,7 +443,10 @@
   "explanation": "A large haematoma with distal neurological deficit indicates a hard sign of arterial injury with limb-threatening ischaemia, which mandates immediate operative exploration and repair. A palpable but weak pulse does not exclude arterial injury and spasm should never be assumed.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G8-21"
+  "qid": "G8-21",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -396,7 +464,10 @@
   "explanation": "In a long bone fracture with absent pulses, the first step after the primary survey is to realign the limb with traction and reassess pulses, since kinking or compression of the artery often recovers. If pulses remain absent, proceed urgently to imaging or exploration in theatre, never in the ED.",
   "key_note": "The paper key marked B (exploration in the ED); correct is E per ATLS: realign the fracture and reassess pulses first, and any vascular exploration is done in theatre.",
   "figure": "",
-  "qid": "G8-22"
+  "qid": "G8-22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -414,7 +485,10 @@
   "explanation": "A positive ANA with secondary Raynaud's and digital arterial occlusions points to a connective tissue disease such as SLE. Buerger's disease is a diagnosis of exclusion that requires negative autoimmune serology, and occurs in heavy smokers.",
   "key_note": "One paper key marked A (Buerger's disease); correct is D: positive ANA indicates an autoimmune vasculitis and excludes Buerger's disease.",
   "figure": "",
-  "qid": "G8-23"
+  "qid": "G8-23",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -432,7 +506,12 @@
   "explanation": "A cervical rib forms a bony hard supraclavicular swelling and compresses the lower trunk of the brachial plexus (T1), causing pain, numbness and wasting of the intrinsic hand muscles (thoracic outlet syndrome).",
   "key_note": "",
   "figure": "",
-  "qid": "G8-24"
+  "qid": "G8-24",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -450,7 +529,10 @@
   "explanation": "Buerger's disease, infection (gas gangrene, Fournier's), frostbite and accidental intra-arterial injection (for example thiopentone) are all recognised causes of gangrene. Ordinary DVT does not cause gangrene; venous gangrene occurs only in the rare extreme of phlegmasia caerulea dolens.",
   "key_note": "The paper key marked C (intra-arterial drug injection); correct is E: intra-arterial injection is a classic cause of digital gangrene, whereas DVT rarely causes it. Option E was garbled in the source ('Deep vein thrombosis insufficiency').",
   "figure": "",
-  "qid": "G8-25"
+  "qid": "G8-25",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -468,7 +550,10 @@
   "explanation": "Poor healing of diabetic foot ulcers is classically attributed to microangiopathy (thickened capillary basement membrane and impaired microcirculation) along with neuropathy, macrovascular disease and infection.",
   "key_note": "Flawed question: neuropathy (B) is also correct and is the main initiator of diabetic foot ulceration; A is the paper key and the usual answer for 'non-healing'.",
   "figure": "",
-  "qid": "G8-26"
+  "qid": "G8-26",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -486,7 +571,10 @@
   "explanation": "Wagner grade 3 is a deep ulcer with abscess or osteomyelitis; a sequestrum means osteomyelitis. Grade 4 is localised (forefoot) gangrene and grade 5 is gangrene of the whole foot.",
   "key_note": "The compiled answer book gave D (grade 4); the paper key C is correct: grade 4 requires gangrene, which is absent here.",
   "figure": "",
-  "qid": "G8-27"
+  "qid": "G8-27",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -505,7 +593,10 @@
   "explanation": "Absent pulses with gangrene mean critical ischaemia, and arterial duplex Doppler is the first-line non-invasive test to assess the level and severity of arterial disease and the ABPI. CT angiography follows if revascularisation is being planned.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-28"
+  "qid": "G8-28",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -523,7 +614,10 @@
   "explanation": "Dry gangrene confined to the toes is treated by amputation of the dead toes once demarcated, preserving as much of the foot as possible. In practice, revascularisation should be performed first if the Doppler shows a reconstructable lesion, otherwise the amputation wound will not heal.",
   "key_note": "Paper key A accepted; note that toe amputation alone heals only if perfusion is adequate, so revascularisation is assessed first.",
   "figure": "",
-  "qid": "G8-29"
+  "qid": "G8-29",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -541,7 +635,10 @@
   "explanation": "Wet gangrene of the whole foot (Wagner grade 5) is a source of spreading sepsis and the foot is not salvageable, so the diabetes is controlled and a below-knee amputation is performed; the normal posterior tibial pulse indicates the BKA level will heal. Debridement alone cannot deal with a gangrenous foot.",
   "key_note": "The compiled answer book gave D (debridement); the paper key C is correct for whole-foot wet gangrene. BSR value partly illegible in the source (read as 417 mg/dl).",
   "figure": "",
-  "qid": "G8-30"
+  "qid": "G8-30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -559,7 +656,11 @@
   "explanation": "A mangled, near-completely amputated limb with combined vascular, bone and soft tissue destruction in a shocked patient (high MESS score) is not salvageable; life before limb dictates amputation. Of the options, amputation is the only appropriate choice, at the lowest viable level.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-31"
+  "qid": "G8-31",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -577,7 +678,10 @@
   "explanation": "Traumatic amputation wounds are contaminated, so the bone ends are tidied, skin and muscle trimmed to the lowest viable level and the wound left open for delayed closure (Bailey & Love). Primary closure risks gas gangrene and sepsis.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-32"
+  "qid": "G8-32",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -595,7 +699,12 @@
   "explanation": "Stenosis below 50% is managed with best medical therapy: antiplatelet agent, statin and risk factor control. Endarterectomy benefits symptomatic patients with 50-99% (especially over 70%) stenosis.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-33"
+  "qid": "G8-33",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -613,7 +722,10 @@
   "explanation": "A symptomatic carotid stenosis of 70-99% is the clearest indication for carotid endarterectomy, ideally within 2 weeks of symptoms, with best medical therapy. Stenting is reserved for patients unfit for surgery.",
   "key_note": "The source stem says 'left arm weakness'; a left ICA lesion with dysphasia would cause right-sided weakness, so the side has been omitted. The answer is unaffected.",
   "figure": "",
-  "qid": "G8-34"
+  "qid": "G8-34",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -631,7 +743,10 @@
   "explanation": "Where intervention is indicated for renal artery stenosis, percutaneous balloon angioplasty (with stenting for ostial atherosclerotic lesions) is the first choice; open aortorenal bypass is reserved for failures or complex anatomy.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-35"
+  "qid": "G8-35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -650,7 +765,10 @@
   "explanation": "Ultrasound is the first-line test for suspected abdominal aortic aneurysm: cheap, non-invasive and accurate for diameter, and it is the screening and surveillance tool. CT angiography is used to plan repair; angiography is unreliable because mural thrombus hides the true diameter.",
   "key_note": "One paper key (for the version 'most appropriate imaging test for suspected AAA') marked angiography; correct is ultrasound.",
   "figure": "",
-  "qid": "G8-36"
+  "qid": "G8-36",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -668,7 +786,10 @@
   "explanation": "A tender pulsatile epigastric mass in an elderly hypertensive man is an abdominal aortic aneurysm; tenderness with pain in a stable patient suggests a symptomatic aneurysm needing urgent CT and repair.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-37"
+  "qid": "G8-37",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -686,7 +807,10 @@
   "explanation": "Most abdominal aortic aneurysms are asymptomatic and are found incidentally on examination or imaging done for another reason, or on screening. Pain usually signals expansion or impending rupture.",
   "key_note": "Two paper keys and the compiled book marked A (pain); correct is C: the majority of AAAs are asymptomatic until rupture.",
   "figure": "",
-  "qid": "G8-38"
+  "qid": "G8-38",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -705,7 +829,10 @@
   "explanation": "The triad of abdominal or back pain, shock and a pulsatile mass is ruptured AAA until proven otherwise; the unstable patient goes straight to theatre (or EVAR) without delay.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-39"
+  "qid": "G8-39",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -723,7 +850,10 @@
   "explanation": "Overall mortality of ruptured AAA is about 80%, as many die before reaching hospital. Most ruptures are posterior into the retroperitoneum, where tamponade allows survival to hospital; resuscitation is hypotensive (permissive), unstable patients go to theatre without CT, and rupture risk is low below 5.5 cm.",
   "key_note": "The paper key marked B (anterior intraperitoneal rupture); correct is A: most ruptures are retroperitoneal, and most patients with rupture die.",
   "figure": "",
-  "qid": "G8-40"
+  "qid": "G8-40",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -741,7 +871,10 @@
   "explanation": "Back-bleeding into the opened sac comes from the lumbar arteries (and the inferior mesenteric artery), which arise from the clamped segment and are oversewn from inside the sac. The coeliac, splenic and SMA lie above the proximal clamp.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G8-41"
+  "qid": "G8-41",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -759,7 +892,10 @@
   "explanation": "The first step in every acute aortic dissection is anti-impulse therapy with intravenous beta-blockers to bring heart rate and systolic pressure down and limit propagation. Type A then needs urgent surgery, while complicated type B (malperfusion, as suggested by reduced pulses) needs endovascular repair (TEVAR); thrombolysis is contraindicated.",
   "key_note": "The paper key marked A (surgical repair); correct initial management is C, with definitive repair decided after beta-blockade by Stanford type and complications.",
   "figure": "",
-  "qid": "G8-42"
+  "qid": "G8-42",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -778,7 +914,10 @@
   "explanation": "Contrast-enhanced CT (CT angiography) accurately measures the outer wall diameter and defines the neck and iliac anatomy for repair. Angiography shows only the lumen and underestimates size because of mural thrombus; ultrasound is used for screening and surveillance.",
   "key_note": "",
   "figure": "",
-  "qid": "G8-43"
+  "qid": "G8-43",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -797,7 +936,10 @@
   "explanation": "A pale, painful, pulseless limb in a patient with an embolic source (atrial fibrillation or recent MI) is acute limb ischaemia until proven otherwise. DVT causes a swollen, warm limb with intact pulses.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N1"
+  "qid": "G8-N1",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -815,7 +957,10 @@
   "explanation": "A preceding history of claudication in the affected leg indicates pre-existing chronic disease, so the acute event is likely thrombosis on an atheromatous plaque. Normal contralateral pulses support embolism but do not establish chronic disease in the affected limb.",
   "key_note": "Bank marks conflict: one copy starred B, the other starred E but highlighted B; correct is B because claudication in the same leg directly proves chronic ischaemia.",
   "_new": true,
-  "qid": "G8-N2"
+  "qid": "G8-N2",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -833,7 +978,10 @@
   "explanation": "Late rupture after EVAR (from endoleak and sac expansion) presents with back or abdominal pain and hypotension, which is why lifelong surveillance is needed. Aortoenteric fistula typically follows open graft repair and presents with a herald GI bleed.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N3"
+  "qid": "G8-N3",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -851,7 +999,10 @@
   "explanation": "In acute limb ischaemia, immediate systemic heparin limits clot propagation, and a threatened limb needs urgent revascularisation (embolectomy) without delay for imaging. Thrombolysis is reserved for viable limbs with time to spare.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N4"
+  "qid": "G8-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -869,7 +1020,10 @@
   "explanation": "The superficial femoral artery in the adductor (Hunter's) canal is the commonest site of lower limb atherosclerotic occlusion, typically producing calf claudication.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N5"
+  "qid": "G8-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -887,7 +1041,10 @@
   "explanation": "Thromboangiitis obliterans (Buerger's disease) is a segmental inflammatory occlusive disease of small and medium arteries in young or middle-aged male heavy smokers, leading to distal ischaemia and gangrene. Takayasu affects the aorta and its branches in young women.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N6"
+  "qid": "G8-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -905,7 +1062,10 @@
   "explanation": "ABI (ankle brachial index) is the ratio of ankle systolic pressure to brachial systolic pressure, measured with a hand-held Doppler; normal is about 1.0.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N7"
+  "qid": "G8-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -923,7 +1083,10 @@
   "explanation": "Intermittent claudication is the most common symptomatic presentation of chronic lower limb arterial disease; only a minority progress to critical ischaemia or gangrene.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N8"
+  "qid": "G8-N8",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -941,7 +1104,10 @@
   "explanation": "Contrast (digital subtraction) angiography remains the gold standard for defining arterial anatomy and allows intervention at the same sitting. Duplex ultrasound is the first-line non-invasive test, but is not the reference standard.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N9"
+  "qid": "G8-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -959,7 +1125,10 @@
   "explanation": "Atrial fibrillation is the commonest source of emboli causing acute limb ischaemia, from thrombus in the left atrial appendage. The normal abdomen and ECG make AAA and MI unlikely sources.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N10"
+  "qid": "G8-N10",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -978,7 +1147,10 @@
   "explanation": "First-line management of claudication is risk factor modification (stopping smoking, statin, antiplatelet) plus supervised exercise, which improves walking distance. Intervention is reserved for disabling symptoms despite this, or critical ischaemia.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N11"
+  "qid": "G8-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -996,7 +1168,10 @@
   "explanation": "Elective repair is offered at a diameter of 5.5 cm (or rapid growth over 1 cm/year, or symptoms) in fit patients. Diabetes is actually negatively associated with AAA, most AAAs are infrarenal, prevalence is about 1 to 5%, and UK screening uses ultrasound.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N12"
+  "qid": "G8-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1014,7 +1189,10 @@
   "explanation": "Progressive neurological deficit (pain on passive stretch, paraesthesia, weakness) after revascularisation indicates reperfusion compartment syndrome and needs fasciotomy. A pressure of 15 mmHg is below the usual threshold (30 mmHg, or delta pressure under 30).",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N13"
+  "qid": "G8-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1033,7 +1211,10 @@
   "explanation": "This is Raynaud's phenomenon triggered by cold exposure; the first and most important measure is avoiding cold, here by moving away from the cold counter. Calcium channel blockers are added only if avoidance and warm gloves fail; lumbar sympathectomy is irrelevant to the hands.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N14"
+  "qid": "G8-N14",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1051,7 +1232,10 @@
   "explanation": "Smoking is the strongest modifiable and overall risk factor for AAA, increasing risk several-fold and accelerating expansion. Age and male sex are also risk factors but carry a smaller relative risk.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N15"
+  "qid": "G8-N15",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1069,7 +1253,10 @@
   "explanation": "In an elderly hypertensive patient with loin pain, a leaking abdominal aortic aneurysm must be excluded before diagnosing renal colic, and a stable patient should have CT, which also shows stones and biliary or other causes. Laparotomy is not indicated in a stable patient without a diagnosis.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G8-N16"
+  "qid": "G8-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1087,7 +1274,10 @@
   "explanation": "Asymptomatic AAAs are repaired at 5.5 cm (some advise 5.0 cm in women) because rupture risk then exceeds operative risk. Mural thrombus is almost universal and is not an indication; iliac aneurysms are repaired at about 3 cm or more.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N17"
+  "qid": "G8-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1106,7 +1296,10 @@
   "explanation": "The infrarenal abdominal aorta is the commonest site of true (degenerative) aneurysm, followed by the iliac and popliteal arteries.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N18"
+  "qid": "G8-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1124,7 +1317,10 @@
   "explanation": "A haemodynamically unstable patient with a known or palpable AAA and pain has a ruptured aneurysm and needs immediate transfer to theatre for control of the aorta; imaging wastes time. CT is used only in stable patients with suspected rupture.",
   "key_note": "Bank marks conflict: starred B but highlighted E; correct is B because an unstable patient with a pulsatile mass should not be delayed by imaging.",
   "_new": true,
-  "qid": "G8-N19"
+  "qid": "G8-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1142,7 +1338,10 @@
   "explanation": "Transcutaneous oxygen tension (above about 40 mmHg) at the proposed level predicts stump healing. Below-knee amputation preserves the knee and gives better function than through-knee, and the fibula is cut 1 to 2 cm shorter than the tibia, about 12 to 15 cm below the knee joint.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N20"
+  "qid": "G8-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1160,7 +1359,10 @@
   "explanation": "Neuropathic (trophic) ulcers are punched out with sharply demarcated, callused edges, typically over pressure points. Diabetic gangrene often occurs with palpable pulses (microangiopathy, infection), and diabetic arterial disease favours the tibial vessels rather than the femoral artery.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N21"
+  "qid": "G8-N21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1178,7 +1380,10 @@
   "explanation": "Claudication with migratory superficial thrombophlebitis suggests thromboangiitis obliterans (Buerger's disease), which is strongly linked to smoking; stopping smoking is the key treatment.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N22"
+  "qid": "G8-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1197,7 +1402,11 @@
   "explanation": "Bedside hand-held or duplex Doppler confirms absent arterial flow quickly and non-invasively and grades the ischaemia; angiography is reserved for planning when time permits. ECG has already shown the cause.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N23"
+  "qid": "G8-N23",
+  "years": [
+   "2017",
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -1215,7 +1424,10 @@
   "explanation": "Atherosclerosis accounts for the vast majority of chronic peripheral arterial disease; embolism is the main cause of acute occlusion.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N24"
+  "qid": "G8-N24",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1234,7 +1446,10 @@
   "explanation": "Sudden pale, pulseless, insensate limb in a patient with a cardiac source (heart disease, AF, recent MI) indicates embolism, commonly lodging at the femoral bifurcation. Thrombosis usually occurs on pre-existing atheroma with prior claudication.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N25"
+  "qid": "G8-N25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1252,7 +1467,10 @@
   "explanation": "Claudication is most often felt in the calf (superficial femoral disease), is reproducible at a fairly constant distance and is relieved by rest. Pain at rest relieved by hanging the leg out of bed is rest pain, a feature of critical ischaemia.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N26"
+  "qid": "G8-N26",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1270,7 +1488,10 @@
   "explanation": "AF with a sudden white, paraesthetic unilateral leg indicates a cardiac embolus lodging in a limb artery. Cholesterol (atheroembolism) causes blue toes with palpable pulses, and aortic thrombosis affects both legs.",
   "key_note": "Bank marked C; correct is E because cholesterol embolism causes patchy digital ischaemia with preserved pulses, not a pulseless white leg in AF.",
   "_new": true,
-  "qid": "G8-N27"
+  "qid": "G8-N27",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1288,7 +1509,10 @@
   "explanation": "ABPI objectively quantifies arterial insufficiency: under 0.9 indicates disease, under 0.5 severe, and around 0.3 or less critical ischaemia. Perthes test assesses deep venous patency.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N28"
+  "qid": "G8-N28",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1306,7 +1530,10 @@
   "explanation": "Leriche's syndrome is aortoiliac occlusive disease causing the triad of buttock and thigh claudication, absent femoral pulses and erectile dysfunction.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N29"
+  "qid": "G8-N29",
+  "years": [
+   "2014"
+  ]
  },
  {
   "ncids": [
@@ -1324,7 +1551,10 @@
   "explanation": "Ostial renal artery lesions are usually atherosclerotic aortic plaque spilling into the renal artery, which recoils after balloon dilatation alone, so angioplasty with stenting is used. Balloon angioplasty alone suits fibromuscular dysplasia of the mid renal artery.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G8-N30"
+  "qid": "G8-N30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1342,7 +1572,10 @@
   "explanation": "Sympathectomy increases skin blood flow, so it can help skin-level ischaemia such as rest pain or small ulcers of the toes. It does not improve muscle blood flow, so it is of no value in claudication.",
   "key_note": "Bank highlighted B in an 'except' version; that stem has four wrong options, so it was reworded. Correct is E because sympathectomy only benefits cutaneous ischaemia.",
   "_new": true,
-  "qid": "G8-N31"
+  "qid": "G8-N31",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1360,7 +1593,10 @@
   "explanation": "Diabetic gangrene results from neuropathy, atherosclerosis and microangiopathy, and high tissue glucose that favours infection. Clostridium welchii causes gas gangrene, which is a distinct entity.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N32"
+  "qid": "G8-N32",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1378,7 +1614,10 @@
   "explanation": "Distal pulses may be transmitted past an intimal flap, partial laceration or thrombus, so a palpable pulse does not exclude major arterial injury; a pale, cool, numb foot is a hard sign needing exploration.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N33"
+  "qid": "G8-N33",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1396,7 +1635,10 @@
   "explanation": "A 5 cm defect cannot be closed end-to-end without tension, so reversed autologous saphenous vein from the contralateral leg is the conduit of choice in a contaminated wound. Prosthetic grafts carry a higher infection risk.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N34"
+  "qid": "G8-N34",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1414,7 +1656,10 @@
   "explanation": "Claudication is managed conservatively (exercise, stopping smoking, statin, antiplatelet) because few patients progress to limb loss. Rest pain, ulceration and gangrene indicate critical ischaemia requiring revascularisation.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N35"
+  "qid": "G8-N35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1432,7 +1677,10 @@
   "explanation": "Venous repair is preferred when the patient is stable, but in an unstable patient with multiple injuries, damage control favours ligation to shorten operating time. Ligation actually increases the risk of venous hypertension and compartment syndrome.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N36"
+  "qid": "G8-N36",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1449,7 +1697,10 @@
   "explanation": "A traumatic (amputation) neuroma is a disorganised proliferation of axons and Schwann cells at the cut end of a nerve and is often painful.",
   "key_note": "",
   "_new": true,
-  "qid": "G8-N37"
+  "qid": "G8-N37",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1467,7 +1718,10 @@
   "explanation": "Smoking, hypercholesterolaemia, diabetes and hypertension are the classic independent risk factors for atherosclerosis. Hypercoagulable states predispose to thrombosis but are not independent risk factors for atheroma formation.",
   "key_note": "Bank starred C but highlighted E; correct is E because diabetes is a major independent risk factor for atherosclerosis.",
   "_new": true,
-  "qid": "G8-N38"
+  "qid": "G8-N38",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1485,7 +1739,10 @@
   "explanation": "Pregangrene (critical ischaemia) shows rest pain, colour change, oedema and hyperaesthesia of the foot. Rest pain is felt in the toes and forefoot, worse on elevation and relieved by dependency; paralysis indicates acute ischaemia.",
   "key_note": "Bank marked C (star and highlight); correct is E because ischaemic rest pain is felt in the foot and toes, not the calf. Option B reworded from 'paralysis may suggest acute ischaemia' (a true statement) so the item has one answer.",
   "_new": true,
-  "qid": "G8-N39"
+  "qid": "G8-N39",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1503,6 +1760,9 @@
   "explanation": "Removing the ischaemic forefoot by transmetatarsal amputation can relieve rest pain when perfusion permits healing. Gritti-Stokes is a supracondylar (knee-level) amputation, the Syme amputation is at the ankle, and below-knee is preferred over above-knee for rehabilitation.",
   "key_note": "Bank starred C but highlighted E; correct is E because Gritti-Stokes is a supracondylar femoral amputation, not an ankle amputation.",
   "_new": true,
-  "qid": "G8-N40"
+  "qid": "G8-N40",
+  "years": [
+   "2017"
+  ]
  }
 ]

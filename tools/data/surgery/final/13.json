@@ -16,7 +16,10 @@
   "explanation": "Most non-parasitic splenic cysts are pseudocysts (false cysts without an epithelial lining), usually following trauma and haematoma liquefaction. Hydatid cysts predominate only in endemic areas, and true epithelial (congenital) cysts are rarer.",
   "key_note": "",
   "figure": "",
-  "qid": "13-1"
+  "qid": "13-1",
+  "years": [
+   "2015"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "Most splenic abscesses result from haematogenous seeding, classically from infective endocarditis or IV drug use; immunosuppression is a risk factor. Unilocular abscesses respond well to percutaneous drainage plus antibiotics, and splenectomy is kept for multilocular or failed cases.",
   "key_note": "",
   "figure": "",
-  "qid": "13-2"
+  "qid": "13-2",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,10 @@
   "explanation": "In hereditary spherocytosis the rigid spherocytes are destroyed in the spleen, and splenectomy (ideally after age 6, with cholecystectomy if gallstones) cures the anaemia although the red cell defect persists. Aplastic anaemia is marrow failure and is not helped by splenectomy.",
   "key_note": "",
   "figure": "",
-  "qid": "13-3"
+  "qid": "13-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -73,7 +82,11 @@
   "explanation": "Overwhelming post-splenectomy infection is caused by encapsulated organisms: Streptococcus pneumoniae (most common, not offered), Haemophilus influenzae type b and Neisseria meningitidis. Hence vaccination and antibiotic prophylaxis.",
   "key_note": "Not marked in the source paper; answer by reviewer (agrees with compiled key).",
   "figure": "",
-  "qid": "13-4"
+  "qid": "13-4",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -92,7 +105,10 @@
   "explanation": "OPSI risk depends on the indication and age: highest after splenectomy for thalassaemia major and other haematological malignancy or reticuloendothelial disorders, and lowest after splenectomy for trauma or ITP (splenunculi and normal immunity).",
   "key_note": "",
   "figure": "",
-  "qid": "13-5"
+  "qid": "13-5",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -110,7 +126,10 @@
   "explanation": "The tail of the pancreas lies in the splenorenal ligament at the splenic hilum and is the structure classically injured during hilar ligation, causing pancreatic fistula or pancreatitis. Colon and stomach injuries are possible but less characteristic.",
   "key_note": "",
   "_new": true,
-  "qid": "13-N1"
+  "qid": "13-N1",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -128,7 +147,10 @@
   "explanation": "Accessory spleens are present in 10 to 30% of people, mainly near the hilum; if missed at splenectomy they hypertrophy and cause recurrence of the haematological disease.",
   "key_note": "",
   "_new": true,
-  "qid": "13-N2"
+  "qid": "13-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -146,7 +168,10 @@
   "explanation": "Malaria causes splenomegaly (and occasional rupture) but is treated medically, not by splenectomy. ITP, severe splenic trauma, en bloc resection and sequestration crises in sickle cell disease are recognised indications.",
   "key_note": "",
   "_new": true,
-  "qid": "13-N3"
+  "qid": "13-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -163,7 +188,10 @@
   "explanation": "Chronic haemolysis in hereditary spherocytosis produces pigment gallstones in childhood; gallstones in a child with anaemia should prompt a blood film and osmotic fragility (or EMA binding) test.",
   "key_note": "",
   "_new": true,
-  "qid": "13-N4"
+  "qid": "13-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -180,7 +208,10 @@
   "explanation": "Beta-thalassaemia major presents in early childhood with severe anaemia, hepatosplenomegaly and skull and facial bone expansion from marrow hyperplasia (frontal bossing, chipmunk facies, mongoloid slant).",
   "key_note": "",
   "_new": true,
-  "qid": "13-N5"
+  "qid": "13-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -198,6 +229,9 @@
   "explanation": "Hypersplenism is splenomegaly with pancytopenia (anaemia, purpura from thrombocytopenia) and is commonly due to portal hypertension, which also causes variceal GI bleeding. Haematuria is not a recognised feature.",
   "key_note": "",
   "_new": true,
-  "qid": "13-N6"
+  "qid": "13-N6",
+  "years": [
+   "2016"
+  ]
  }
 ]

@@ -17,7 +17,11 @@
   "explanation": "Metastases are by far the commonest tumours found in bone, and therefore also the commonest malignant bone tumours, most often from breast, prostate, lung, kidney and thyroid, usually in the axial skeleton. Among primary malignant bone tumours (excluding myeloma), osteosarcoma is the commonest.",
   "key_note": "",
   "figure": "",
-  "qid": "5-1"
+  "qid": "5-1",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -37,7 +41,10 @@
   "explanation": "Osteosarcoma is the commonest primary malignant bone tumour (excluding myeloma), typically in the distal femur or proximal tibia of adolescents and young adults. Ewing's is the second commonest in the young.",
   "key_note": "One copy had B (Ewing's sarcoma) circled in pen; the paper key A is correct. A variant ('most common malignant bone tumour in younger age') has the same answer, osteosarcoma.",
   "figure": "",
-  "qid": "5-2"
+  "qid": "5-2",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -56,7 +63,10 @@
   "explanation": "Giant cell tumour (osteoclastoma) occurs at age 20-40 in the epiphysis after physeal closure, typically around the knee, as an eccentric lytic lesion; histology shows evenly scattered osteoclast-like giant cells in a mononuclear stromal background.",
   "key_note": "",
   "figure": "",
-  "qid": "5-3"
+  "qid": "5-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -75,7 +85,10 @@
   "explanation": "A well-defined lucent metaphyseal lesion with a sclerotic rim in a child is benign; a simple (unicameral) bone cyst often presents as a pathological fracture after minor trauma. Malignant lesions have ill-defined, permeative margins and periosteal reaction.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees).",
   "figure": "",
-  "qid": "5-4"
+  "qid": "5-4",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -94,7 +107,10 @@
   "explanation": "A deep, firm soft-tissue mass with a normal X-ray must be imaged by MRI, which best characterises soft-tissue tumours (e.g. sarcoma) and their relation to neurovascular structures, before any biopsy. CT 3D reconstruction is for bony anatomy.",
   "key_note": "The paper key marked C (CT with 3D reconstruction); correct is D per the compiled key: MRI is the investigation of choice for a soft-tissue mass.",
   "figure": "",
-  "qid": "5-5"
+  "qid": "5-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -112,7 +128,10 @@
   "explanation": "A pathological fracture through a metastasis in a long bone should be stabilised (internal fixation) to relieve pain and allow mobilisation; tissue diagnosis then guides palliative oncological treatment of advanced disease. Traction alone leads to prolonged immobility and the fracture will not unite.",
   "key_note": "",
   "_new": true,
-  "qid": "5-N1"
+  "qid": "5-N1",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -130,7 +149,10 @@
   "explanation": "Imaging (X-ray, MRI, CT, bone scan) characterises and stages the lesion, but the definitive diagnosis of a bone or soft tissue tumour is histological, from a carefully planned biopsy done after staging imaging.",
   "key_note": "",
   "_new": true,
-  "qid": "5-N2"
+  "qid": "5-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -148,7 +170,10 @@
   "explanation": "Ewing's sarcoma presents with pain, swelling, fever, raised ESR and leucocytosis, mimicking acute osteomyelitis, and as an aggressive destructive lesion with periosteal reaction it can be confused with osteosarcoma.",
   "key_note": "",
   "_new": true,
-  "qid": "5-N3"
+  "qid": "5-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -166,7 +191,10 @@
   "explanation": "Osteosarcoma arises in the metaphyses of the fastest growing bones, most commonly the distal femur and proximal tibia around the knee, followed by the proximal humerus.",
   "key_note": "",
   "_new": true,
-  "qid": "5-N4"
+  "qid": "5-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -183,7 +211,10 @@
   "explanation": "Giant cell tumour (osteoclastoma) is a benign but locally aggressive tumour (rarely it metastasises to the lung). Multiple myeloma and Ewing's sarcoma are malignant, and adamantinoma is a low-grade malignant tumour of the tibia.",
   "key_note": "",
   "_new": true,
-  "qid": "5-N5"
+  "qid": "5-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -200,7 +231,10 @@
   "explanation": "In men, prostate cancer is the commonest source of skeletal metastases (typically osteosclerotic, to the spine and pelvis); in women it is breast cancer. Lung, kidney and thyroid are also bone-seeking but less common sources.",
   "key_note": "",
   "_new": true,
-  "qid": "5-N6"
+  "qid": "5-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -217,6 +251,9 @@
   "explanation": "Primary bone sarcomas spread haematogenously and the lungs are by far the commonest site of metastasis, so chest CT is part of staging.",
   "key_note": "",
   "_new": true,
-  "qid": "5-N7"
+  "qid": "5-N7",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

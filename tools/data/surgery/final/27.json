@@ -16,7 +16,10 @@
   "explanation": "The thyroid develops as a median endodermal downgrowth from the foramen caecum at the base of the tongue and descends along the thyroglossal duct. The 3rd pouch gives the inferior parathyroids and thymus, not the thyroid.",
   "key_note": "",
   "figure": "",
-  "qid": "27-1"
+  "qid": "27-1",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,12 @@
   "explanation": "The superior thyroid artery is the first anterior branch of the external carotid. The inferior thyroid artery comes from the thyrocervical trunk of the subclavian, and the inconstant thyroidea ima arises from the brachiocephalic trunk or aortic arch.",
   "key_note": "",
   "figure": "",
-  "qid": "27-2"
+  "qid": "27-2",
+  "years": [
+   "2017",
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -54,7 +62,12 @@
   "explanation": "The inferior thyroid artery arises from the thyrocervical trunk of the first part of the subclavian artery. The internal carotid gives no branches in the neck.",
   "key_note": "",
   "figure": "",
-  "qid": "27-3"
+  "qid": "27-3",
+  "years": [
+   "2022",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -73,7 +86,10 @@
   "explanation": "The recurrent laryngeal nerve runs in the tracheo-oesophageal groove and crosses the branches of the inferior thyroid artery near the lower pole, so the artery is ligated close to the gland (or its branches individually) after identifying the nerve. The external laryngeal nerve, not the recurrent, accompanies the superior thyroid artery.",
   "key_note": "",
   "figure": "",
-  "qid": "27-4"
+  "qid": "27-4",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -92,7 +108,10 @@
   "explanation": "Serum TSH is the most sensitive single test of thyroid status because of the log-linear relationship between TSH and free T4; a suppressed TSH confirms primary hyperthyroidism, then free T4/T3 quantify it.",
   "key_note": "",
   "figure": "",
-  "qid": "27-5"
+  "qid": "27-5",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -111,7 +130,10 @@
   "explanation": "Thyroid status is confirmed biochemically first (TSH with free T4/T3). Imaging and cytology come later and do not establish hyperthyroidism.",
   "key_note": "Stem was garbled in the source (age missing); reworded to stand alone.",
   "figure": "",
-  "qid": "27-6"
+  "qid": "27-6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -130,7 +152,10 @@
   "explanation": "A suppressed TSH indicates primary hyperthyroidism, and Graves' disease is its commonest cause. Hashimoto's and primary hypothyroidism raise TSH.",
   "key_note": "Not marked in the source paper; answer by reviewer. Question is flawed as toxic nodular goitre (E) also suppresses TSH; B chosen as the commonest cause.",
   "figure": "",
-  "qid": "27-7"
+  "qid": "27-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -149,7 +174,10 @@
   "explanation": "Raised TSH on neonatal screening means congenital hypothyroidism, which untreated causes cretinism (irreversible intellectual disability, growth failure, coarse features). Developmental delay is one component of cretinism, so A is the more complete answer.",
   "key_note": "Not marked in the source paper; answer by reviewer. B is partly correct but is a feature of A.",
   "figure": "",
-  "qid": "27-8"
+  "qid": "27-8",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -168,7 +196,10 @@
   "explanation": "Ultrasound is the first-line imaging of the thyroid: it characterises nodules (solid/cystic, microcalcification, margins), assesses nodes and guides FNAC. Isotope scanning is reserved for hyperthyroid patients with nodules.",
   "key_note": "",
   "figure": "",
-  "qid": "27-9"
+  "qid": "27-9",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -187,7 +218,10 @@
   "explanation": "Graves' disease is classically called primary thyrotoxicosis: a diffuse goitre and thyrotoxicosis arise together, with eye signs. Secondary thyrotoxicosis traditionally refers to toxicity developing in a pre-existing nodular goitre.",
   "key_note": "",
   "figure": "",
-  "qid": "27-10"
+  "qid": "27-10",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -207,7 +241,10 @@
   "explanation": "Diffuse goitre, eye signs and TSH-receptor stimulating antibodies (TSI) are diagnostic of Graves' disease. A TSH-secreting pituitary adenoma would give a normal or raised TSH.",
   "key_note": "Source stem read 'TSH level below is normal'; corrected to 'below normal'.",
   "figure": "",
-  "qid": "27-11"
+  "qid": "27-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -226,7 +263,10 @@
   "explanation": "TSH-receptor stimulating antibodies (TRAb/TSI) cause and are specific for Graves' disease. Anti-TPO (anti-microsomal) and anti-Tg are typical of Hashimoto's and are only non-specifically raised in Graves'.",
   "key_note": "",
   "figure": "",
-  "qid": "27-12"
+  "qid": "27-12",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -244,7 +284,10 @@
   "explanation": "TSH-receptor antibodies bind and stimulate the TSH receptor, producing the diffuse toxic goitre of Graves' disease.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "27-13"
+  "qid": "27-13",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -263,7 +306,10 @@
   "explanation": "Pretibial myxoedema (thyroid dermopathy) is an extrathyroidal manifestation of Graves' thyrotoxicosis caused by glycosaminoglycan deposition, usually with eye disease. Despite the name, it is not a feature of hypothyroidism, which causes generalised myxoedema.",
   "key_note": "",
   "figure": "",
-  "qid": "27-14"
+  "qid": "27-14",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -282,7 +328,10 @@
   "explanation": "Antithyroid drugs (carbimazole/methimazole) are first-line initial therapy for Graves' disease, usually with a beta-blocker. Radioiodine is relatively contraindicated with active eye disease, and surgery needs a euthyroid patient first.",
   "key_note": "",
   "figure": "",
-  "qid": "27-15"
+  "qid": "27-15",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -302,7 +351,10 @@
   "explanation": "Thyroid storm is a medical emergency treated with resuscitation and cooling, propranolol, antithyroid drugs, iodide (given after the antithyroid drug) and hydrocortisone. Surgery is never performed in a thyrotoxic crisis.",
   "key_note": "",
   "figure": "",
-  "qid": "27-16"
+  "qid": "27-16",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -321,7 +373,10 @@
   "explanation": "A painful, tender goitre with fever following a viral illness is subacute (De Quervain's) granulomatous thyroiditis, with raised ESR and low isotope uptake. Hashimoto's and Riedel's are painless.",
   "key_note": "",
   "figure": "",
-  "qid": "27-17"
+  "qid": "27-17",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -340,7 +395,10 @@
   "explanation": "De Quervain's (subacute granulomatous) thyroiditis is a viral thyroiditis, often after mumps, coxsackie or influenza; the transient thyrotoxicosis comes from release of preformed hormone.",
   "key_note": "",
   "figure": "",
-  "qid": "27-18"
+  "qid": "27-18",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -358,7 +416,11 @@
   "explanation": "A physiological (puberty) goitre is a diffuse hyperplastic goitre that usually regresses spontaneously; if treatment is needed, thyroxine suppresses TSH drive and shrinks it. Surgery and radioiodine have no role.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "27-19"
+  "qid": "27-19",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -377,7 +439,10 @@
   "explanation": "Pemberton's sign: raising both arms above the head narrows the thoracic inlet, causing facial plethora, venous engorgement and stridor with a retrosternal goitre. Berry's sign is absent carotid pulsation from a malignant goitre.",
   "key_note": "",
   "figure": "",
-  "qid": "27-20"
+  "qid": "27-20",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -396,7 +461,10 @@
   "explanation": "Kocher's test: gentle pressure on the lateral lobes produces stridor if the trachea is already compressed. Berry's sign is absent carotid pulsation, and Joffroy's and Mobius are eye signs of thyrotoxicosis.",
   "key_note": "One paper key and the compiled key marked A (Berry's); correct is B: Kocher's test assesses tracheal compression.",
   "figure": "",
-  "qid": "27-21"
+  "qid": "27-21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -415,7 +483,10 @@
   "explanation": "Sudden painful enlargement of a nodule in a known goitre is classically haemorrhage into a nodule (or cyst). Malignancy causes progressive rather than sudden painful growth, though an anaplastic change must be excluded in the elderly.",
   "key_note": "",
   "figure": "",
-  "qid": "27-22"
+  "qid": "27-22",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -434,7 +505,10 @@
   "explanation": "In an unoperated goitre, recurrent laryngeal nerve palsy is very rarely due to benign compression and strongly suggests malignant infiltration, which is why it is listed as a risk of leaving a nodular goitre untreated. Option B merely restates the cord palsy and does not explain it.",
   "key_note": "Source paper marked B (Recurrent laryngeal nerve injury); correct is E: new cord palsy in a long-standing unoperated goitre indicates malignant change involving the nerve.",
   "figure": "",
-  "qid": "27-23"
+  "qid": "27-23",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -453,7 +527,10 @@
   "explanation": "A dominant or discrete swelling within a multinodular goitre must be sampled to exclude malignancy; FNAC (ideally ultrasound-guided) also aspirates a cyst, and residual or recurrent mass after aspiration warrants surgery.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "27-24"
+  "qid": "27-24",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -472,7 +549,10 @@
   "explanation": "Toxic multinodular goitre does not remit on antithyroid drugs, so the definitive treatment in a young patient is surgery after rendering her euthyroid with antithyroid drugs. Radioiodine is less effective for large nodular goitres and is avoided in young women.",
   "key_note": "The source asterisked both B and C; correct is B.",
   "figure": "",
-  "qid": "27-25"
+  "qid": "27-25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -491,7 +571,10 @@
   "explanation": "This is toxic (secondary) multinodular goitre, which antithyroid drugs control but do not cure; treatment is to render her euthyroid and then perform near-total or total thyroidectomy. Iodine supplementation can worsen thyrotoxicosis (Jod-Basedow).",
   "key_note": "",
   "figure": "",
-  "qid": "27-26"
+  "qid": "27-26",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -511,7 +594,10 @@
   "explanation": "For toxic multinodular goitre involving both lobes, total thyroidectomy (after making the patient euthyroid) is the operation of choice in B&L, because remnants left by subtotal resection cause recurrent goitre or thyrotoxicosis. Near-total thyroidectomy is an acceptable alternative; lobectomy is inadequate for bilateral disease.",
   "key_note": "One paper (60-year-old version without ultrasound details) marked A (subtotal) and the compiled key gave B (near-total); correct is C per current B&L, with near-total also acceptable.",
   "figure": "",
-  "qid": "27-27"
+  "qid": "27-27",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -530,7 +616,11 @@
   "explanation": "A toxic retrosternal goitre needs definitive surgery (after rendering euthyroid), because drugs do not shrink it and radioiodine can cause swelling and airway compromise. Most retrosternal goitres can be delivered through a cervical incision.",
   "key_note": "One paper also asked this as 'best initial treatment' and marked A (antithyroid drugs to render euthyroid, which is correct for that wording); see the separate item. For 'best treatment', C is correct.",
   "figure": "",
-  "qid": "27-28"
+  "qid": "27-28",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [],
@@ -548,7 +638,11 @@
   "key_note": "Same paper asked this twice with 'initial' and without; marked A here and C for the other wording. Both keys are consistent with their wording.",
   "figure": "",
   "split_from": "C0963",
-  "qid": "27-29"
+  "qid": "27-29",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -569,7 +663,11 @@
   "explanation": "In a euthyroid solitary nodule the question is malignancy, answered by FNAC (ultrasound-guided, especially if ultrasound shows suspicious features such as solid hypoechoic texture or microcalcification). Isotope scanning is only useful when TSH is suppressed, and thyroglobulin is a post-thyroidectomy marker, not a diagnostic test.",
   "key_note": "Compiled key gave E (Thyroid scan); correct is D: scan is not indicated in a euthyroid nodule.",
   "figure": "",
-  "qid": "27-30"
+  "qid": "27-30",
+  "years": [
+   "2014",
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -588,7 +686,10 @@
   "explanation": "FNAC is the standard, safe first tissue diagnosis for thyroid nodules. Core and open biopsies risk bleeding, nerve injury and tumour spill and are reserved for suspected lymphoma or anaplastic carcinoma.",
   "key_note": "",
   "figure": "",
-  "qid": "27-31"
+  "qid": "27-31",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -607,7 +708,10 @@
   "explanation": "A thyroid swelling with recurrent laryngeal nerve palsy is malignant until proven otherwise, so tissue diagnosis by FNAC comes next; cross-sectional imaging follows for staging.",
   "key_note": "Source stem said 'adducted vocal cord'; clarified as a fixed cord.",
   "figure": "",
-  "qid": "27-32"
+  "qid": "27-32",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -627,7 +731,11 @@
   "explanation": "A solitary nodule confined to one lobe is treated at minimum by hemithyroidectomy (lobectomy with isthmusectomy), giving definitive histology for completion surgery if needed.",
   "key_note": "One paper key and the compiled key marked E (right lobectomy); correct is D, the standard 'minimum operation' (another paper ticked D). Merged variant: Source marks conflicted: one paper marked D, another ticked A while highlighting C; correct is D.",
   "figure": "",
-  "qid": "27-33"
+  "qid": "27-33",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -647,7 +755,10 @@
   "explanation": "Papillary carcinoma accounts for about 80% of thyroid cancers, typically in young women, spreading to cervical nodes. Follicular is second (about 10%).",
   "key_note": "",
   "figure": "",
-  "qid": "27-34"
+  "qid": "27-34",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -666,7 +777,10 @@
   "explanation": "Papillary carcinoma spreads by lymphatics to cervical nodes, whereas follicular spreads by blood to bone and lung. Differentiated thyroid cancers mostly have an excellent prognosis, and anaplastic is rare.",
   "key_note": "",
   "figure": "",
-  "qid": "27-35"
+  "qid": "27-35",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -685,7 +799,10 @@
   "explanation": "Psammoma bodies (laminated calcospherites) with nodal spread are hallmarks of papillary carcinoma, along with Orphan Annie nuclei and nuclear grooves. 'Lateral aberrant thyroid' was such a nodal metastasis.",
   "key_note": "",
   "figure": "",
-  "qid": "27-36"
+  "qid": "27-36",
+  "years": [
+   "2014"
+  ]
  },
  {
   "cids": [
@@ -704,7 +821,10 @@
   "explanation": "Nodal spread is characteristic of papillary carcinoma, the commonest thyroid cancer. Follicular and Hurthle cell carcinomas spread by blood and rarely to nodes.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "27-37"
+  "qid": "27-37",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -723,7 +843,10 @@
   "explanation": "A hard, irregular thyroid mass fixed to surrounding structures indicates local invasion by carcinoma. Benign goitres are mobile, and movement with swallowing simply confirms a thyroid origin.",
   "key_note": "",
   "figure": "",
-  "qid": "27-38"
+  "qid": "27-38",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -742,7 +865,10 @@
   "explanation": "Medullary carcinoma arises from parafollicular C cells and secretes calcitonin, prostaglandins, serotonin and VIP-like peptides, causing diarrhoea and flushing. Calcitonin and CEA are its tumour markers.",
   "key_note": "",
   "figure": "",
-  "qid": "27-39"
+  "qid": "27-39",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -761,7 +887,12 @@
   "explanation": "Total thyroidectomy is the standard for papillary carcinoma over 1 cm (and for multifocal or node-positive disease), enabling radioiodine ablation and thyroglobulin surveillance. In pregnancy surgery can be done safely in the second trimester, but radioiodine is contraindicated.",
   "key_note": "",
   "figure": "",
-  "qid": "27-40"
+  "qid": "27-40",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -780,7 +911,11 @@
   "explanation": "Radioiodine is absolutely contraindicated in pregnancy (and breastfeeding) because it crosses the placenta and ablates the fetal thyroid. Surgery is safe in the second trimester. (Note: isotope scanning itself should also be avoided in pregnancy.)",
   "key_note": "",
   "figure": "",
-  "qid": "27-41"
+  "qid": "27-41",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -799,7 +934,10 @@
   "explanation": "Replacement aims to restore euthyroidism, monitored by keeping TSH in the normal range. TSH suppression is the goal only after surgery for differentiated thyroid cancer.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "27-42"
+  "qid": "27-42",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -818,7 +956,11 @@
   "explanation": "Early post-thyroidectomy airway obstruction is most often due to a tension haematoma deep to the strap muscles, which obstructs venous return and causes laryngeal oedema. Unilateral cord palsy causes hoarseness, not obstruction; bilateral palsy would.",
   "key_note": "",
   "figure": "",
-  "qid": "27-43"
+  "qid": "27-43",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -839,7 +981,11 @@
   "explanation": "Stridor after thyroidectomy is presumed to be a tension haematoma: open all layers (skin, platysma and strap muscles) at the bedside to decompress the trachea. Intubation through an oedematous, compressed airway is difficult and should follow decompression.",
   "key_note": "Compiled key for one paper gave A (intubation); correct is D, as marked by the other papers.",
   "figure": "",
-  "qid": "27-44"
+  "qid": "27-44",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -859,7 +1005,10 @@
   "explanation": "Post-thyroidectomy hypocalcaemia is usually due to parathyroid devascularisation or removal (often transient). Hungry bone syndrome follows parathyroidectomy for hyperparathyroidism or surgery for severe thyrotoxic bone disease.",
   "key_note": "",
   "figure": "",
-  "qid": "27-45"
+  "qid": "27-45",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -878,7 +1027,10 @@
   "explanation": "This is Trousseau's sign: inflating the cuff above systolic pressure provokes carpal spasm in hypocalcaemia from parathyroid injury after thyroidectomy.",
   "key_note": "",
   "figure": "",
-  "qid": "27-46"
+  "qid": "27-46",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -896,7 +1048,10 @@
   "explanation": "Circumoral numbness, laryngospasm and seizures 48 hours after total thyroidectomy are acute hypocalcaemia from hypoparathyroidism; give 10 ml of 10% calcium gluconate IV slowly at once. Exploration is for haematoma, which presents within hours with neck swelling.",
   "key_note": "Source paper marked A (exploration); correct is B: this is hypocalcaemic tetany, not a haematoma (the compiled key agrees with B).",
   "figure": "",
-  "qid": "27-47"
+  "qid": "27-47",
+  "years": [
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -914,7 +1069,10 @@
   "explanation": "MEN 2B (RET mutation) comprises medullary thyroid carcinoma, phaeochromocytoma, mucosal neuromas and a marfanoid habitus. The mucosal lesions are benign neuromas, not carcinomas, and the adrenal tumour is a phaeochromocytoma, not adrenal carcinoma.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N1"
+  "qid": "27-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -932,7 +1090,10 @@
   "explanation": "In classical bilateral subtotal thyroidectomy a remnant of about 4 g (roughly the size of the pulp of the little finger) is left on each side, about 8 g in total, which approximates a normal gland's output. Leaving 8 g per side (16 g) carries a high risk of recurrent thyrotoxicosis.",
   "key_note": "Bank marked B (8 g each side); correct is A because the standard remnant is about 4 g per side, 8 g in total.",
   "_new": true,
-  "qid": "27-N2"
+  "qid": "27-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -950,7 +1111,10 @@
   "explanation": "A toxic adenoma is autonomous and will not remit on anti-thyroid drugs, so definitive treatment is hemithyroidectomy (or radioiodine), after rendering the patient euthyroid. External radiotherapy has no role.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N3"
+  "qid": "27-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -968,7 +1132,10 @@
   "explanation": "Thyrotoxicosis causes a proximal myopathy along with weight loss, tachycardia, exophthalmos and brisk reflexes. Weight gain, bradycardia and slow-relaxing reflexes are features of hypothyroidism.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N4"
+  "qid": "27-N4",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -986,7 +1153,10 @@
   "explanation": "The choice between total and lesser thyroidectomy balances recurrence against lifelong thyroxine dependence and the risks of nerve injury and hypoparathyroidism. Toxic nodular goitre is a diagnosis, not a post-operative risk.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N5"
+  "qid": "27-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1004,7 +1174,10 @@
   "explanation": "MEN 2A is medullary thyroid carcinoma, phaeochromocytoma and parathyroid hyperplasia/adenoma. Pituitary and pancreatic tumours belong to MEN 1.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N6"
+  "qid": "27-N6",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1022,7 +1195,10 @@
   "explanation": "Anti-thyroid drugs block hormone synthesis, which is pointless once the gland is removed, but pre-formed circulating thyroid hormone persists (T4 half-life about 7 days). Beta-blockade is therefore continued for about a week post-operatively to prevent thyrotoxic symptoms or crisis.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N7"
+  "qid": "27-N7",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1040,7 +1216,10 @@
   "explanation": "This is subacute (de Quervain's) thyroiditis; a short course of corticosteroids gives rapid relief of pain and inflammation (NSAIDs for milder cases). The thyrotoxicosis is from release of stored hormone, so carbimazole is ineffective.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N8"
+  "qid": "27-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1057,7 +1236,10 @@
   "explanation": "A diffuse hyperplastic goitre in a young woman is often the early stage of endemic (iodine-deficiency) goitre, thyroid disease is several times commoner in females, and an isotope scan adds nothing in a euthyroid simple goitre.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "27-N9"
+  "qid": "27-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1075,7 +1257,10 @@
   "explanation": "Latent tetany has no spontaneous spasm and is elicited by Chvostek's sign (facial twitch on tapping the facial nerve) and Trousseau's sign (carpal spasm with cuff inflation). Post-thyroidectomy hypoparathyroidism lowers PTH and calcium.",
   "key_note": "One copy was not marked; the other marked D (Chvostek's and Trousseau's signs). Correct is B.",
   "_new": true,
-  "qid": "27-N10"
+  "qid": "27-N10",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1093,7 +1278,10 @@
   "explanation": "Follicular carcinoma is diagnosed by capsular or vascular invasion, which needs histology of the whole nodule; FNAC can only report a follicular neoplasm (Thy3f/Bethesda IV). Otherwise FNAC is safe, minimally invasive and accurate.",
   "key_note": "One copy was not marked; the other marked C. Correct is C.",
   "_new": true,
-  "qid": "27-N11"
+  "qid": "27-N11",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1111,7 +1299,10 @@
   "explanation": "TSH-receptor stimulating antibodies are IgG, which is why they cross the placenta and can cause neonatal thyrotoxicosis.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N12"
+  "qid": "27-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1128,7 +1319,10 @@
   "explanation": "Children and adolescents with Graves' disease are treated first with antithyroid drugs; radioiodine is generally avoided in children and surgery is reserved for relapse or failure of medical therapy.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "27-N13"
+  "qid": "27-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1145,7 +1339,10 @@
   "explanation": "Pressure symptoms from a multinodular goitre are an indication for thyroidectomy in fit patients. Thyroxine suppression and iodine do not shrink nodular goitres reliably, and radioiodine acts slowly and is reserved for poor surgical candidates.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "27-N14"
+  "qid": "27-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1163,7 +1360,10 @@
   "explanation": "Reactionary haemorrhage occurs within 24 hours of surgery, usually from a slipped ligature or reopened vessel as blood pressure recovers. Primary is at operation, and secondary occurs at 7-14 days due to infection.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N15"
+  "qid": "27-N15",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1181,7 +1381,10 @@
   "explanation": "The thyrocervical trunk arises from the first part of the subclavian artery and gives the inferior thyroid artery. The superior thyroid artery comes from the external carotid, C-cells secrete calcitonin, TSH is the most sensitive test, and the isthmus overlies the 2nd to 4th tracheal rings.",
   "key_note": "Bank marked B with * but highlighted E; correct is E because the superior thyroid artery arises from the external, not internal, carotid.",
   "_new": true,
-  "qid": "27-N16"
+  "qid": "27-N16",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1201,7 +1404,10 @@
   "explanation": "The external branch of the superior laryngeal nerve supplies cricothyroid, which tenses the cord; injury (usually while ligating the superior pole vessels) causes loss of high pitch and voice fatigue. Recurrent laryngeal nerve injury causes cord paralysis with hoarseness.",
   "key_note": "Bank marked B with * but highlighted A; correct is B because pitch loss is due to cricothyroid paralysis from external laryngeal nerve injury.",
   "_new": true,
-  "qid": "27-N17"
+  "qid": "27-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1219,7 +1425,10 @@
   "explanation": "Early post-thyroidectomy stridor is most often due to a haematoma causing laryngeal oedema; once the airway is secured the wound must be explored to evacuate clot and secure bleeding. Hypocalcaemic stridor occurs later, usually after 24-48 hours.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "27-N18"
+  "qid": "27-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1236,7 +1445,10 @@
   "explanation": "The external branch of the superior laryngeal nerve runs with the superior thyroid vessels and is injured more often than the recurrent laryngeal nerve, though injury is frequently unrecognised as it only alters pitch. Recurrent laryngeal nerve injury is less frequent but clinically more serious.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "27-N19"
+  "qid": "27-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1253,7 +1465,10 @@
   "explanation": "C-cells are neural crest derivatives that migrate into the ultimobranchial body (from the 4th/5th pouch), which then fuses with the thyroid. Their neural crest origin explains the neuroendocrine behaviour of medullary carcinoma.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N20"
+  "qid": "27-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1270,7 +1485,10 @@
   "explanation": "Myxoedema coma is treated with IV thyroid hormone, hydrocortisone (for possible adrenal insufficiency), passive slow rewarming and supportive care. Propranolol is used in thyrotoxicosis and would worsen bradycardia.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N21"
+  "qid": "27-N21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1287,7 +1505,10 @@
   "explanation": "Primary thyrotoxicosis (Graves') is autoimmune, so eye signs and pretibial myxoedema are characteristic of it and more common, not less. Secondary (toxic nodular) disease is milder but affects older patients, so cardiac failure is more common there.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N22"
+  "qid": "27-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1304,7 +1525,10 @@
   "explanation": "Thyroid crisis is treated with beta-blockers, antithyroid drugs, iodine, steroids, cooling and fluids. The fever is hypermetabolic, not infective, so antibiotics are the least useful.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N23"
+  "qid": "27-N23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1322,7 +1546,10 @@
   "explanation": "Evaluation of a euthyroid solitary nodule rests on TFTs, ultrasound and FNAC. An isotope scan cannot reliably separate benign from malignant (most cold nodules are benign) and is reserved for a nodule with suppressed TSH.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N24"
+  "qid": "27-N24",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1340,7 +1567,10 @@
   "explanation": "Hypothyroidism causes weight gain, with tiredness, cold intolerance, mental slowing and menorrhagia. Weight loss is a feature of thyrotoxicosis.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N25"
+  "qid": "27-N25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1358,7 +1588,10 @@
   "explanation": "Worldwide, iodine deficiency is the most important cause of simple goitre, acting through raised TSH drive. Dyshormonogenesis and goitrogens are much less common causes.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N26"
+  "qid": "27-N26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1376,7 +1609,10 @@
   "explanation": "In subacute thyroiditis, inflamed follicles leak stored hormone while uptake of iodine is very low; a raised ESR with low uptake is diagnostic. High uptake suggests Graves' disease.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N27"
+  "qid": "27-N27",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1394,7 +1630,10 @@
   "explanation": "Graves' disease is several times more common in women. TSH is suppressed, and the diagnosis is usually made on TFTs and TSH receptor antibodies without needing a scan.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N28"
+  "qid": "27-N28",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1413,7 +1652,10 @@
   "explanation": "Follicular carcinoma spreads typically by the bloodstream to bone and lung; lymph node spread is characteristic of papillary carcinoma.",
   "key_note": "",
   "_new": true,
-  "qid": "27-N29"
+  "qid": "27-N29",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1431,6 +1673,9 @@
   "explanation": "Neonatal heel-prick TSH screening reliably detects congenital hypothyroidism (about 1 in 3000 to 4000 births) so that thyroxine can be started early and cretinism prevented. The other statements are true.",
   "key_note": "Bank keyed E, but the source option read 'routine biochemical screening of neonates is done', which is true; option reworded so the keyed answer is genuinely untrue.",
   "_new": true,
-  "qid": "27-N30"
+  "qid": "27-N30",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

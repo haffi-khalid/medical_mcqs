@@ -16,7 +16,10 @@
   "explanation": "The patient's palm including the fingers is about 1% TBSA, which makes it useful for estimating small or patchy burns.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-1"
+  "qid": "G2-1",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "Rule of nines: each lower limb is 18% in an adult, so both lower limbs = 2 x 18 = 36%.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-2"
+  "qid": "G2-2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,10 @@
   "explanation": "Rule of nines: each upper limb is 9% (2 x 9 = 18%) and the anterior trunk (chest plus abdomen) is 18%, total 18 + 18 = 36%.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-3"
+  "qid": "G2-3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -74,7 +83,10 @@
   "explanation": "Rule of nines: head and neck 9% plus each upper limb 9% (2 x 9 = 18%), total 9 + 18 = 27%.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-4"
+  "qid": "G2-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -93,7 +105,10 @@
   "explanation": "Infants have a proportionally larger head and smaller legs, so the rule of nines is inaccurate; the Lund and Browder chart adjusts for age. Parkland calculates fluid, not burn area.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G2-5"
+  "qid": "G2-5",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -112,7 +127,10 @@
   "explanation": "A third-degree (full-thickness) burn destroys the epidermis and the entire dermis, so it is painless, leathery and cannot heal from adnexal remnants. Extension into subcutaneous fat, muscle or bone is classed as fourth degree.",
   "key_note": "The paper key marked D (epidermis + dermis + subcutaneous tissue); correct is C: full thickness means the entire dermis, and deeper tissue involvement defines a fourth-degree burn, although a few older texts let third degree extend into fat.",
   "figure": "",
-  "qid": "G2-6"
+  "qid": "G2-6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -131,7 +149,10 @@
   "explanation": "Cool running tap water for about 20 minutes (useful up to 3 hours after injury) limits tissue damage and pain. Ice causes vasoconstriction and deepens the burn; butter and toothpaste add contamination.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G2-7"
+  "qid": "G2-7",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -150,7 +171,10 @@
   "explanation": "Closed-space fires often involve explosions, falls or escape injuries, so a full primary survey for associated trauma is needed. Burnt clothing should be removed, and cling film (not a plastic sheet over the whole patient) is used only as a dressing.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-8"
+  "qid": "G2-8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -169,7 +193,10 @@
   "explanation": "Fires in enclosed spaces expose the patient to hot gases, smoke and carbon monoxide, so inhalational injury must be assumed until excluded.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-9"
+  "qid": "G2-9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -188,7 +215,10 @@
   "explanation": "Facial and neck burns, singed nasal hair, soot in the mouth, hoarseness and a closed-space history are the classic markers of inhalational injury. Upper airway oedema can appear within hours, and prophylactic antibiotics do not prevent it.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "G2-10"
+  "qid": "G2-10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -201,7 +231,10 @@
   "explanation": "Airway compromise from inhalational injury and upper airway oedema can kill within hours, so the airway is assessed and secured first in line with ABC.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G2-11"
+  "qid": "G2-11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -220,7 +253,10 @@
   "explanation": "Stridor or breathing difficulty with intraoral burns signals impending airway obstruction from oedema, so early endotracheal intubation comes first (A before C). Delay makes later intubation very difficult.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-12"
+  "qid": "G2-12",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -239,7 +275,11 @@
   "explanation": "100% oxygen via a non-rebreather mask cuts the half-life of carboxyhaemoglobin from about 4 hours to about 40-60 minutes and is the immediate treatment. Hyperbaric oxygen is a later option of debated benefit and should never delay normobaric oxygen.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-13"
+  "qid": "G2-13",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -258,7 +298,10 @@
   "explanation": "Bailey & Love: adults with burns over 15% TBSA (10% in children) are likely to develop hypovolaemic burn shock and need formal IV resuscitation. About 25% TBSA is the level at which the inflammatory response becomes systemic.",
   "key_note": "Two paper keys and the compiled key marked B (25%) and one paper marked A (15%); correct is A, since 15% is the standard adult threshold for burn shock and IV fluids.",
   "figure": "",
-  "qid": "G2-14"
+  "qid": "G2-14",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -277,7 +320,10 @@
   "explanation": "Parkland formula: 4 ml x weight (kg) x %TBSA of crystalloid (Hartmann's) in the first 24 hours from the time of burn. Half is given in the first 8 hours and half over the next 16 hours.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-15"
+  "qid": "G2-15",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -296,7 +342,10 @@
   "explanation": "Parkland: 4 x 80 x 20 = 6400 ml in 24 hours (3200 ml in the first 8 hours, then 3200 ml over 16 hours).",
   "key_note": "",
   "figure": "",
-  "qid": "G2-16"
+  "qid": "G2-16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -315,7 +364,10 @@
   "explanation": "Parkland: 4 x 80 x 20 = 6400 ml per 24 hours; half (3200 ml) is given in the first 8 hours, i.e. 400 ml/hour, so the next 6 hours need 400 x 6 = 2400 ml. 3200 ml is the full first-8-hour volume.",
   "key_note": "Paper key B (3200 ml), which is the first-8-hour volume; the stem asks for 6 hours and gives no delay since the burn, so by arithmetic the answer is 2400 ml (A). If the exam version says 'first 8 hours', the answer is 3200 ml.",
   "figure": "",
-  "qid": "G2-17"
+  "qid": "G2-17",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -334,7 +386,10 @@
   "explanation": "Parkland: 4 x 70 x 30 = 8400 ml in 24 hours, 4200 ml in the first 8 hours and 4200 ml over the next 16 hours.",
   "key_note": "Not marked in the source paper; the compiled key gave C (8000 ml), which is wrong: 4 x 70 x 30 = 8400 ml (D).",
   "figure": "",
-  "qid": "G2-18"
+  "qid": "G2-18",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -353,7 +408,10 @@
   "explanation": "Parkland: 4 x 55 x 25 = 5500 ml in 24 hours, 2750 ml in the first 8 hours.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-19"
+  "qid": "G2-19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -372,7 +430,10 @@
   "explanation": "Anterior trunk 18% + posterior trunk 18% = 36% TBSA. Parkland: 4 x 70 x 36 = 10080 ml in 24 hours, so the first 8 hours should get half, 5040 ml.",
   "key_note": "Not marked in the source paper; the question is flawed: the correct first-8-hour volume (5040 ml) is not offered, and C (10080 ml) is the 24-hour total, which is presumably the intended answer.",
   "figure": "",
-  "qid": "G2-20"
+  "qid": "G2-20",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -391,7 +452,10 @@
   "explanation": "TBSA = whole lower limb 18% + perineum 1% = 19%. ATLS 10th edition uses 2 ml x kg x %TBSA for adult burns: 2 x 90 x 19 = 3420 ml, i.e. within 3-5 L (the older Parkland 4 ml would give 6840 ml, which is not in 7-9 L either).",
   "key_note": "Not marked in the source paper; the compiled key gave C (7-9 L), which is wrong: the ATLS 2 ml formula gives 3.42 L (B), and even Parkland's 6.84 L falls below 7 L.",
   "figure": "",
-  "qid": "G2-21"
+  "qid": "G2-21",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -411,7 +475,11 @@
   "explanation": "Hourly urine output via a catheter is the best guide to burn resuscitation: target 0.5-1 ml/kg/h in adults and about 1 ml/kg/h in children. The formula only gives a starting rate that is titrated to urine output.",
   "key_note": "One paper key marked C (urine osmolality); correct is B: urine output is the standard end point for titrating burn fluids.",
   "figure": "",
-  "qid": "G2-22"
+  "qid": "G2-22",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -430,7 +498,10 @@
   "explanation": "Deep dermal and full-thickness burns will not heal well on their own, so early tangential excision and split-thickness skin grafting is the definitive treatment. Escharotomy only relieves constriction from circumferential eschar.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-23"
+  "qid": "G2-23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -449,7 +520,10 @@
   "explanation": "Referral criteria include partial-thickness burns over 10% TBSA (adult), burns of the face, hands, feet, genitalia or major joints, and chemical, electrical and inhalation injuries. A 10% partial-thickness burn is below that threshold.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-24"
+  "qid": "G2-24",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -468,7 +542,10 @@
   "explanation": "Frostbite is treated by rapid rewarming in circulating warm water at 40-42 C until the part is flushed. Dry or hot heat causes burns, and amputation is delayed for weeks until demarcation is clear.",
   "key_note": "",
   "figure": "",
-  "qid": "G2-25"
+  "qid": "G2-25",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -486,7 +563,10 @@
   "explanation": "Parkland: 4 ml x 70 kg x 25% = 7000 ml in 24 hours, half (3500 ml) in the first 8 hours from the time of burn. Note ATLS 10th ed starts adults at 2 ml/kg/%TBSA, which would give 3500 ml, but that option is not offered.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N1"
+  "qid": "G2-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -504,7 +584,10 @@
   "explanation": "Singed nasal hair alone is a marker of possible inhalation injury, not an indication for intubation; she must be admitted and observed (with airway assessment, e.g. fibreoptic laryngoscopy, and COHb) for evolving airway oedema. Intubation is indicated when there are signs of airway compromise such as hoarseness, stridor, deep facial or intraoral burns.",
   "key_note": "Bank marked B (early elective intubation); correct is C because with an otherwise normal examination ATLS indications for intubation are absent and the patient needs admission and observation, not prophylactic intubation.",
   "_new": true,
-  "qid": "G2-N2"
+  "qid": "G2-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -522,7 +605,10 @@
   "explanation": "Parkland: 4 ml x 70 kg x 40% = 11200 ml in 24 hours, half (5600 ml) in the first 8 hours.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N3"
+  "qid": "G2-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -540,7 +626,10 @@
   "explanation": "Current passing through the heart disrupts its conduction system, causing arrhythmias and arrest, so ECG monitoring is needed; the myocardium itself can also be damaged. Lavage is for chemical burns, and amputation is not done early.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N4"
+  "qid": "G2-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -558,7 +647,10 @@
   "explanation": "A clear line of demarcation means the gangrene is established and the necrotic tissue is non-viable, so amputation at the demarcation level can now be planned. Rewarming helps only in the acute phase and cannot revascularise dead tissue.",
   "key_note": "Bank starred A and D and highlighted all five options; correct is A because rewarming (D) is only useful acutely and cannot restore blood supply to demarcated gangrene.",
   "_new": true,
-  "qid": "G2-N5"
+  "qid": "G2-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -576,7 +668,10 @@
   "explanation": "Erythema with blisters (bullae), weeping and severe pain indicate a second-degree (partial-thickness) burn. First-degree burns are red without blisters; third-degree burns are white or leathery and painless.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N6"
+  "qid": "G2-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -594,7 +689,10 @@
   "explanation": "Rule of nines: right lower limb 18% + right upper limb 9% + anterior trunk 18% = 45%.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N7"
+  "qid": "G2-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -616,7 +714,10 @@
   "explanation": "Ringer's lactate (Hartmann's) is the crystalloid of choice for burn resuscitation and should be warmed to prevent hypothermia. Dextrose solutions are not resuscitation fluids and blood is not needed in early burns.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N8"
+  "qid": "G2-N8",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -634,7 +735,10 @@
   "explanation": "Curling's ulcers are acute stress ulcers of the stomach and duodenum seen after major burns. Burns cause splanchnic vasoconstriction (not dilatation); paralytic ileus and gastric distension may occur but the classic named consequence is Curling's ulcer (Cushing's ulcer follows head injury).",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N9"
+  "qid": "G2-N9",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -652,7 +756,10 @@
   "explanation": "Burns of the face, hands, feet, genitalia and perineum, even if small, are referral criteria for a specialised burns unit because of functional and cosmetic consequences.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N10"
+  "qid": "G2-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -669,7 +776,10 @@
   "explanation": "The burn area must be estimated at initial assessment because it determines the fluid resuscitation volume and prognosis; it should not be postponed until after resuscitation.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N11"
+  "qid": "G2-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -687,7 +797,10 @@
   "explanation": "Second-degree (partial-thickness) burns are red or pink, blistered, moist and very painful, and heal from surviving epidermal elements. A pale, white or leathery painless burn suggests full thickness.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N12"
+  "qid": "G2-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -705,7 +818,10 @@
   "explanation": "Partial-thickness burns show erythema and blisters (bullae) and are painful. Coagulative necrosis to fat, a white appearance and loss of sensation are features of full-thickness burns.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N13"
+  "qid": "G2-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -723,7 +839,10 @@
   "explanation": "Facial and neck burns with singed facial hair after a closed-space fire indicate likely inhalation injury; with massive fluid resuscitation the airway will swell, so early elective intubation is safer than waiting for obstruction.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N14"
+  "qid": "G2-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -741,7 +860,10 @@
   "explanation": "Right arm 9% + anterior trunk 18% = 27%. The 2 to 4 ml/kg/% is the 24-hour volume (timed from injury, not admission); a normal admission CXR and gas do not exclude inhalation injury; steroids and prophylactic antibiotics are not beneficial.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N15"
+  "qid": "G2-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -759,7 +881,10 @@
   "explanation": "Rule of nines: right upper limb 9% + head and neck 9% + front of chest 9% (half of the 18% anterior trunk) = 27%.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N16"
+  "qid": "G2-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -777,7 +902,10 @@
   "explanation": "Burns that take more than about 3 weeks to heal scar badly, so early excision and grafting of deep burns minimises hypertrophic scarring. Deep partial-thickness burns do scar, and infection (which antibiotics help prevent) worsens scarring.",
   "key_note": "Bank marked E with *; correct is B because early excision and grafting reduces scarring, whereas infection increases scarring so antibiotics do influence it.",
   "_new": true,
-  "qid": "G2-N17"
+  "qid": "G2-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -795,7 +923,10 @@
   "explanation": "Carbonaceous (sooty) sputum, burns in an enclosed space, facial burns, singed facial hair, hoarseness and stridor suggest inhalation injury.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N18"
+  "qid": "G2-N18",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -813,7 +944,10 @@
   "explanation": "4 ml x 70 kg x 50% = 14000 ml in 24 hours; half (7000 ml) is given in the first 8 hours from the time of injury.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N19"
+  "qid": "G2-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -831,7 +965,10 @@
   "explanation": "4 ml x 60 kg x 50% = 12000 ml in 24 hours; half (6000 ml, i.e. 750 ml per hour) is given in the first 8 hours. The original stem said 'hourly', which does not fit the options.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N20"
+  "qid": "G2-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -849,7 +986,10 @@
   "explanation": "Both lower limbs 18% + 18% = 36%, plus half of the back (9% of the 18% posterior trunk) = 45%.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N21"
+  "qid": "G2-N21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -867,7 +1007,10 @@
   "explanation": "In electrical burns the deep tissue damage is far greater than the skin wound suggests and declares itself over days, so serial (staged) debridement is planned before definitive cover.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N22"
+  "qid": "G2-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -885,7 +1028,10 @@
   "explanation": "Painful burns that weep large volumes of plasma-like fluid are superficial (partial-thickness) burns; the plasma loss causes haemoconcentration, hence the high Hb and PCV. Full-thickness burns are painless and dry.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N23"
+  "qid": "G2-N23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -902,7 +1048,10 @@
   "explanation": "A circumferential full-thickness eschar acts as a tourniquet as oedema develops and threatens distal circulation, so escharotomy is the priority. A 5% burn does not need formal IV resuscitation.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N24"
+  "qid": "G2-N24",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -920,7 +1069,10 @@
   "explanation": "Formal IV resuscitation is needed for burns over 10% TBSA in children and over 15% in adults.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N25"
+  "qid": "G2-N25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -938,7 +1090,10 @@
   "explanation": "Facial burns with agitation (possible hypoxia or CO poisoning) mean the airway is at risk, so it is secured first. Prophylactic antibiotics are not given, burns are tetanus-prone wounds, the area is about 36% (face/head 9 + each arm 9 + chest 9), and urine output is the best guide to resuscitation. (Option B reworded from 'not necessary if immunised in last 3 years', which is actually guideline-compliant.)",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N26"
+  "qid": "G2-N26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -956,7 +1111,10 @@
   "explanation": "Raised COHb indicates significant smoke exposure, and these patients are admitted for oxygen and observation for delayed lung injury. Smoke injury below the cords is chemical, CO can be raised without any burns, and the early CXR is usually normal.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N27"
+  "qid": "G2-N27",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -974,7 +1132,10 @@
   "explanation": "Full-thickness burns are excised early (within the first days, once the patient is resuscitated) and grafted, which reduces infection and scarring. Topical antimicrobials are standard, face and hands are not excised early, and escharotomy is done before vascular compromise, not when neurological loss is imminent.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N28"
+  "qid": "G2-N28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -992,7 +1153,10 @@
   "explanation": "Full-thickness burns cannot heal from residual epidermis, so excision and grafting is needed and minimises contracture and scarring. They look white or leathery, and grafting is not delayed until scarring forms.",
   "key_note": "",
   "_new": true,
-  "qid": "G2-N29"
+  "qid": "G2-N29",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1010,6 +1174,9 @@
   "explanation": "Major burns produce a hypermetabolic, catabolic state with negative nitrogen balance. Caloric needs rise markedly, anaemia, Curling's ulcers and sepsis are all common.",
   "key_note": "Original stem asked for the INCORRECT statement and the bank marked A, but A, C, D and E are all incorrect; the stem has been reversed to 'CORRECT' and the answer is B.",
   "_new": true,
-  "qid": "G2-N30"
+  "qid": "G2-N30",
+  "years": [
+   "2016"
+  ]
  }
 ]

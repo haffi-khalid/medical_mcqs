@@ -16,7 +16,10 @@
   "explanation": "C6 supplies the lateral forearm and thumb, C7 the middle finger and C8 the little finger.",
   "key_note": "Not marked in the source paper; answer by reviewer, which agrees with the compiled answer book.",
   "figure": "",
-  "qid": "37-1"
+  "qid": "37-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,10 @@
   "explanation": "The neural tube closes by about day 28, often before pregnancy is recognised, so folic acid 400 micrograms daily (up to 800) should start before conception and continue through the first trimester. High-risk women (previous NTD, antiepileptics) need 5 mg daily.",
   "key_note": "Not marked in the source paper; answer by reviewer, which agrees with the compiled answer book.",
   "figure": "",
-  "qid": "37-2"
+  "qid": "37-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -53,7 +59,10 @@
   "explanation": "The spine board is a transport device and should be removed early (pressure sores develop within hours). The patient is log-rolled by a team of four with in-line stabilisation so the whole spine can be examined as part of the secondary survey.",
   "key_note": "",
   "figure": "",
-  "qid": "37-3"
+  "qid": "37-3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -72,7 +81,10 @@
   "explanation": "Acute spinal trauma care is immobilisation (collar, blocks, log-roll) and imaging; a lumbar corset is a later rehabilitation brace with no place in the emergency setting.",
   "key_note": "Imperfect question: high-dose methylprednisolone (option E) is also no longer recommended in acute spinal cord injury, but the paper and compiled keys give A, which is the clearest answer.",
   "figure": "",
-  "qid": "37-4"
+  "qid": "37-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -91,7 +103,10 @@
   "explanation": "The lateral view is the single most informative cervical spine film, showing alignment, disc spaces, foramina-related changes and the prevertebral soft tissue, provided C7/T1 is visible. Swimmer's and odontoid views are supplementary.",
   "key_note": "",
   "figure": "",
-  "qid": "37-5"
+  "qid": "37-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -110,7 +125,10 @@
   "explanation": "Involvement of all four limbs (tetraparesis) means a lesion above the brachial plexus outflow, that is in the cervical cord. Thoracic and lower lesions spare the arms.",
   "key_note": "",
   "figure": "",
-  "qid": "37-6"
+  "qid": "37-6",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -129,7 +147,10 @@
   "explanation": "The phrenic nerve (C3, 4, 5 keeps the diaphragm alive) arises from C3-C5, so a cord lesion above C3 paralyses the diaphragm and causes apnoea needing ventilation. Lower thoracic lesions only weaken intercostal and abdominal muscles.",
   "key_note": "",
   "figure": "",
-  "qid": "37-7"
+  "qid": "37-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -147,7 +168,10 @@
   "explanation": "Hemisection of the cord gives ipsilateral motor loss and loss of dorsal column sensation (proprioception, vibration) with contralateral loss of spinothalamic sensation (pain, temperature), because spinothalamic fibres cross within 1-2 segments of entry.",
   "key_note": "Not marked in the source paper; answer by reviewer, which agrees with the compiled answer book. The source stem said proprioception was 'preserved' ipsilaterally, an error; it is lost ipsilaterally in Brown-Sequard syndrome.",
   "figure": "",
-  "qid": "37-8"
+  "qid": "37-8",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -166,7 +190,10 @@
   "explanation": "ASIA D is a motor incomplete injury in which at least half the key muscles below the level have power of 3/5 or more. ASIA C has most key muscles below grade 3, and ASIA E is entirely normal motor and sensory function.",
   "key_note": "",
   "figure": "",
-  "qid": "37-9"
+  "qid": "37-9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -185,7 +212,10 @@
   "explanation": "Spinal shock is temporary flaccid areflexia below a cord injury; return of the bulbocavernosus reflex marks its end, after which the true extent of injury can be judged. Hypotension with bradycardia (not tachycardia) reflects loss of sympathetic tone (neurogenic shock), not haemorrhage.",
   "key_note": "",
   "figure": "",
-  "qid": "37-10"
+  "qid": "37-10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -204,7 +234,10 @@
   "explanation": "Orthostatic hypotension after spinal cord injury results from loss of sympathetic vasomotor tone, because sympathetic outflow arises from T1-L2 and is interrupted by the injury.",
   "key_note": "Flawed stem: a true L3 lesion lies below the sympathetic outflow (T1-L2) and would rarely cause this; the intended answer is still A (loss of sympathetic tone), as keyed.",
   "figure": "",
-  "qid": "37-11"
+  "qid": "37-11",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -223,7 +256,10 @@
   "explanation": "Sacral segments S2-S4 control the anal sphincters and defaecation reflex; a conus/sacral lesion gives a lower motor neurone (areflexic) bowel with a lax sphincter and faecal incontinence.",
   "key_note": "Part of the stem (age, imaging word) was cropped in the source scans.",
   "figure": "",
-  "qid": "37-12"
+  "qid": "37-12",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -242,7 +278,10 @@
   "explanation": "Triceps weakness, a reduced triceps jerk and middle finger sensory loss indicate a C7 radiculopathy. In the cervical spine the root exits above its numbered vertebra, so the C7 root is compressed by a C6-7 disc.",
   "key_note": "",
   "figure": "",
-  "qid": "37-13"
+  "qid": "37-13",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -261,7 +300,10 @@
   "explanation": "Acute back pain after lifting, with weak extensor hallucis longus and lateral calf numbness, is an L5 radiculopathy, most often from an L4-5 disc prolapse.",
   "key_note": "",
   "figure": "",
-  "qid": "37-14"
+  "qid": "37-14",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -280,7 +322,10 @@
   "explanation": "The classic triad of fever, back pain and progressive neurological deficit with a rim-enhancing epidural collection on MRI is a spinal epidural abscess (usually Staph. aureus); it needs urgent decompression and antibiotics.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "37-15"
+  "qid": "37-15",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -300,7 +345,10 @@
   "explanation": "In a heavy smoker with exertional leg pain and normal straight leg raising and neurology, the intended diagnosis is vascular intermittent claudication, and the first investigation is non-invasive arterial Doppler with ABPI. If arterial studies are normal and symptoms are postural, neurogenic claudication from spinal stenosis is then assessed with non-contrast MRI.",
   "key_note": "All paper keys marked D (Doppler), while the compiled answer book gave MRI (B in one paper, A in another); D is kept as the intended answer, but this question is debatable because palpable pulses would favour spinal stenosis.",
   "figure": "",
-  "qid": "37-16"
+  "qid": "37-16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -318,7 +366,10 @@
   "explanation": "MRI is the investigation of choice for disc prolapse, showing the disc, nerve root compression and soft tissues without radiation.",
   "key_note": "",
   "figure": "",
-  "qid": "37-17"
+  "qid": "37-17",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -336,7 +387,10 @@
   "explanation": "A suspected vertebral fracture in a neurologically intact patient is confirmed with plain radiographs of the spine (AP and lateral), followed by CT if a fracture is seen or suspected.",
   "key_note": "",
   "_new": true,
-  "qid": "37-N1"
+  "qid": "37-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -354,7 +408,10 @@
   "explanation": "Open neural tube defects leak AFP into the amniotic fluid and maternal circulation, so raised maternal serum AFP at 15 to 20 weeks is the screening test, confirmed by detailed ultrasound.",
   "key_note": "",
   "_new": true,
-  "qid": "37-N2"
+  "qid": "37-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -372,7 +429,10 @@
   "explanation": "The knee jerk is mediated by L3 and L4 (mainly L4); a lost knee jerk points to L4 root compression, usually from an L3-L4 disc. A lost ankle jerk indicates S1 (L5-S1 disc).",
   "key_note": "",
   "_new": true,
-  "qid": "37-N3"
+  "qid": "37-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -390,7 +450,10 @@
   "explanation": "At birth the conus medullaris lies at about L3, ascending to the adult level of L1-L2 by around 2 years, so neonatal lumbar puncture is done at L4-L5 or below.",
   "key_note": "",
   "_new": true,
-  "qid": "37-N4"
+  "qid": "37-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -408,7 +471,10 @@
   "explanation": "Lower motor neuron lesions cause flaccid weakness with hypotonia, wasting, fasciculation and depressed or absent reflexes. Hypertonia, clonus and an upgoing plantar are upper motor neuron signs.",
   "key_note": "Option A was printed as a duplicate of option D ('Increased tone of muscles') and has been replaced with clonus. One variant of this cluster asked instead for an upper motor neuron sign (answer: increased tone).",
   "_new": true,
-  "qid": "37-N5"
+  "qid": "37-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -426,7 +492,10 @@
   "explanation": "Failure of closure of the caudal neuropore produces spina bifida, the open form being meningomyelocele (cranially, anencephaly or encephalocele). Hydrocephalus often accompanies it but is not the primary defect.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "37-N6"
+  "qid": "37-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -444,7 +513,10 @@
   "explanation": "Log-rolling with in-line immobilisation is used whenever the patient is moved, until spinal injury is excluded or the spine is stabilised, not only in the first few hours.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "37-N7"
+  "qid": "37-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -461,7 +533,10 @@
   "explanation": "Laminectomy removes the posterior elements and further destabilises the spine. Unstable burst fractures are treated by instrumented fixation, with anterior or posterolateral decompression if needed.",
   "key_note": "",
   "_new": true,
-  "qid": "37-N8"
+  "qid": "37-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -478,7 +553,10 @@
   "explanation": "The rigid rib-splinted T1-T9 segment is fractured less often than the mobile thoracolumbar junction (T10-L1), where stress concentrates. The commonest fracture is the wedge compression fracture, and associated injuries (chest, abdomen) are common.",
   "key_note": "",
   "_new": true,
-  "qid": "37-N9"
+  "qid": "37-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -496,7 +574,10 @@
   "explanation": "The mobile cervical spine is the most commonly injured region: about 55% of spinal injuries are cervical, with roughly 15% each thoracic, thoracolumbar and lumbosacral (ATLS).",
   "key_note": "",
   "_new": true,
-  "qid": "37-N10"
+  "qid": "37-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -514,7 +595,10 @@
   "explanation": "The biceps reflex is C5-C6, so its loss with hyperreflexia below marks a C5-C6 lesion. A normal respiratory rate shows the phrenic nerve (C3-C5) is largely spared, excluding C3-C4.",
   "key_note": "",
   "_new": true,
-  "qid": "37-N11"
+  "qid": "37-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -531,6 +615,9 @@
   "explanation": "Many unstable cervical fractures are managed first with immobilisation, traction or halo fixation, and surgery is not immediate in most; so D is false. CT is the standard for diagnosing cervical fractures and Jefferson fractures follow axial loading.",
   "key_note": "Source option A ('most cervical spine fractures result from hyperextension') was also false, since flexion injuries predominate; reworded so the keyed answer D is the single false statement.",
   "_new": true,
-  "qid": "37-N12"
+  "qid": "37-N12",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

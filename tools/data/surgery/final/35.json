@@ -16,7 +16,11 @@
   "explanation": "Tetralogy of Fallot comprises VSD, overriding aorta, right ventricular outflow (pulmonary) stenosis and right ventricular hypertrophy; ASD is not part of it (adding an ASD makes the pentalogy of Fallot).",
   "key_note": "",
   "figure": "",
-  "qid": "35-1"
+  "qid": "35-1",
+  "years": [
+   "2021",
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -34,7 +38,10 @@
   "explanation": "An ostium primum ASD (partial AV septal defect) has a cleft anterior mitral leaflet causing mitral regurgitation and characteristically left axis deviation, and often presents later in childhood. Secundum defects cause right axis deviation, and a complete AV canal usually presents with heart failure in infancy.",
   "key_note": "Bank marked E; correct is A because survival to 14 with left axis deviation and mitral regurgitation fits an ostium primum (partial AV canal) defect; complete AV canal presents in infancy.",
   "_new": true,
-  "qid": "35-N1"
+  "qid": "35-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -52,6 +59,9 @@
   "explanation": "Eisenmenger syndrome is reversal of a left to right shunt (VSD, ASD, PDA) once pulmonary vascular resistance exceeds systemic, causing cyanosis. VSD is the commonest cause.",
   "key_note": "",
   "_new": true,
-  "qid": "35-N2"
+  "qid": "35-N2",
+  "years": [
+   "2022"
+  ]
  }
 ]

@@ -16,7 +16,10 @@
   "explanation": "GCS ranges from 3 to 15 (eyes 4, verbal 5, motor 6), so the minimum is 3, not 0. Eye opening to speech scores 3, and coma is conventionally defined as GCS 8 or less.",
   "key_note": "",
   "figure": "",
-  "qid": "36-1"
+  "qid": "36-1",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,10 @@
   "explanation": "The three GCS components are eye opening, best verbal response and best motor response. Pupils and brainstem reflexes are recorded separately on the neuro-observation chart, not in the GCS.",
   "key_note": "",
   "figure": "",
-  "qid": "36-2"
+  "qid": "36-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -53,7 +59,11 @@
   "explanation": "GCS measures eye opening, verbal response and motor response. A low score, not a high one, predicts mortality, and neither ICP nor pupils are part of the score.",
   "key_note": "",
   "figure": "",
-  "qid": "36-3"
+  "qid": "36-3",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -71,7 +81,10 @@
   "explanation": "The GCS (particularly the motor score) after resuscitation is the single best clinical predictor of outcome after head injury. Age matters too but is secondary, and Ranson's score is for acute pancreatitis.",
   "key_note": "",
   "figure": "",
-  "qid": "36-4"
+  "qid": "36-4",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -90,7 +103,10 @@
   "explanation": "Eyes to pain = 2, inappropriate words = 3, extension (decerebrate) = 2, giving 7/15.",
   "key_note": "One ward-test paper marked A (5); correct is C (7): E2 + V3 + M2 = 7.",
   "figure": "",
-  "qid": "36-5"
+  "qid": "36-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -109,7 +125,10 @@
   "explanation": "Eyes to pain = 2, confused speech = 4, abnormal flexion to pain = 3, giving 9. Even if the flexion were scored as withdrawal (4), the total would be 10, so 9 is the only matching option.",
   "key_note": "",
   "figure": "",
-  "qid": "36-6"
+  "qid": "36-6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -128,7 +147,10 @@
   "explanation": "Spontaneous eye opening = 4, inappropriate words = 3, localises pain = 5, giving 12/15 (moderate head injury).",
   "key_note": "The compiled answer book lists letter B but the answer text '12', which is option C here; correct is C (12).",
   "figure": "",
-  "qid": "36-7"
+  "qid": "36-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -147,7 +169,10 @@
   "explanation": "GCS 3 is the lowest possible score and indicates deep coma. Brain death cannot be diagnosed acutely in a shocked trauma patient; it needs formal brainstem testing after correcting hypotension and other confounders.",
   "key_note": "",
   "figure": "",
-  "qid": "36-8"
+  "qid": "36-8",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -166,7 +191,10 @@
   "explanation": "Normal adult ICP is about 5-15 mmHg (around 10 mmHg). Sustained ICP above 20-22 mmHg is treated as raised.",
   "key_note": "",
   "figure": "",
-  "qid": "36-9"
+  "qid": "36-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -185,7 +213,12 @@
   "explanation": "A falling level of consciousness (drop in GCS) is the earliest and most sensitive sign of rising ICP. Ipsilateral pupillary dilatation, hemiparesis and the Cushing response are later signs of herniation.",
   "key_note": "",
   "figure": "",
-  "qid": "36-10"
+  "qid": "36-10",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -204,7 +237,11 @@
   "explanation": "Bradycardia with rising blood pressure (Cushing response) signals rising intracranial pressure and impending coning. Hypotension and tachycardia point to extracranial blood loss, not raised ICP.",
   "key_note": "",
   "figure": "",
-  "qid": "36-11"
+  "qid": "36-11",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -223,7 +260,10 @@
   "explanation": "Falling GCS, ipsilateral (left) pupillary dilatation from third nerve compression, contralateral hemiparesis and bradycardia are the classic picture of transtentorial (uncal) herniation, whatever the underlying mass lesion.",
   "key_note": "The 2024 send-up key marked B (Subdural haematoma); correct is C: the findings describe herniation, and the type of haematoma cannot be told clinically.",
   "figure": "",
-  "qid": "36-12"
+  "qid": "36-12",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -241,7 +281,11 @@
   "explanation": "The parasympathetic pupillomotor fibres run on the outside of the oculomotor nerve, so uncal herniation over the tentorial edge compresses them first and the ipsilateral pupil dilates. Raised ICP is the driver, but the direct cause of the unilateral dilatation is third nerve compression.",
   "key_note": "",
   "figure": "",
-  "qid": "36-13"
+  "qid": "36-13",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -260,7 +304,10 @@
   "explanation": "With contralateral hemiparesis, the dilated pupil reflects raised intracranial pressure causing uncal herniation and compression of the ipsilateral third nerve. A pupil dilated purely from local eye or optic nerve trauma would not come with hemiparesis.",
   "key_note": "Of these options the mechanism is raised ICP with third nerve compression; a pupil dilated from the very moment of impact without other signs may instead be from direct orbital trauma.",
   "figure": "",
-  "qid": "36-14"
+  "qid": "36-14",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -279,7 +326,11 @@
   "explanation": "A skull fracture greatly increases the risk of an intracranial haematoma, so the patient needs GCS assessment, CT and management according to severity. Nasogastric tubes are contraindicated if a base of skull fracture is possible.",
   "key_note": "",
   "figure": "",
-  "qid": "36-15"
+  "qid": "36-15",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -298,7 +349,10 @@
   "explanation": "An anterior cranial fossa fracture can tear the dura over the cribriform plate and cause CSF rhinorrhoea. 'Compound' means open to the exterior (not multiple), compound depressed fractures need debridement and elevation rather than burr holes, and steroids have no role in head injury (CRASH trial).",
   "key_note": "Not marked in the source paper; answer by reviewer, which agrees with the compiled answer book.",
   "figure": "",
-  "qid": "36-16"
+  "qid": "36-16",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -319,7 +373,11 @@
   "explanation": "Raccoon (panda) eyes and CSF rhinorrhoea indicate an anterior cranial fossa fracture, and Battle's sign (mastoid bruising) a middle fossa or petrous temporal fracture; all are signs of basal skull fracture.",
   "key_note": "",
   "figure": "",
-  "qid": "36-17"
+  "qid": "36-17",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -338,7 +396,10 @@
   "explanation": "Bilateral periorbital swelling and bruising after head injury is the panda (raccoon) sign of anterior cranial fossa fracture.",
   "key_note": "Flawed question: panda sign and raccoon sign are the same thing; the paper keys marked D (Panda sign), which is acceptable, but E would be equally correct.",
   "figure": "",
-  "qid": "36-18"
+  "qid": "36-18",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -357,7 +418,10 @@
   "explanation": "Extradural haematoma is typically a lesion of young adults, because in older people the dura is firmly stuck to the skull, and it follows a temporal bone fracture tearing the middle meningeal artery. Chronic subdural is a disease of the elderly.",
   "key_note": "The paper key (B) follows standard teaching for young adults; note that across all severe head injuries, acute subdural haematoma is actually more frequent.",
   "figure": "",
-  "qid": "36-19"
+  "qid": "36-19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -377,7 +441,10 @@
   "explanation": "The classic lucid interval (brief concussion, recovery, then deterioration as an arterial bleed expands) is the hallmark of extradural haematoma from middle meningeal artery injury. It occurs in only a minority of EDHs but is most typical of them.",
   "key_note": "",
   "figure": "",
-  "qid": "36-20"
+  "qid": "36-20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -396,7 +463,10 @@
   "explanation": "Recovery of consciousness between the initial concussion and later deterioration from an expanding haematoma is the lucid interval, classically seen in extradural haematoma. (The source says 'constricted pupil'; early third nerve irritation can briefly constrict the pupil, but dilatation follows.)",
   "key_note": "Not marked in the source paper; answer by reviewer, which agrees with the compiled answer book.",
   "figure": "",
-  "qid": "36-21"
+  "qid": "36-21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -415,7 +485,10 @@
   "explanation": "Most extradural haematomas follow a squamous temporal bone fracture tearing the middle meningeal artery at the pterion. Acute subdural haematomas come from torn bridging veins or cortical vessels.",
   "key_note": "",
   "figure": "",
-  "qid": "36-22"
+  "qid": "36-22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -428,7 +501,10 @@
   "explanation": "EDH is a hyperdense biconvex (lentiform) collection that does not cross suture lines, because the dura is tightly attached at the sutures. Acute subdural haematoma is crescentic and crosses sutures.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "36-23"
+  "qid": "36-23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -447,7 +523,10 @@
   "explanation": "Non-contrast CT is the investigation of choice in acute head injury: fast, widely available and excellent for blood and fractures. MRI is slower and less practical in an unstable patient, and skull X-ray has largely been abandoned.",
   "key_note": "",
   "figure": "",
-  "qid": "36-24"
+  "qid": "36-24",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -466,7 +545,11 @@
   "explanation": "GCS below 13 at any time, or below 15 two hours after injury, is an indication for CT head within 1 hour (NICE). A GCS 13 patient therefore needs CT, and management is planned on the result.",
   "key_note": "",
   "figure": "",
-  "qid": "36-25"
+  "qid": "36-25",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -485,7 +568,10 @@
   "explanation": "The stem asks what to check other than the head injury: in a high-energy motorcycle crash, ATLS primary survey means looking for associated life-threatening injuries such as chest trauma. Options A to D are all part of the head injury assessment itself.",
   "key_note": "Ambiguous question: the paper key marked E, while the compiled answer book gave C (pupils); E fits the wording 'other than head injury', but pupils are also checked in every head injury.",
   "figure": "",
-  "qid": "36-26"
+  "qid": "36-26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -498,7 +584,10 @@
   "explanation": "Follow ATLS ABCDE: airway with cervical spine protection first. GCS 8 or less means the patient cannot protect the airway and needs a definitive airway (endotracheal intubation), with oxygenation and blood pressure maintained to prevent secondary brain injury.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "36-27"
+  "qid": "36-27",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -517,7 +606,10 @@
   "explanation": "A definitive airway is a cuffed tube in the trachea, and orotracheal intubation with in-line cervical stabilisation is the first choice. A surgical airway is reserved for failed intubation, and guedel, nasal and LMA devices are not definitive (a nasal airway is also contraindicated with possible base of skull fracture).",
   "key_note": "",
   "figure": "",
-  "qid": "36-28"
+  "qid": "36-28",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -536,7 +628,10 @@
   "explanation": "A large EDH (over 30 mL, or with mass effect or a falling GCS) needs urgent craniotomy and evacuation. Prompt surgery gives an excellent outcome, while delay causes coning and death.",
   "key_note": "",
   "figure": "",
-  "qid": "36-29"
+  "qid": "36-29",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -555,7 +650,10 @@
   "explanation": "An acute SDH in a comatose patient (GCS 8 or less) needs emergency craniotomy and evacuation, especially if it is over 10 mm thick or causes midline shift over 5 mm. The airway is secured first. Mannitol and hyperventilation are only temporising, and ICP monitoring is added for small lesions not needing surgery.",
   "key_note": "Not marked in the source paper; answer by reviewer (assumes a significant haematoma, which is the usual intent of this question).",
   "figure": "",
-  "qid": "36-30"
+  "qid": "36-30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -574,7 +672,10 @@
   "explanation": "Blood in the subarachnoid space blocks CSF absorption at the arachnoid granulations, causing communicating hydrocephalus as a later complication. Vasospasm is an early complication (days 4-14), not long-term.",
   "key_note": "",
   "figure": "",
-  "qid": "36-31"
+  "qid": "36-31",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -592,7 +693,10 @@
   "explanation": "Eyes to pain = E2, moaning (incomprehensible sounds) = V2, purposeful movement towards the stimulus is localising = M5, giving 9/15.",
   "key_note": "Bank starred both D and E (with all options highlighted); correct is D because E2 + V2 + M5 = 9.",
   "_new": true,
-  "qid": "36-N1"
+  "qid": "36-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -610,7 +714,10 @@
   "explanation": "Once the primary survey is complete (and the airway secured, as GCS 8 or less needs intubation) a head-injured patient with a depressed GCS needs an urgent CT brain to identify a surgical lesion. Burr holes or mannitol are not given blind, and skull X-ray has no role.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N2"
+  "qid": "36-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -629,7 +736,10 @@
   "explanation": "Spontaneous eye opening = E4, confused speech = V4, localising pain = M5, total 13/15.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N3"
+  "qid": "36-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -649,7 +759,10 @@
   "explanation": "Eyes to speech = E3, confused = V4, localises pain = M5, total 12/15.",
   "key_note": "K0712 was not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "36-N4"
+  "qid": "36-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -667,7 +780,10 @@
   "explanation": "Eyes to voice = E3, coherent oriented conversation = V5, localising pain = M5, total 13/15.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N5"
+  "qid": "36-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -685,7 +801,10 @@
   "explanation": "Eyes to pain = E2, incomprehensible sounds = V2, abnormal (decorticate) flexion of the arms = M3, total 7/15.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N6"
+  "qid": "36-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -703,7 +822,10 @@
   "explanation": "A fully alert, oriented patient who walks in and obeys commands scores E4 V5 M6 = 15, the maximum. Scores of 16 or 20 do not exist on the scale.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N7"
+  "qid": "36-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -723,7 +845,10 @@
   "explanation": "A biconvex hyperdense collection limited by suture lines is an extradural haematoma, usually from the middle meningeal artery under a temporal fracture. Acute subdural haematoma is crescentic (concavo-convex).",
   "key_note": "",
   "_new": true,
-  "qid": "36-N8"
+  "qid": "36-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -741,7 +866,10 @@
   "explanation": "A convex, lens-shaped collection with an ipsilateral fixed dilated pupil (uncal herniation) indicates an acute extradural haematoma. A crescent-shaped collection would indicate an acute subdural haematoma, and diffuse axonal injury shows no mass lesion.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N9"
+  "qid": "36-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -759,7 +887,10 @@
   "explanation": "A biconvex haematoma is extradural, and an overlying skull fracture (classically temporal, tearing the middle meningeal artery) is present in about 85 to 95% of adult cases. Midline shift occurs only with larger collections.",
   "key_note": "Bank variants disagree: one starred A, the other starred and highlighted B; correct is B because a skull fracture accompanies the great majority of extradural haematomas.",
   "_new": true,
-  "qid": "36-N10"
+  "qid": "36-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -777,7 +908,10 @@
   "explanation": "The middle meningeal artery runs between the skull and the dura, so its laceration (usually by a temporal bone fracture at the pterion) produces an extradural haematoma. Subdural haematomas come from torn bridging veins.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N11"
+  "qid": "36-N11",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -795,7 +929,10 @@
   "explanation": "Subdural haematoma usually arises from rupture of the bridging (superior cerebral) veins crossing the subdural space to the dural sinuses. The middle meningeal artery is the source of extradural haematoma.",
   "key_note": "Source question was a fragment with only two relevant options (other options belonged to a chest trauma question); stem and distractors C to E rebuilt by reviewer. Bank starred A.",
   "_new": true,
-  "qid": "36-N12"
+  "qid": "36-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -813,7 +950,10 @@
   "explanation": "Chronic subdural haematoma typically affects the elderly (cerebral atrophy stretches the bridging veins) after a trivial or forgotten fall, with insidious fluctuating confusion and drowsiness and a crescentic collection on CT.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N13"
+  "qid": "36-N13",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -831,7 +971,10 @@
   "explanation": "Extradural haematoma has an excellent prognosis when evacuated promptly because the underlying brain is often relatively uninjured. Delay, not the lesion itself, causes poor outcome.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "36-N14"
+  "qid": "36-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -849,7 +992,10 @@
   "explanation": "Acute subdural haematoma is usually associated with significant underlying brain injury, so mortality remains high (often quoted 40 to 60%) even after evacuation.",
   "key_note": "Bank keyed D. As printed, option E ('biconvex shape on CT') was also false; it has been reworded to the correct crescentic shape so that D is the single answer.",
   "_new": true,
-  "qid": "36-N15"
+  "qid": "36-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -867,7 +1013,10 @@
   "explanation": "Brain Trauma Foundation criteria: evacuate an acute subdural haematoma with thickness over 10 mm or midline shift over 5 mm regardless of GCS. The 10 mm figure applies to clot thickness, not shift.",
   "key_note": "Bank marked E; correct is D because the surgical threshold is midline shift over 5 mm (10 mm is the threshold for haematoma thickness).",
   "_new": true,
-  "qid": "36-N16"
+  "qid": "36-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -886,7 +1035,10 @@
   "explanation": "The GCS assesses only eye opening, verbal response and best motor response (including flexion and extension to pain). Sensory examination and pupils are recorded separately.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N17"
+  "qid": "36-N17",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -903,7 +1055,10 @@
   "explanation": "The GCS is the sum of eye opening (1 to 4), best verbal response (1 to 5) and best motor response (1 to 6), giving 3 to 15.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "36-N18"
+  "qid": "36-N18",
+  "years": [
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -921,7 +1076,10 @@
   "explanation": "GCS grades and monitors conscious level, so it classifies head injury severity, guides management and predicts outcome in head injury and other cerebral insults such as stroke. It has no role in managing paraplegia, where consciousness is normal.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "36-N19"
+  "qid": "36-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -939,7 +1097,10 @@
   "explanation": "The GCS is the standard bedside tool for serial monitoring of conscious level. APACHE is an ICU severity score, Ranson's is for pancreatitis, Alvarado for appendicitis and King's College criteria for liver transplant in acute liver failure.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N20"
+  "qid": "36-N20",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -957,7 +1118,10 @@
   "explanation": "Headache, vomiting, papilloedema and visual blurring are classic features of raised ICP. Anosmia results from olfactory nerve injury, typically with anterior cranial fossa fractures.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N21"
+  "qid": "36-N21",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -976,7 +1140,10 @@
   "explanation": "Cushing's triad is hypertension (to maintain cerebral perfusion pressure), reflex bradycardia and irregular respiration. It is a late sign of impending herniation.",
   "key_note": "K1645 was not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "36-N22"
+  "qid": "36-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -994,7 +1161,10 @@
   "explanation": "Hypoxia and hypotension are the two most important causes of secondary brain injury and each markedly worsens outcome, so management focuses on oxygenation and perfusion.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N23"
+  "qid": "36-N23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1012,7 +1182,10 @@
   "explanation": "Mannitol is an osmotic diuretic causing a brisk diuresis, so a urinary catheter is placed to allow fluid balance monitoring and avoid bladder distension.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N24"
+  "qid": "36-N24",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1030,7 +1203,10 @@
   "explanation": "Isotonic fluid (0.9% saline) is used in head injury. Hypotonic or dextrose-containing fluids lower serum osmolality, worsen cerebral oedema and can cause hyponatraemia and hyperglycaemia.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N25"
+  "qid": "36-N25",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -1048,7 +1224,10 @@
   "explanation": "NICE indications for CT within 1 hour include GCS under 13 on assessment (or under 15 at 2 hours), suspected open, depressed or basal skull fracture, post-traumatic seizure, focal deficit and more than one episode of vomiting. Age 65 or over is a factor for CT within 8 hours, not 40.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N26"
+  "qid": "36-N26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1066,7 +1245,10 @@
   "explanation": "Middle cranial fossa (petrous temporal) fractures cause CSF otorrhoea, haemotympanum and Battle's sign. CSF rhinorrhoea and panda eyes indicate an anterior cranial fossa fracture.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "36-N27"
+  "qid": "36-N27",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1084,7 +1266,10 @@
   "explanation": "A pregnant trauma patient must not be denied a needed CT: the best treatment for the fetus is resuscitation of the mother. Head CT gives negligible fetal dose, further reduced by abdominal shielding.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N28"
+  "qid": "36-N28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1102,7 +1287,10 @@
   "explanation": "Hyperdensity of acute haematoma is due to the protein (globin) component of haemoglobin, concentrated as the clot retracts. It becomes isodense then hypodense over 1 to 3 weeks as the protein breaks down.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N29"
+  "qid": "36-N29",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1120,7 +1308,10 @@
   "explanation": "Compression of the oculomotor nerve by the herniating uncus of the temporal lobe paralyses its parasympathetic fibres, giving a fixed dilated pupil, usually on the same side as the haematoma; the eye deviates down and out.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "36-N30"
+  "qid": "36-N30",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1137,7 +1328,10 @@
   "explanation": "The vestibulo-ocular (cold caloric) reflex tests brainstem function: any eye movement shows an intact brainstem, so its absence is required for brainstem death.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N31"
+  "qid": "36-N31",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1155,7 +1349,10 @@
   "explanation": "When the moving head is suddenly stopped, the brain strikes the skull opposite the site of impact, producing a contre-coup contusion (classically frontal and temporal poles after an occipital blow).",
   "key_note": "",
   "_new": true,
-  "qid": "36-N32"
+  "qid": "36-N32",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1173,6 +1370,9 @@
   "explanation": "By the Monro-Kellie doctrine, a space-occupying lesion such as a tumour raises ICP once compensation is exhausted. Head injury, hydrocephalus and meningitis also raise ICP, while lumbar puncture lowers CSF pressure.",
   "key_note": "",
   "_new": true,
-  "qid": "36-N33"
+  "qid": "36-N33",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

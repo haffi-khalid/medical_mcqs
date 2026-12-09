@@ -16,7 +16,10 @@
   "explanation": "Primary hyperparathyroidism is the commonest cause of hypercalcaemia in outpatients, and malignancy the commonest in inpatients. Hypoparathyroidism causes hypocalcaemia.",
   "key_note": "",
   "figure": "",
-  "qid": "28-1"
+  "qid": "28-1",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -36,7 +39,10 @@
   "explanation": "High calcium with high PTH is primary hyperparathyroidism, about 85% due to a single adenoma. Carcinoma is rare (under 1%) and suggested by very high calcium and a palpable, invasive mass.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "28-2"
+  "qid": "28-2",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -55,7 +61,10 @@
   "explanation": "MEN 1 (Wermer, menin gene) comprises the 3 Ps: parathyroid hyperplasia, pancreatic neuroendocrine tumours (gastrinoma, insulinoma) and pituitary adenoma. MEN 2A has medullary carcinoma, phaeochromocytoma and hyperparathyroidism, but no pancreatic tumours.",
   "key_note": "",
   "figure": "",
-  "qid": "28-3"
+  "qid": "28-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -74,7 +83,10 @@
   "explanation": "Only local invasion or metastasis reliably defines parathyroid carcinoma; very high calcium and PTH raise suspicion but also occur with adenomas. Unlike adenoma, carcinoma has no female predominance.",
   "key_note": "",
   "figure": "",
-  "qid": "28-4"
+  "qid": "28-4",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -95,7 +107,10 @@
   "explanation": "Tc-99m sestamibi is retained by mitochondria-rich adenoma cells and is the standard localising study, usually combined with ultrasound to allow focused (minimally invasive) parathyroidectomy. Localisation is not needed to make the diagnosis, which is biochemical.",
   "key_note": "Merged two versions (one direct, one with clinical vignette and 'operative exploration' option instead of PET); all keys agreed on sestamibi.",
   "figure": "",
-  "qid": "28-5"
+  "qid": "28-5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -114,7 +129,10 @@
   "explanation": "Vitamin D increases intestinal calcium absorption and worsens hypercalcaemia, so it is not given (except cautious repletion of documented deficiency). Saline rehydration, localisation scanning and parathyroidectomy are standard, and steroids are listed among measures for hypercalcaemic crisis.",
   "key_note": "Both papers marked E; the compiled key gave B (steroids). E is the intended answer.",
   "figure": "",
-  "qid": "28-6"
+  "qid": "28-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -133,7 +151,10 @@
   "explanation": "Trousseau's sign is carpal (carpopedal) spasm provoked by inflating a BP cuff above systolic pressure for up to 3 minutes in hypocalcaemia. Tapping the facial nerve is Chvostek's sign.",
   "key_note": "",
   "figure": "",
-  "qid": "28-7"
+  "qid": "28-7",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -152,7 +173,10 @@
   "explanation": "A soft neck and empty drain make haematoma unlikely; after a four-gland exploration, irritability with stridor is hypocalcaemic laryngospasm and needs IV calcium gluconate. If stridor persists despite normal calcium, bilateral recurrent laryngeal nerve injury is assessed by laryngoscopy.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "28-8"
+  "qid": "28-8",
+  "years": [
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -170,7 +194,10 @@
   "explanation": "The superior parathyroid lies on the posterior aspect of the thyroid lobe just above the inferior thyroid artery, near where it crosses the recurrent laryngeal nerve. The inferior thyroid artery also supplies both parathyroids, so tracing its branches leads to the glands.",
   "key_note": "",
   "_new": true,
-  "qid": "28-N1"
+  "qid": "28-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -188,7 +215,10 @@
   "explanation": "Both superior and inferior parathyroids are supplied mainly by branches of the inferior thyroid artery, so these branches should be ligated close to the thyroid capsule to preserve parathyroid viability.",
   "key_note": "",
   "_new": true,
-  "qid": "28-N2"
+  "qid": "28-N2",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -206,7 +236,10 @@
   "explanation": "Cinacalcet is a calcimimetic that sensitises the calcium-sensing receptor on parathyroid cells, suppressing PTH secretion; the fall in calcium is a secondary effect. In secondary hyperparathyroidism calcium is often normal or low, so the target is PTH.",
   "key_note": "Bank marked A; correct is C because cinacalcet acts on the calcium-sensing receptor to suppress PTH secretion, and lowering calcium is only a consequence.",
   "_new": true,
-  "qid": "28-N3"
+  "qid": "28-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -224,7 +257,10 @@
   "explanation": "Hypercalcaemia stimulates gastrin and acid secretion, so peptic ulcer ('groans') is a recognised feature of hyperparathyroidism, along with stones, bones and psychic moans; MEN 1 links it further with gastrinoma.",
   "key_note": "",
   "_new": true,
-  "qid": "28-N4"
+  "qid": "28-N4",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -242,7 +278,10 @@
   "explanation": "Long-standing secondary hyperparathyroidism of renal failure can become autonomous, so after transplantation PTH and calcium stay high: tertiary hyperparathyroidism. Secondary hyperparathyroidism has low or normal calcium.",
   "key_note": "",
   "_new": true,
-  "qid": "28-N5"
+  "qid": "28-N5",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -259,7 +298,10 @@
   "explanation": "Symptomatic primary hyperparathyroidism, including nephrolithiasis, is an indication for parathyroidectomy. Asymptomatic patients only qualify if they meet criteria such as age under 50, marked hypercalcaemia or osteoporosis (T-score below -2.5).",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "28-N6"
+  "qid": "28-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -276,7 +318,10 @@
   "explanation": "Hypercalciuria makes renal stones and nephrocalcinosis one of the commonest presenting features of primary hyperparathyroidism ('stones, bones, groans and moans').",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "28-N7"
+  "qid": "28-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -294,7 +339,10 @@
   "explanation": "Neonatal tetany follows undiagnosed maternal HYPERparathyroidism: maternal hypercalcaemia suppresses the fetal parathyroids. Transient hypocalcaemia after total thyroidectomy is common, typically on day 2-3, and it also follows parathyroid surgery.",
   "key_note": "Bank keyed A; correct is D because neonatal tetany follows maternal hyperparathyroidism, not hypoparathyroidism, while transient hypocalcaemia after total thyroidectomy is in fact common.",
   "_new": true,
-  "qid": "28-N8"
+  "qid": "28-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -311,7 +359,10 @@
   "explanation": "The superior parathyroid (from the 4th pouch) has a short descent and a fairly constant position on the posterior surface of the thyroid lobe near the cricothyroid junction, above the inferior thyroid artery. The inferior gland (3rd pouch) is the variable one, and both are supplied mainly by the inferior thyroid artery.",
   "key_note": "",
   "_new": true,
-  "qid": "28-N9"
+  "qid": "28-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -329,6 +380,9 @@
   "explanation": "PTH is an 84-amino acid polypeptide. It raises serum calcium by bone resorption, renal calcium reabsorption and 1-alpha hydroxylation of vitamin D, and causes phosphaturia.",
   "key_note": "",
   "_new": true,
-  "qid": "28-N10"
+  "qid": "28-N10",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

@@ -16,7 +16,10 @@
   "explanation": "A gastrinoma causes Zollinger-Ellison syndrome: hypergastrinaemia with high acid output, multiple or atypical ulcers and diarrhoea from acid inactivating pancreatic enzymes. Atrophic gastritis also raises gastrin but with low acid (high pH).",
   "key_note": "",
   "figure": "",
-  "qid": "31-1"
+  "qid": "31-1",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "In gastrinoma, IV secretin paradoxically raises gastrin (rise over 200 pg/mL), distinguishing it from other causes of hypergastrinaemia such as PPI use or atrophic gastritis. Localisation then uses somatostatin receptor imaging (Ga-68 DOTATATE PET) and EUS.",
   "key_note": "",
   "figure": "",
-  "qid": "31-2"
+  "qid": "31-2",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,10 @@
   "explanation": "VIPoma (Verner-Morrison syndrome) causes WDHA: watery diarrhoea (secretory, persisting on fasting), hypokalaemia and achlorhydria. Gastrinoma diarrhoea comes with peptic ulceration and high acid.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
   "figure": "",
-  "qid": "31-3"
+  "qid": "31-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -73,7 +82,10 @@
   "explanation": "Insulinomas are usually benign and solitary, and surgical removal is curative: enucleation if away from the main duct, otherwise a (often spleen-preserving, laparoscopic) distal pancreatectomy for a tail lesion. Diazoxide is only for unresectable disease or awaiting surgery.",
   "key_note": "",
   "figure": "",
-  "qid": "31-4"
+  "qid": "31-4",
+  "years": [
+   "2025"
+  ]
  },
  {
   "ncids": [
@@ -91,7 +103,10 @@
   "explanation": "MEN 1 (menin gene) comprises the 3 Ps: parathyroid hyperplasia, pancreatic islet tumours and pituitary adenomas. Phaeochromocytoma belongs to MEN 2A and 2B.",
   "key_note": "",
   "_new": true,
-  "qid": "31-N1"
+  "qid": "31-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -109,7 +124,10 @@
   "explanation": "Whipple's triad is hypoglycaemic symptoms provoked by fasting or exertion, a documented low plasma glucose (below about 2.8 mmol/L) at the time, and relief of symptoms when glucose is given.",
   "key_note": "",
   "_new": true,
-  "qid": "31-N2"
+  "qid": "31-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -127,7 +145,10 @@
   "explanation": "Zollinger-Ellison syndrome is caused by a gastrin-secreting tumour (gastrinoma), producing massive acid hypersecretion, multiple or atypical peptic ulcers and diarrhoea.",
   "key_note": "",
   "_new": true,
-  "qid": "31-N3"
+  "qid": "31-N3",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -145,6 +166,9 @@
   "explanation": "About 90% of gastrinomas lie in the gastrinoma (Passaro's) triangle bounded by the cystic duct/CBD junction, the junction of the 2nd and 3rd parts of the duodenum, and the neck/body junction of the pancreas, most often in the duodenal wall.",
   "key_note": "",
   "_new": true,
-  "qid": "31-N4"
+  "qid": "31-N4",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

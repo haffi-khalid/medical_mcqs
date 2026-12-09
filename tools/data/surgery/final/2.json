@@ -16,7 +16,10 @@
   "explanation": "Paediatric clavicle fractures heal rapidly and remodel, so treatment is a broad arm sling (polysling) with analgesia for 2-3 weeks. Operative fixation is almost never needed in children.",
   "key_note": "The compiled key gave A (arm rest and analgesia); the paper key B is the standard answer, since a sling is the treatment and 'arm rest' alone does not immobilise the fracture.",
   "figure": "",
-  "qid": "2-1"
+  "qid": "2-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -34,7 +37,10 @@
   "explanation": "Anterior (subcoracoid) dislocation accounts for about 95% of shoulder dislocations. Posterior dislocation is rare and classically follows epileptic fits or electric shock.",
   "key_note": "One paper key marked D (Lateral); correct is B: anterior dislocation is by far the commonest.",
   "figure": "",
-  "qid": "2-2"
+  "qid": "2-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,10 @@
   "explanation": "Forced abduction, extension and external rotation levers the humeral head out anteriorly; anterior dislocation is about 95% of shoulder dislocations. The patient supports the injured arm with the other hand and the shoulder loses its rounded contour (squared, prominent acromion); check axillary nerve sensation over the regimental badge area.",
   "key_note": "",
   "figure": "",
-  "qid": "2-3"
+  "qid": "2-3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -74,7 +83,10 @@
   "explanation": "The radial nerve lies in the spiral groove of the mid-shaft humerus and is the nerve most often injured in humeral shaft fractures, causing wrist drop with sensory loss over the dorsal first web space. Most are neurapraxias that recover spontaneously.",
   "key_note": "A variant (mid-shaft fracture with wrist drop; its stem placed the sensory loss over the medial 2 fingers on the dorsum, which is ulnar territory) has the same answer, radial nerve.",
   "figure": "",
-  "qid": "2-4"
+  "qid": "2-4",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -93,7 +105,10 @@
   "explanation": "The nerve in the radial (spiral) groove is the radial nerve; its injury paralyses the wrist and finger extensors, producing wrist drop. Ape hand is median and claw hand is ulnar nerve palsy.",
   "key_note": "",
   "figure": "",
-  "qid": "2-5"
+  "qid": "2-5",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -113,7 +128,10 @@
   "explanation": "Supracondylar fracture of the humerus is the commonest elbow fracture in children and typically follows a fall on the outstretched hand with the elbow extended. Lateral condyle fracture is the second commonest.",
   "key_note": "A variant (1-year-old after a fall from bed, not moving the elbow) had no paper key; same answer.",
   "figure": "",
-  "qid": "2-6"
+  "qid": "2-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -132,7 +150,11 @@
   "explanation": "The displaced proximal fragment can injure the brachial artery and the median (anterior interosseous) nerve, so neurovascular compromise is the immediate threat; untreated arterial injury leads on to Volkmann ischaemia. Malunion (cubitus varus) is a late complication.",
   "key_note": "Option letters differ between papers (5-option and 4-option versions), but all keys marked Neurovascular compromise.",
   "figure": "",
-  "qid": "2-7"
+  "qid": "2-7",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -150,7 +172,10 @@
   "explanation": "Brachial artery injury or massive swelling after a displaced supracondylar fracture can cause forearm compartment syndrome; if missed, necrotic flexor muscles fibrose into Volkmann's ischaemic contracture, a devastating permanent deformity.",
   "key_note": "",
   "figure": "",
-  "qid": "2-8"
+  "qid": "2-8",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -169,7 +194,10 @@
   "explanation": "In the common extension-type supracondylar fracture the proximal fragment is driven anteriorly onto the brachial artery and median nerve (especially its anterior interosseous branch).",
   "key_note": "",
   "figure": "",
-  "qid": "2-9"
+  "qid": "2-9",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -188,7 +216,11 @@
   "explanation": "The median nerve, particularly its anterior interosseous branch, is the nerve most commonly injured in extension-type supracondylar fractures (posterolateral displacement). The radial nerve is at risk with posteromedial displacement and the ulnar nerve with flexion-type injuries or medial pinning.",
   "key_note": "",
   "figure": "",
-  "qid": "2-10"
+  "qid": "2-10",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -207,7 +239,11 @@
   "explanation": "Loss of sensation on the medial (little finger) side of the hand is ulnar nerve territory; the ulnar nerve lies behind the medial epicondyle and can be injured in distal humeral fractures. Strictly the ulnar nerve supplies the medial one and a half fingers (the stem's 'two and a half' is loose wording), while the median nerve supplies the lateral three and a half.",
   "key_note": "One paper key marked A (Median nerve); correct is D: medial finger sensory loss localises to the ulnar nerve.",
   "figure": "",
-  "qid": "2-11"
+  "qid": "2-11",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -226,7 +262,10 @@
   "explanation": "This is Volkmann's ischaemic contracture: untreated forearm compartment syndrome causes necrosis and fibrosis of the forearm flexors, which shorten and hold the wrist and fingers flexed with a wasted forearm. A tight cast can contribute, but the underlying lesion is compartment syndrome.",
   "key_note": "",
   "figure": "",
-  "qid": "2-12"
+  "qid": "2-12",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -245,7 +284,10 @@
   "explanation": "A malunited elbow with a mechanical bony block and heterotopic ossification needs surgical release: excision of the obstructing radial head and the ectopic bone, with intra-operative mobilisation. Manipulation under anaesthesia is contraindicated as it worsens myositis ossificans, and arthrodesis of the elbow is poorly tolerated.",
   "key_note": "",
   "figure": "",
-  "qid": "2-13"
+  "qid": "2-13",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -264,7 +306,10 @@
   "explanation": "Galeazzi: fracture of the distal third of the radius with dislocation of the distal radio-ulnar joint. Monteggia is the reverse: proximal ulna fracture with radial head dislocation (option C).",
   "key_note": "",
   "figure": "",
-  "qid": "2-14"
+  "qid": "2-14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -284,7 +329,10 @@
   "explanation": "Most forearm shaft fractures in children, including angulated greenstick fractures, are treated closed: reduce if angulated (completing the fracture if needed to stop recurrence) and hold in an above-elbow cast to control rotation. Children remodel well, so plating or nailing is reserved for irreducible or unstable fractures.",
   "key_note": "A variant (6-year-old, mid-shaft radius fracture) keyed 'Immobilisation with POP'; same answer.",
   "figure": "",
-  "qid": "2-15"
+  "qid": "2-15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -303,7 +351,11 @@
   "explanation": "Colles' fracture is an extra-articular fracture of the distal radius within 2.5 cm of the wrist with dorsal displacement and dorsal angulation, radial deviation and shortening, giving the dinner-fork deformity. Smith's fracture is the reverse with volar displacement; Barton's is intra-articular.",
   "key_note": "",
   "figure": "",
-  "qid": "2-16"
+  "qid": "2-16",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -322,7 +374,10 @@
   "explanation": "The median nerve runs through the carpal tunnel directly in front of the distal radius, so it is the structure compressed by distal radial fractures, especially volarly displaced ones, causing acute carpal tunnel syndrome.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees).",
   "figure": "",
-  "qid": "2-17"
+  "qid": "2-17",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -341,7 +396,10 @@
   "explanation": "Common complications of Colles' fracture are malunion, stiffness of the wrist, fingers and shoulder, median nerve compression, complex regional pain syndrome and rupture of extensor pollicis longus. Radial nerve palsy and avascular necrosis are not features.",
   "key_note": "One copy also had A (radial nerve palsy) circled in pen; the paper key B is correct.",
   "figure": "",
-  "qid": "2-18"
+  "qid": "2-18",
+  "years": [
+   "2017"
+  ]
  },
  {
   "cids": [
@@ -360,7 +418,10 @@
   "explanation": "Burning pain out of proportion, swelling, shiny red skin and stiffness after a distal radial fracture is complex regional pain syndrome type 1 (Sudeck's atrophy, reflex sympathetic dystrophy). Treat with early mobilisation, physiotherapy and analgesia.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees).",
   "figure": "",
-  "qid": "2-19"
+  "qid": "2-19",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -380,7 +441,10 @@
   "explanation": "An undisplaced (hairline) distal radial fracture is stable and needs only a below-elbow (short arm) cast for about 4-6 weeks. Above-elbow casts and fixation are for displaced or unstable fractures; 'wrist cast' is a looser term for the same thing, and the paper key is D.",
   "key_note": "One copy had A (above-elbow back slab) circled in pen; correct is D. A variant (14-year-old, radial styloid hairline fracture) has the same answer.",
   "figure": "",
-  "qid": "2-20"
+  "qid": "2-20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -398,7 +462,10 @@
   "explanation": "The standard initial imaging for a suspected wrist fracture is two orthogonal views (AP/PA and lateral) of the wrist, since a single view can miss displacement. Dedicated scaphoid views (including obliques) are added when there is anatomical snuffbox tenderness.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N1"
+  "qid": "2-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -415,7 +482,10 @@
   "explanation": "A pulseless supracondylar fracture needs urgent closed reduction and percutaneous K-wire fixation, which restores the pulse in most cases by relieving kinking of the brachial artery. Open exploration of the artery is reserved for a hand that remains ischaemic after reduction; a cast alone or repeated manipulation is unsafe.",
   "key_note": "Bank marked C (ORIF); correct is D because urgent closed reduction and percutaneous pinning is the first step, with open exploration only if the hand stays ischaemic after reduction.",
   "_new": true,
-  "qid": "2-N2"
+  "qid": "2-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -433,7 +503,10 @@
   "explanation": "In an extension-type supracondylar fracture the proximal fragment is displaced anteriorly and can kink, contuse or tear the brachial artery, which lies directly in front of the distal humerus.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N3"
+  "qid": "2-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -451,7 +524,10 @@
   "explanation": "Anterior dislocation can injure the axillary nerve (the commonest nerve injury), the axillary artery in the elderly, cause greater tuberosity or neck fractures and lead to recurrent dislocation. The radial nerve is not typically injured; it is at risk with humeral shaft fractures.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N4"
+  "qid": "2-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -469,7 +545,10 @@
   "explanation": "Biplanar plain radiographs (AP and lateral) confirm a Colles fracture and show displacement, angulation and shortening, which guide management. CT is reserved for complex intra-articular fractures when planning fixation.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N5"
+  "qid": "2-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -487,7 +566,10 @@
   "explanation": "Most clavicle fractures (especially middle third) are treated conservatively in a broad arm sling and unite well. A figure of eight bandage gives no better results and causes discomfort; operative fixation is reserved for open, severely displaced or shortened fractures, or those threatening skin or neurovascular structures.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "2-N6"
+  "qid": "2-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -505,7 +587,10 @@
   "explanation": "A fall on the outstretched hand in a child of 5 to 8 years classically produces an extension-type supracondylar fracture of the humerus. A Colles' fracture is a distal radial fracture of older, osteoporotic adults; in children distal radial injuries are greenstick or physeal fractures.",
   "key_note": "Bank marked B (Colles' fracture); correct is E because Colles' fracture is an adult osteoporotic fracture, while the classic FOOSH injury at this age is a supracondylar fracture of the humerus.",
   "_new": true,
-  "qid": "2-N7"
+  "qid": "2-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -523,7 +608,10 @@
   "explanation": "A lateral condyle fracture is an intra-articular physeal (Salter-Harris IV) injury pulled by the forearm extensors; if displaced it needs open reduction and internal fixation (K-wires or screw) to prevent nonunion, cubitus valgus and tardy ulnar nerve palsy.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N8"
+  "qid": "2-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -541,7 +629,10 @@
   "explanation": "Deformity of the arm with wrist drop indicates radial nerve injury, which classically complicates a humeral shaft fracture because the nerve runs in the spiral groove. Elbow dislocation more often injures the ulnar or median nerve.",
   "key_note": "Bank marked C (elbow dislocation); correct is A because arm deformity with wrist drop indicates a humeral shaft fracture injuring the radial nerve in the spiral groove.",
   "_new": true,
-  "qid": "2-N9"
+  "qid": "2-N9",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -559,7 +650,10 @@
   "explanation": "A displaced olecranon fracture is an intra-articular fracture with the triceps pulling the fragment apart, so it needs open reduction and internal fixation (usually tension band wiring). Casting in flexion distracts the fragment further; only undisplaced fractures are treated in a cast.",
   "key_note": "Bank marked E (cast in flexion); correct is C because a displaced olecranon fracture is distracted by triceps and needs ORIF, typically tension band wiring.",
   "_new": true,
-  "qid": "2-N10"
+  "qid": "2-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -577,7 +671,10 @@
   "explanation": "Pain on passive finger extension suggests impending forearm compartment syndrome; the first step is to remove all constricting dressings and splints and reduce elbow flexion. If symptoms do not settle promptly, urgent fasciotomy follows; compartment syndrome is a clinical diagnosis and waiting for pressure measurement should not delay treatment.",
   "key_note": "Bank marked B (measure compartment pressure); correct is A because the immediate step is to release all constricting splints and reduce elbow flexion, followed by fasciotomy if there is no prompt improvement.",
   "_new": true,
-  "qid": "2-N11"
+  "qid": "2-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -594,7 +691,10 @@
   "explanation": "A comminuted (Mason type III) radial head fracture that cannot be reconstructed is treated by excision of the radial head (or radial head replacement if the elbow is unstable), followed by early mobilisation. ORIF is suited to fractures with two or three large fragments.",
   "key_note": "Bank marked C (ORIF); correct is A because a comminuted Mason III radial head fracture is usually not reconstructable and is treated by excision or replacement.",
   "_new": true,
-  "qid": "2-N12"
+  "qid": "2-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -611,7 +711,10 @@
   "explanation": "Monteggia: fracture of the proximal third of the ulna with dislocation of the radial head. Its counterpart, the Galeazzi fracture, is a distal third radial fracture with dislocation of the distal radioulnar joint.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N13"
+  "qid": "2-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -628,7 +731,10 @@
   "explanation": "Supracondylar fracture is the commonest elbow fracture in children. Undisplaced fractures are treated in an above elbow cast, displaced ones by closed reduction and K-wires, and Volkmann's ischaemic contracture from forearm compartment syndrome is a dreaded complication.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N14"
+  "qid": "2-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -645,7 +751,10 @@
   "explanation": "Most proximal humerus fractures in older patients are minimally displaced and are treated with a collar and cuff or broad arm sling followed by early pendulum exercises. ORIF or arthroplasty is reserved for significantly displaced 3 and 4 part fractures or fracture dislocations.",
   "key_note": "Bank marked D (ORIF); correct is C because most proximal humerus fractures in the elderly are minimally displaced and are treated non-operatively in a sling, with ORIF reserved for significantly displaced fractures.",
   "_new": true,
-  "qid": "2-N15"
+  "qid": "2-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -664,7 +773,10 @@
   "explanation": "The Holstein-Lewis fracture, a spiral fracture of the distal third of the humeral shaft, classically traps or injures the radial nerve where it pierces the lateral intermuscular septum. Surgical neck fractures endanger the axillary nerve.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N16"
+  "qid": "2-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -682,7 +794,10 @@
   "explanation": "Scaphoid waist fractures are often invisible on initial films; with anatomical snuffbox tenderness the wrist is immobilised and repeat scaphoid views at 10 to 14 days or an MRI are obtained, because missed fractures risk nonunion and avascular necrosis.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N17"
+  "qid": "2-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -700,7 +815,10 @@
   "explanation": "Persistent mobility with no callus at all at 4 months indicates an atrophic nonunion, a biologically inactive failure of healing. Hypertrophic nonunion shows abundant callus (elephant foot) due to excess movement, and delayed union shows slow but progressing healing.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N18"
+  "qid": "2-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -718,7 +836,10 @@
   "explanation": "Colles' fracture can compress the median nerve and cause carpal tunnel syndrome. It is an extra-articular distal radial fracture with dorsal displacement (palmar displacement is Smith's), and most are treated by closed reduction and plaster.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N19"
+  "qid": "2-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -735,7 +856,10 @@
   "explanation": "Clavicle fractures usually unite (nonunion is uncommon), the resulting malunion and bump rarely affect function, and closed reduction cannot be held with slings or bandages, which is why most are treated in a simple sling without attempted reduction.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N20"
+  "qid": "2-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -753,7 +877,10 @@
   "explanation": "The scaphoid accounts for most carpal fractures, typically from a fall on the outstretched hand in young adults; the lunate is the most commonly dislocated carpal bone.",
   "key_note": "",
   "_new": true,
-  "qid": "2-N21"
+  "qid": "2-N21",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -771,7 +898,10 @@
   "explanation": "Most humeral shaft fractures, especially undisplaced ones, are treated non-operatively with a U-slab and sling followed by a functional (Sarmiento) brace; gravity aids alignment and union rates are high. Plating or nailing is reserved for open, pathological, failed conservative or polytrauma cases.",
   "key_note": "Bank marked B (intramedullary nail); correct is D because undisplaced humeral shaft fractures heal well with a U-slab and functional bracing.",
   "_new": true,
-  "qid": "2-N22"
+  "qid": "2-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -789,6 +919,9 @@
   "explanation": "Elbow dislocations are almost always posterior, and the great majority of these are posterolateral, typically after a fall on the outstretched hand. Anterior dislocation is rare.",
   "key_note": "Source bank (bold) marked B (posterior); correct is C because posterolateral is the most common pattern of the posterior dislocations, so it is the more precise answer when both are offered.",
   "_new": true,
-  "qid": "2-N23"
+  "qid": "2-N23",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

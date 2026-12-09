@@ -16,7 +16,10 @@
   "explanation": "Elective hernia repair does not enter the respiratory, alimentary or genitourinary tract and involves no inflammation, so it is a clean wound.",
   "key_note": "Not marked in the source paper; one compiled key gave D (Dirty), which is wrong; correct is A.",
   "figure": "",
-  "qid": "G7-1"
+  "qid": "G7-1",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -35,7 +38,10 @@
   "explanation": "Uncomplicated cholecystectomy enters the biliary tract under controlled conditions without spillage, which defines clean-contaminated surgery.",
   "key_note": "A compiled key gave B (Clean); correct is A, as the paper marked, since the biliary tract is opened.",
   "figure": "",
-  "qid": "G7-2"
+  "qid": "G7-2",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -54,7 +60,10 @@
   "explanation": "Operations encountering acute non-purulent inflammation are classed as contaminated (CDC class III); an elective or non-inflamed appendicectomy would be clean-contaminated, and perforation with pus makes it dirty.",
   "key_note": "Clean-contaminated (B) is often taught for appendicectomy; the paper key D is accepted because acute inflammation was present.",
   "figure": "",
-  "qid": "G7-3"
+  "qid": "G7-3",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -72,7 +81,10 @@
   "explanation": "Fresh traumatic wounds are classed as contaminated; they become dirty when old (generally over 4-6 hours) with retained devitalised tissue, or when established infection or visceral perforation is present.",
   "key_note": "Not marked in the source paper; compiled key C agrees.",
   "figure": "",
-  "qid": "G7-4"
+  "qid": "G7-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -92,7 +104,10 @@
   "explanation": "Hernioplasty is a clean operation, with an expected wound infection rate of about 1-2%.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-5"
+  "qid": "G7-5",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -111,7 +126,11 @@
   "explanation": "Diabetes, especially with poor glycaemic control, impairs neutrophil function and microcirculation and is a major patient risk factor for surgical site infection.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-6"
+  "qid": "G7-6",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -130,7 +149,10 @@
   "explanation": "Good skin preparation with alcoholic chlorhexidine or povidone-iodine is a core standard measure. Routine broad-spectrum prophylaxis, long hospital stay, shaving the night before and daily dressings do not prevent, and some increase, infection.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-7"
+  "qid": "G7-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -149,7 +171,10 @@
   "explanation": "Maintaining intraoperative normothermia reduces SSI, as hypothermia causes vasoconstriction and impaired immunity. Hyperglycaemia, steroids, hypotension and avoiding chlorhexidine all increase infection risk.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-8"
+  "qid": "G7-8",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -168,7 +193,10 @@
   "explanation": "More people and more movement in theatre increase airborne bacterial counts and infection risk. Asepsis, short preoperative stay, clipping hair just before surgery and clean gowns all reduce SSI.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-9"
+  "qid": "G7-9",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -187,7 +215,10 @@
   "explanation": "Standard surgical skin preparation uses chlorhexidine or povidone-iodine, usually in an alcohol base.",
   "key_note": "The question is flawed: ethyl alcohol is itself a valid skin antiseptic and the base of some chlorhexidine preparations; the paper key A is retained, though methylated spirit (E) is arguably the less accepted agent.",
   "figure": "",
-  "qid": "G7-10"
+  "qid": "G7-10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -207,7 +238,10 @@
   "explanation": "Prophylaxis is given IV at induction of anaesthesia (within 60 minutes before incision) so tissue concentrations are adequate at the time of incision.",
   "key_note": "Not marked in the source paper; compiled key B agrees.",
   "figure": "",
-  "qid": "G7-11"
+  "qid": "G7-11",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -226,7 +260,10 @@
   "explanation": "Thyroidectomy is a clean operation; prophylaxis, if given, should not extend beyond 24 hours, and no antibiotics are needed at discharge.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-12"
+  "qid": "G7-12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -245,7 +282,10 @@
   "explanation": "Lower limb amputation for vascular disease carries a risk of mixed and clostridial infection; co-amoxiclav (or benzylpenicillin plus a gram-negative and anaerobic agent) is recommended prophylaxis.",
   "key_note": "Not marked in the source paper; compiled key D agrees.",
   "figure": "",
-  "qid": "G7-13"
+  "qid": "G7-13",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -264,7 +304,10 @@
   "explanation": "Prolonged metronidazole therapy causes a dose-related sensory peripheral neuropathy. Vancomycin causes nephrotoxicity, ototoxicity and red man syndrome; gentamicin is oto- and nephrotoxic.",
   "key_note": "A compiled key gave E (Vancomycin); correct is B, as the paper marked.",
   "figure": "",
-  "qid": "G7-14"
+  "qid": "G7-14",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -283,7 +326,10 @@
   "explanation": "Pain, swelling and discharge from the wound with fever 3-5 days after appendicectomy is a surgical site infection. Haematoma and seroma are not associated with pyrexia and purulent discharge.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-15"
+  "qid": "G7-15",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -303,7 +349,10 @@
   "explanation": "A primarily closed wound after perforated appendicitis that becomes red, swollen and tender has an infected collection: open the wound and drain it. Antibiotics and heat do not treat pus, and image-guided aspiration is for deep collections.",
   "key_note": "A pen mark in one copy circled E; the printed key D is correct.",
   "figure": "",
-  "qid": "G7-16"
+  "qid": "G7-16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -322,7 +371,10 @@
   "explanation": "In the Southampton wound grading system, grade III is clear or haemoserous discharge and grade IV is pus: IVa at one point only (2 cm or less) and IVb along the wound (more than 2 cm). Pus along 11.5 cm is therefore grade IVb.",
   "key_note": "The paper marked A (Grade IIIb); correct is C, because purulent discharge is grade IV and its length makes it IVb.",
   "figure": "",
-  "qid": "G7-17"
+  "qid": "G7-17",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -341,7 +393,10 @@
   "explanation": "He meets SIRS criteria (temperature over 38 C, heart rate over 90, WBC over 12,000) without evidence of organ failure. A superficial SSI is unlikely as early as day 2, and there is no organ dysfunction to suggest MODS or ARDS.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-18"
+  "qid": "G7-18",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -360,7 +415,10 @@
   "explanation": "SIRS criteria are temperature over 38 or under 36 C, heart rate over 90 (tachycardia), respiratory rate over 20 or PaCO2 under 4.3 kPa, and WBC over 12,000 or under 4,000 (leucocytosis or leucopenia). Bradycardia is not a criterion.",
   "key_note": "The question is flawed: bacteraemia (A) is also not a SIRS criterion; B is the paper key and the intended answer.",
   "figure": "",
-  "qid": "G7-19"
+  "qid": "G7-19",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -378,7 +436,10 @@
   "explanation": "A hot, tender, fluctuant swelling is an abscess, and Staphylococcus aureus is the commonest cause of skin and soft tissue abscesses. Strep pyogenes typically causes spreading cellulitis rather than localised pus.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-20"
+  "qid": "G7-20",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -398,7 +459,10 @@
   "explanation": "An established abscess needs incision and drainage; antibiotic cover is added for a large abscess with surrounding cellulitis or systemic upset. Antibiotics alone will not resolve a pus collection.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-21"
+  "qid": "G7-21",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -416,7 +480,10 @@
   "explanation": "After drainage the abscess cavity is packed and left open to heal from the base by secondary intention; primary closure traps residual infection and leads to recurrence.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-22"
+  "qid": "G7-22",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -434,7 +501,10 @@
   "explanation": "Blue-green discharge is due to pyocyanin and pyoverdin pigments produced by Pseudomonas aeruginosa, often with a sweet, grape-like smell.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-23"
+  "qid": "G7-23",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -453,7 +523,10 @@
   "explanation": "Pseudomonas aeruginosa produces a characteristic sweet, fruity (grape-like) odour from wounds and burns, along with blue-green discharge.",
   "key_note": "The paper key B is accepted; the 'Camembert' descriptor is not standard textbook wording, so treat this as a recall item.",
   "figure": "",
-  "qid": "G7-24"
+  "qid": "G7-24",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -472,7 +545,10 @@
   "explanation": "Fever, hypotension, diffuse erythroderma, gastrointestinal upset and later desquamation with an innocent-looking wound is toxic shock syndrome due to staphylococcal TSST-1 toxin from Staph aureus colonising the wound.",
   "key_note": "A compiled key gave beta-haemolytic Streptococcus; correct is D, as the paper marked: streptococcal toxic shock usually has an obviously infected, necrotising wound.",
   "figure": "",
-  "qid": "G7-25"
+  "qid": "G7-25",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -491,7 +567,10 @@
   "explanation": "Pain out of proportion, blistering, oedema and crepitus in an immunocompromised diabetic indicate necrotising soft tissue infection, a surgical emergency needing radical debridement and broad-spectrum antibiotics.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-26"
+  "qid": "G7-26",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -510,7 +589,10 @@
   "explanation": "Severe pain, crepitus (gas in tissues) and thin brown 'dishwater' exudate in an ischaemic amputation stump is gas gangrene due to Clostridium perfringens.",
   "key_note": "Paper key D; a compiled key's letter was B but its text also named Clostridium perfringens.",
   "figure": "",
-  "qid": "G7-27"
+  "qid": "G7-27",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -528,7 +610,10 @@
   "explanation": "Gas gangrene is caused by Clostridium perfringens (gram-positive spore-forming anaerobe), whose effects are due to exotoxins such as alpha toxin (lecithinase). Treatment is urgent radical debridement plus high-dose penicillin and metronidazole.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-28"
+  "qid": "G7-28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -541,7 +626,10 @@
   "explanation": "Tetanus is caused by Clostridium tetani, a gram-positive, spore-forming, obligate anaerobic rod (drumstick appearance) whose tetanospasmin toxin blocks inhibitory neurotransmitter release.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G7-29"
+  "qid": "G7-29",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -559,7 +647,11 @@
   "explanation": "Human tetanus immunoglobulin provides passive immunity for tetanus-prone wounds in patients who are not fully immunised.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-30"
+  "qid": "G7-30",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -572,7 +664,10 @@
   "explanation": "Pneumocystis jirovecii (formerly carinii) pneumonia is the classic opportunistic infection in HIV with CD4 below 200 and does not respond to standard antibiotics; it is treated with high-dose co-trimoxazole.",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G7-31"
+  "qid": "G7-31",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -591,7 +686,10 @@
   "explanation": "Autoclaving (moist heat under pressure) is the commonest, cheapest and most reliable method of sterilising heat-stable surgical instruments.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-32"
+  "qid": "G7-32",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -610,7 +708,10 @@
   "explanation": "The standard autoclave cycle is 121 C at 15 psi for 15 minutes; a flash cycle uses 134 C for 3 minutes.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-33"
+  "qid": "G7-33",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -628,7 +729,11 @@
   "explanation": "Ethylene oxide is a chemical (gaseous alkylating) sterilant used for heat-sensitive items. Steam, autoclaving and radiation are physical methods.",
   "key_note": "",
   "figure": "",
-  "qid": "G7-34"
+  "qid": "G7-34",
+  "years": [
+   "2016",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -641,7 +746,10 @@
   "explanation": "Heat-sensitive flexible endoscopes cannot be autoclaved; they are high-level disinfected with 2% glutaraldehyde (or alternatives such as peracetic acid or ortho-phthalaldehyde).",
   "key_note": "Options not available in the source; recall question.",
   "figure": "",
-  "qid": "G7-35"
+  "qid": "G7-35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -660,7 +768,10 @@
   "explanation": "Crepitus with a spreading painful infection indicates gas-forming necrotizing infection (gas gangrene), which needs urgent radical excision of all dead tissue plus high-dose IV antibiotics. Antibiotics alone or waiting for cultures allows rapid spread and death.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N1"
+  "qid": "G7-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -679,7 +790,10 @@
   "explanation": "Necrotizing fasciitis is a surgical emergency: wide, repeated debridement of all necrotic tissue back to bleeding healthy tissue plus broad spectrum IV antibiotics. Antibiotics alone fail because they cannot penetrate the thrombosed, necrotic fascia.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N2"
+  "qid": "G7-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -697,7 +811,10 @@
   "explanation": "Antibiotic-associated diarrhoea suggests Clostridioides difficile colitis; the first step is to stop the offending antibiotic (send stool for C. difficile toxin and start oral vancomycin or metronidazole if confirmed). Colonoscopy and CT are reserved for severe or complicated disease.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N3"
+  "qid": "G7-N3",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -715,7 +832,10 @@
   "explanation": "Adult worms can migrate into the common bile duct causing biliary colic, obstructive jaundice, cholangitis and pancreatitis. Pruritus ani is typical of Enterobius (threadworm) and hydatid cyst is caused by Echinococcus.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N4"
+  "qid": "G7-N4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -734,7 +854,10 @@
   "explanation": "A short preoperative stay reduces colonisation with resistant hospital organisms and lowers SSI rates. Perioperative hypothermia and shaving the night before increase infection, and routine preoperative chlorhexidine bathing has not been shown to reduce SSI.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N5"
+  "qid": "G7-N5",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -751,7 +874,10 @@
   "explanation": "Actinomyces israelii forms yellow 'sulphur granules' (colonies of branching filaments) in the pus discharged from multiple sinuses.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N6"
+  "qid": "G7-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -769,7 +895,10 @@
   "explanation": "Compartment syndrome is commonest after closed tibial fractures and crush injuries of the leg, where tight fascial compartments cannot decompress. Open wounds partly decompress the compartment, although compartment syndrome can still occur.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N7"
+  "qid": "G7-N7",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -787,7 +916,10 @@
   "explanation": "Pain out of proportion, bullae and 'dishwater' discharge indicate necrotizing fasciitis; urgent surgical exploration both confirms the diagnosis and allows debridement. Imaging must not delay surgery.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N8"
+  "qid": "G7-N8",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -805,7 +937,10 @@
   "explanation": "SIRS criteria are temperature above 38C or below 36C, heart rate above 90/min, respiratory rate above 20/min (or PaCO2 below 4.3 kPa) and WBC above 12,000 or below 4,000. Blood pressure is not a criterion; hypotension defines septic shock.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N9"
+  "qid": "G7-N9",
+  "years": [
+   "2024"
+  ]
  },
  {
   "ncids": [
@@ -823,7 +958,10 @@
   "explanation": "If hair must be removed, electric clippers immediately before surgery give the lowest SSI rate. Razor shaving causes skin microabrasions that become colonised, especially when done the night before.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N10"
+  "qid": "G7-N10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -840,7 +978,10 @@
   "explanation": "Gross spillage from the gastrointestinal tract makes the wound contaminated (class III). Dirty (class IV) wounds have established infection or pus, or perforated viscus present before surgery.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N11"
+  "qid": "G7-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -857,7 +998,11 @@
   "explanation": "Skin cannot be sterilised; surgical scrubbing only disinfects the hands, which is why sterile gloves are worn. Patient preparation, careful technique and appropriate prophylaxis all reduce SSI.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N12"
+  "qid": "G7-N12",
+  "years": [
+   "2016",
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -876,7 +1021,10 @@
   "explanation": "Metronidazole is active against anaerobic bacteria (Bacteroides, Clostridia, anaerobic cocci such as Peptostreptococcus) and protozoa. It has no useful activity against aerobic bacteria, fungi or viruses.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N13"
+  "qid": "G7-N13",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -895,7 +1043,10 @@
   "explanation": "Prophylaxis is a single full therapeutic IV dose at induction so that tissue levels are high at the time of incision; a repeat dose is given only for long operations or major blood loss.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N14"
+  "qid": "G7-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -913,7 +1064,10 @@
   "explanation": "HIV infects CD4-bearing cells: helper T lymphocytes, monocytes and macrophages, and microglial cells in the nervous system. Red cells have no nucleus or CD4 receptor and are not infected.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N15"
+  "qid": "G7-N15",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -931,7 +1085,10 @@
   "explanation": "Staphylococci are shed on skin squames and spread by the airborne route in theatres and wards, an important source of cross-infection. They can cause cellulitis, septicaemia and fever.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N16"
+  "qid": "G7-N16",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -948,7 +1105,10 @@
   "explanation": "The incubation period is usually 3 to 21 days (often around 10). Toxoid takes weeks to produce immunity, so an unimmunised patient needs immunoglobulin for immediate protection, and consciousness is characteristically preserved.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G7-N17"
+  "qid": "G7-N17",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -965,7 +1125,10 @@
   "explanation": "An abscess is a collection of pus walled off by granulation tissue that antibiotics cannot penetrate well; the treatment is drainage ('ubi pus, ibi evacua'), with antibiotics only as an adjunct.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G7-N18"
+  "qid": "G7-N18",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -982,7 +1145,10 @@
   "explanation": "Tetanus is not communicable; patients are nursed in a quiet, dark room only to reduce spasm-provoking stimuli. Incubation can be a few days and immunisation is preventive.",
   "key_note": "Not marked in the source bank; answer by reviewer. Option D ('Penicillin is the drug of choice') was reworded because metronidazole is now preferred, which would have made two options incorrect.",
   "_new": true,
-  "qid": "G7-N19"
+  "qid": "G7-N19",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -999,7 +1165,10 @@
   "explanation": "Perianal sepsis, fistulae and ulceration are common in HIV disease, so HIV should be excluded in such patients. CD4 lymphopenia, generalised lymphadenopathy and malignancies (Kaposi sarcoma, lymphoma, anal cancer) are typical.",
   "key_note": "Not marked in the source bank; answer by reviewer. Option C reworded because as printed ('high risk for perianal fistula') all four statements were true.",
   "_new": true,
-  "qid": "G7-N20"
+  "qid": "G7-N20",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1017,7 +1186,10 @@
   "explanation": "Anaerobes thrive in dead, poorly perfused tissue with low oxygen tension; leaving a contaminated wound open after debridement exposes it to oxygen and is a protective measure.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N21"
+  "qid": "G7-N21",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1034,7 +1206,10 @@
   "explanation": "Tuberculosis is a chronic specific granulomatous infection. Cellulitis, boils and viral hepatitis are acute infections.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G7-N22"
+  "qid": "G7-N22",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1051,7 +1226,10 @@
   "explanation": "Specific infections are caused by a particular organism and produce a characteristic histological picture (tuberculosis, leprosy, syphilis, actinomycosis). Carbuncle and appendicitis are non-specific pyogenic infections.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G7-N23"
+  "qid": "G7-N23",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1069,7 +1247,10 @@
   "explanation": "Tuberculosis is the classic chronic specific infection, producing caseating granulomas with Langhans giant cells. Gas gangrene and tetanus are acute clostridial infections.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N24"
+  "qid": "G7-N24",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1086,7 +1267,10 @@
   "explanation": "Sterilisation destroys all microorganisms including bacterial spores and viruses; disinfection reduces numbers but does not reliably kill spores.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G7-N25"
+  "qid": "G7-N25",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1103,7 +1287,10 @@
   "explanation": "Antiseptic is applied starting at the incision site and moving outwards in widening circles so organisms from the periphery are not brought back onto the incision.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G7-N26"
+  "qid": "G7-N26",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1121,7 +1308,10 @@
   "explanation": "This is cellulitis in an uncontrolled diabetic with systemic upset; treat with IV antibiotics (plus glycaemic control and elevation). There is no fluctuance, so incision and drainage is not indicated.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N27"
+  "qid": "G7-N27",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -1139,7 +1329,10 @@
   "explanation": "Trismus, reflex spasms triggered by noise, and autonomic features after a puncture wound are classic tetanus. Guillain-Barre syndrome causes flaccid ascending weakness, not spasms.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N28"
+  "qid": "G7-N28",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1157,7 +1350,10 @@
   "explanation": "HIV uses the CD4 receptor to enter helper T cells, whose progressive depletion causes immunodeficiency; the CD4 count stages disease and guides prophylaxis.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N29"
+  "qid": "G7-N29",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -1175,7 +1371,10 @@
   "explanation": "Injection abscesses are almost always due to Staphylococcus aureus from the skin, not E. coli. Abscesses are walled by granulation tissue and need drainage, with antibiotics as an adjunct when there is cellulitis or systemic upset.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N30"
+  "qid": "G7-N30",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -1193,7 +1392,10 @@
   "explanation": "A cold abscess is a tuberculous collection of caseous material without the heat and redness of acute inflammation, classically from cervical lymph nodes or the spine.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N31"
+  "qid": "G7-N31",
+  "years": [
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1212,7 +1414,10 @@
   "explanation": "Cellulitis is a spreading non-suppurative infection of skin and subcutaneous tissue, usually streptococcal, with lymphangitis and lymphadenitis. An abscess is localised and fluctuant.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N32"
+  "qid": "G7-N32",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1230,7 +1435,10 @@
   "explanation": "Subcuticular (buried) closure avoids suture tracks through the skin and is associated with fewer wound infections. Occlusive films trap exudate in infected wounds, and crushed jagged wounds are more, not less, prone to infection.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N33"
+  "qid": "G7-N33",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1249,7 +1457,10 @@
   "explanation": "Infection rates are about 1 to 2% for clean, under 10% for clean-contaminated, 15 to 20% for contaminated and around 40% for dirty wounds. Biliary surgery is clean-contaminated, and dirty wounds need therapeutic, not prophylactic, antibiotics.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N34"
+  "qid": "G7-N34",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1267,7 +1478,10 @@
   "explanation": "Tuberculous granulomas show caseation surrounded by epithelioid cells and Langhans giant cells (horseshoe nuclei). Orphan Annie eye nuclei are papillary thyroid carcinoma and Reed-Sternberg cells are Hodgkin lymphoma.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N35"
+  "qid": "G7-N35",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1285,7 +1499,11 @@
   "explanation": "Perforated gangrenous appendix with pus is a dirty (class IV) wound, with an infection rate up to about 40%, which is why delayed primary closure is often used.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N36"
+  "qid": "G7-N36",
+  "years": [
+   "2016",
+   "2019"
+  ]
  },
  {
   "ncids": [
@@ -1303,7 +1521,11 @@
   "explanation": "Third generation cephalosporins have enhanced Gram-negative cover (including Enterobacteriaceae) with weaker Gram-positive activity than first generation agents, and no anaerobic cover.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N37"
+  "qid": "G7-N37",
+  "years": [
+   "2016",
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1321,7 +1543,11 @@
   "explanation": "Tetanospasmin, an exotoxin of Clostridium tetani, travels to the anterior horn and blocks inhibitory interneurons, releasing motor neurons and causing rigidity and spasms. The organism is a Gram-positive obligate anaerobe and metronidazole is the antibiotic of choice.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N38"
+  "qid": "G7-N38",
+  "years": [
+   "2016",
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1339,7 +1565,10 @@
   "explanation": "Diabetics are particularly prone to cellulitis, especially of the lower limb. Cellulitis is usually streptococcal, spreads through subcutaneous tissue, may cause systemic upset, and blood cultures are positive in only a small minority.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N39"
+  "qid": "G7-N39",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1357,7 +1586,11 @@
   "explanation": "Bacteroides are normal anaerobic commensals of the mouth, colon, vagina and distal urethra. The biliary tree is normally sterile.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N40"
+  "qid": "G7-N40",
+  "years": [
+   "2014",
+   "2015"
+  ]
  },
  {
   "ncids": [
@@ -1375,7 +1608,10 @@
   "explanation": "Gas-forming perineal infection (Fournier type or clostridial) needs urgent extensive debridement; hyperbaric oxygen is at best an adjunct with weak evidence. Patients are usually profoundly toxic, and clostridia are Gram-positive and do not respond to aminoglycosides.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N41"
+  "qid": "G7-N41",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1392,7 +1628,10 @@
   "explanation": "Heat-sensitive flexible endoscopes are high-level disinfected by immersion in 2% glutaraldehyde (or peracetic acid). Trolleys only need cleaning (ethylene oxide is wasteful), proctoscopes need sterilisation or high-level disinfection, and scissors are autoclaved.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N42"
+  "qid": "G7-N42",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1409,7 +1648,10 @@
   "explanation": "Bacterial spores are the most heat-resistant forms of life, which is why sterilisation is validated against spores and needs moist heat at 121C or higher.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N43"
+  "qid": "G7-N43",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1427,7 +1669,10 @@
   "explanation": "PCP, tuberculosis, CMV and candidiasis are classic opportunistic infections of AIDS. Hepatitis B and C share transmission routes with HIV (co-infection) but are not opportunistic infections.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N44"
+  "qid": "G7-N44",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1445,7 +1690,10 @@
   "explanation": "Instrumentation of an infected or traumatised urethra causes transient bacteraemia with rigors shortly after the procedure. Septicaemia implies multiplying organisms with systemic toxicity, and pyaemia implies septic emboli and metastatic abscesses.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "G7-N45"
+  "qid": "G7-N45",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1462,7 +1710,10 @@
   "explanation": "Antibody tests (EITB) are highly specific but sensitivity is low, especially with single lesions. Infection follows ingestion of Taenia solium eggs from contaminated food or water, so vegetarians are affected, and muscle cysts usually calcify without needing excision.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N46"
+  "qid": "G7-N46",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1479,7 +1730,10 @@
   "explanation": "Ascaris causes bolus intestinal obstruction, and worm migration into the bile or pancreatic duct causes biliary colic, jaundice, cholangitis and pancreatitis. It does not produce a retroperitoneal mass.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N47"
+  "qid": "G7-N47",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1496,7 +1750,10 @@
   "explanation": "Staphylococcus aureus produces coagulase and tends to localise as an abscess. Streptococci (hyaluronidase, streptokinase), clostridia and synergistic mixed organisms cause spreading infection.",
   "key_note": "Bank marked Pseudomonas (option D); Pseudomonas is also not a typical spreading organism, so that option was replaced. The classic localising organism, and the answer, is Staphylococcus aureus.",
   "_new": true,
-  "qid": "G7-N48"
+  "qid": "G7-N48",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1513,7 +1770,10 @@
   "explanation": "Drains act as a foreign body and a route for organisms to enter the wound, and wound guards have not been shown to reduce SSI. Asepsis, sterile instruments and gentle clean dissection all reduce infection.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N49"
+  "qid": "G7-N49",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1530,7 +1790,10 @@
   "explanation": "Lepromatous patients shed huge numbers of bacilli in nasal discharge, and droplet spread from the nose is the main route of transmission.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N50"
+  "qid": "G7-N50",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1548,7 +1811,10 @@
   "explanation": "Anal warts, perianal sepsis, atypical anorectal ulceration and anal intraepithelial neoplasia or carcinoma are all more common in HIV, so HIV should be considered in each.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N51"
+  "qid": "G7-N51",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1566,7 +1832,10 @@
   "explanation": "The Hunterian chancre is the painless, indurated primary ulcer of syphilis (Treponema pallidum) at the site of inoculation, with rubbery regional nodes.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N52"
+  "qid": "G7-N52",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1584,7 +1853,10 @@
   "explanation": "Ethylene oxide gas is used to sterilise heat-sensitive items such as plastics, catheters and prepacked disposables; items need aeration afterwards because the gas is toxic.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N53"
+  "qid": "G7-N53",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1602,7 +1874,10 @@
   "explanation": "Established tetanus carries high mortality (up to about 50% worldwide, lower with modern intensive care). Many patients recall no injury, cultures are unreliable, and boosters for clean wounds are needed only if more than 10 years have passed.",
   "key_note": "Bank highlighted B; correct is A because a significant proportion of tetanus patients have no identifiable preceding wound.",
   "_new": true,
-  "qid": "G7-N54"
+  "qid": "G7-N54",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1620,7 +1895,10 @@
   "explanation": "Longer operations and opening the bile duct increase bacterial contamination and SSI risk. Drains through the wound, seromas and mesh in a contaminated field all increase infection.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N55"
+  "qid": "G7-N55",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1638,7 +1916,10 @@
   "explanation": "Chemotherapy causes immunosuppression and impaired healing, a recognised patient risk factor for SSI along with diabetes, malnutrition, obesity, smoking and remote infection.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N56"
+  "qid": "G7-N56",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1656,7 +1937,10 @@
   "explanation": "Remote infection (here a UTI) should be treated before elective surgery as it increases SSI risk. Longer preoperative stay, steroids, night-before shaving and drains through the wound all increase infection, and prolonged prophylaxis gives no benefit.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N57"
+  "qid": "G7-N57",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1674,7 +1958,10 @@
   "explanation": "Glutaraldehyde 2% is a high-level disinfectant that kills vegetative bacteria, mycobacteria, fungi and viruses within minutes, and spores with prolonged (several hours) exposure.",
   "key_note": "Bank marked E with * but highlighted B; correct is B because glutaraldehyde is active against vegetative bacteria and viruses as well as TB and spores.",
   "_new": true,
-  "qid": "G7-N58"
+  "qid": "G7-N58",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1692,7 +1979,10 @@
   "explanation": "Rapidly spreading lymphangitis is typically due to Streptococcus pyogenes, which remains sensitive to penicillin. Cloxacillin is chosen when Staphylococcus aureus (localised abscess) is suspected.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N59"
+  "qid": "G7-N59",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1710,7 +2000,10 @@
   "explanation": "Cutaneous anthrax (malignant pustule with a black eschar) accounts for about 95% of cases, usually in those handling animal hides and wool.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N60"
+  "qid": "G7-N60",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1727,7 +2020,10 @@
   "explanation": "Cervicofacial actinomycosis produces woody induration with multiple discharging sinuses containing sulphur granules, often after dental infection.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N61"
+  "qid": "G7-N61",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1745,7 +2041,10 @@
   "explanation": "Synergistic spreading gangrene (Meleney's, Fournier's) is caused by a mixture of aerobes and anaerobes acting together, for example microaerophilic streptococci, staphylococci, Gram-negative bacilli and Bacteroides.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N62"
+  "qid": "G7-N62",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1763,7 +2062,10 @@
   "explanation": "Treatment is wound excision, human tetanus immunoglobulin, metronidazole, sedation and muscle relaxants, airway protection (tracheostomy, ventilation) and a quiet environment. Autonomic overactivity is the problem, so cardiac stimulants are not used.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N63"
+  "qid": "G7-N63",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1781,7 +2083,10 @@
   "explanation": "Primary tuberculosis usually follows inhalation and starts in the lung (Ghon focus with hilar nodes); bone, kidney and other sites are secondary haematogenous spread.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N64"
+  "qid": "G7-N64",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1798,7 +2103,10 @@
   "explanation": "Metronidazole is now the antibiotic of choice; penicillin is a GABA antagonist that may worsen spasms. The other statements are true.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N65"
+  "qid": "G7-N65",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -1816,7 +2124,10 @@
   "explanation": "A first generation cephalosporin such as cefazolin covers skin staphylococci and streptococci, the usual pathogens in clean surgery, and is the standard prophylactic agent.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N66"
+  "qid": "G7-N66",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -1834,7 +2145,10 @@
   "explanation": "Necrotising fasciitis spreads along the superficial fascia and subcutaneous tissue, is usually polymicrobial (type 1), has a rapid onset, and needs urgent radical debridement plus antibiotics. Toxic shock syndrome is caused by streptococcal or staphylococcal toxins.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N67"
+  "qid": "G7-N67",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1852,7 +2166,10 @@
   "explanation": "Tetanospasmin travels to the CNS and blocks inhibitory transmitter release at motor neuron synapses, causing spasms. C. tetani is anaerobic, toxoid is a formalin-inactivated toxin (not horse serum), and tracheostomy is indicated for airway compromise.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N68"
+  "qid": "G7-N68",
+  "years": [
+   "2017"
+  ]
  },
  {
   "ncids": [
@@ -1870,6 +2187,9 @@
   "explanation": "A fresh traumatic wound with foreign material such as soil is classed as contaminated. It becomes dirty (or infected) when it is old, contains devitalised tissue or already shows established infection.",
   "key_note": "",
   "_new": true,
-  "qid": "G7-N69"
+  "qid": "G7-N69",
+  "years": [
+   "2021"
+  ]
  }
 ]

@@ -17,7 +17,10 @@
   "explanation": "Upper trunk (C5-C6) injury paralyses the shoulder abductors and external rotators, elbow flexors and supinators, so the arm hangs adducted, internally rotated, elbow extended, forearm pronated and wrist flexed: the waiter's tip posture of Erb's palsy. Klumpke's (C8-T1) affects the small muscles of the hand.",
   "key_note": "A variant asked 'which nerve is damaged' with the same palsy options; same answer.",
   "figure": "",
-  "qid": "8-1"
+  "qid": "8-1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -36,7 +39,11 @@
   "explanation": "The long thoracic nerve (C5-C7) supplies serratus anterior, which holds the scapula against the chest wall; its paralysis causes medial winging of the scapula, best seen when pushing against a wall.",
   "key_note": "",
   "figure": "",
-  "qid": "8-2"
+  "qid": "8-2",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -57,7 +64,11 @@
   "explanation": "The axillary nerve winds around the surgical neck of the humerus, gives the upper lateral cutaneous nerve of the arm (regimental badge area over the lower deltoid) and supplies deltoid and teres minor; it is stretched over the displaced humeral head in anterior dislocation. Long thoracic and thoracodorsal nerves are purely motor.",
   "key_note": "Variants (which nerve is involved in anterior dislocation; gym injury with numbness over the deltoid) have the same answer.",
   "figure": "",
-  "qid": "8-3"
+  "qid": "8-3",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -76,7 +87,10 @@
   "explanation": "The axillary nerve winds around the surgical neck of the humerus, so neck fractures can injure it, causing deltoid paralysis with weak abduction and numbness over the badge area. The radial nerve is at risk with shaft fractures.",
   "key_note": "",
   "figure": "",
-  "qid": "8-4"
+  "qid": "8-4",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -95,7 +109,10 @@
   "explanation": "Loss of finger extension with dorsal sensory loss means a radial nerve lesion; the posterior interosseous nerve is purely motor so cannot explain the sensory loss.",
   "key_note": "The compiled key gave B (Median nerve); the paper keys' D is correct: the median nerve does not extend the fingers.",
   "figure": "",
-  "qid": "8-5"
+  "qid": "8-5",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -116,7 +133,10 @@
   "explanation": "This is carpal tunnel syndrome: compression of the median nerve under the flexor retinaculum, with nocturnal paraesthesia, thenar wasting (abductor pollicis brevis) and a positive Phalen's test.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees). A variant (numbness over the lateral three and a half fingers after work) has the same answer.",
   "figure": "",
-  "qid": "8-6"
+  "qid": "8-6",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -135,7 +155,10 @@
   "explanation": "Numbness of the lateral three and a half fingers with a positive Tinel's sign (tapping over the carpal tunnel) indicates median nerve compression at the wrist. A cervical rib affects the lower trunk (C8-T1) and gives medial symptoms.",
   "key_note": "",
   "figure": "",
-  "qid": "8-7"
+  "qid": "8-7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -153,7 +176,10 @@
   "explanation": "Nocturnal pain and paraesthesia that wake the patient, relieved by shaking the hand, are typical of carpal tunnel syndrome. Wrist flexion worsens symptoms (Phalen's test) and sensory symptoms precede thenar weakness.",
   "key_note": "One paper key marked D (motor before sensory); correct is B: sensory symptoms come first and night pain is characteristic.",
   "figure": "",
-  "qid": "8-8"
+  "qid": "8-8",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -172,7 +198,10 @@
   "explanation": "Carpal tunnel syndrome with motor weakness (thenar involvement) indicates significant compression, and surgical decompression of the carpal tunnel is indicated rather than splints or steroid injection. Confirmation is usually by nerve conduction studies rather than MRI, but C is the only option that leads to decompression.",
   "key_note": "Paper key C accepted as the best option; note that nerve conduction studies, not MRI, are the standard confirmatory test.",
   "figure": "",
-  "qid": "8-9"
+  "qid": "8-9",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -191,7 +220,10 @@
   "explanation": "The palmar cutaneous branch of the median nerve arises above the wrist and passes superficial to the flexor retinaculum to supply the skin of the thenar eminence; isolated thenar numbness after a distal radial fracture points to it. Normal finger abduction and adduction exclude ulnar nerve injury.",
   "key_note": "",
   "figure": "",
-  "qid": "8-10"
+  "qid": "8-10",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -210,7 +242,10 @@
   "explanation": "Sensory loss over the little and medial ring finger with hypothenar and interosseous wasting is ulnar neuropathy, commonly entrapment at the cubital tunnel (elbow) or Guyon's canal (wrist).",
   "key_note": "",
   "figure": "",
-  "qid": "8-11"
+  "qid": "8-11",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -229,7 +264,10 @@
   "explanation": "In a high (elbow-level) ulnar nerve lesion, the ulnar half of FDP is also paralysed, so the ring and little fingers cannot flex at the DIP joints and clawing is less marked: the ulnar paradox. Interossei wasting, weak finger abduction, little finger numbness and partial FDP denervation all occur.",
   "key_note": "Not marked in the source paper; answer by reviewer. The compiled key gave E, but FDP (ulnar half) is denervated in a lesion at the elbow; clawing is the least likely because of the ulnar paradox.",
   "figure": "",
-  "qid": "8-12"
+  "qid": "8-12",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -248,7 +286,10 @@
   "explanation": "Adductor pollicis is supplied by the deep (motor) branch of the ulnar nerve, which runs through the hypothenar region of the palm; weak adduction gives a positive Froment's sign. The superficial branch is sensory.",
   "key_note": "Not marked in the source paper; answer by reviewer (compiled key agrees).",
   "figure": "",
-  "qid": "8-13"
+  "qid": "8-13",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -267,7 +308,10 @@
   "explanation": "A positive straight leg raise below 60 degrees indicates tension on the sciatic nerve roots (L4-S1), usually from a prolapsed lumbar disc, giving radiating leg pain and foot numbness.",
   "key_note": "A later paper reworded some distractors (pudendal, peroneal, saphenous); same answer.",
   "figure": "",
-  "qid": "8-14"
+  "qid": "8-14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -286,7 +330,10 @@
   "explanation": "The common peroneal nerve is superficial as it winds around the fibular neck and is injured by fractures there, tight plasters or pressure, causing foot drop from paralysis of the dorsiflexors.",
   "key_note": "",
   "figure": "",
-  "qid": "8-15"
+  "qid": "8-15",
+  "years": [
+   "2021"
+  ]
  },
  {
   "ncids": [
@@ -304,7 +351,10 @@
   "explanation": "The saphenous nerve accompanies the great saphenous vein anterior to the medial malleolus and supplies the skin of the medial side of the leg and foot; it is at risk during cutdown. The sural nerve accompanies the short saphenous vein laterally.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N1"
+  "qid": "8-N1",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -322,7 +372,10 @@
   "explanation": "In axonotmesis the axons are divided and undergo Wallerian degeneration but the endoneurial tubes remain intact, so regeneration occurs spontaneously at about 1 mm per day. Neurapraxia is a conduction block without axonal loss; neurotmesis is complete division.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N2"
+  "qid": "8-N2",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -339,7 +392,10 @@
   "explanation": "Wrist drop with axillary bruising indicates injury to the radial nerve high in the axilla, a continuation of the posterior cord of the brachial plexus. The axillary nerve causes deltoid weakness, not wrist drop, and the ulnar nerve causes clawing.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N3"
+  "qid": "8-N3",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -357,7 +413,10 @@
   "explanation": "Nerve conduction studies confirm and localise a peripheral nerve lesion (here the common peroneal nerve) and help grade it; EMG complements it to assess muscle denervation, best after about 3 weeks.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N4"
+  "qid": "8-N4",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -375,7 +434,10 @@
   "explanation": "The long thoracic nerve (C5 to C7) supplies serratus anterior; its paralysis causes winging of the scapula. Deltoid is supplied by the axillary nerve and brachioradialis by the radial nerve.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N5"
+  "qid": "8-N5",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -394,7 +456,10 @@
   "explanation": "The radial nerve lies in the spiral groove on the back of the humeral shaft and is at risk from mid-shaft fractures and their fixation, giving wrist drop. Posterior interosseous nerve palsy causes finger drop but spares wrist extension (ECRL is supplied above).",
   "key_note": "",
   "_new": true,
-  "qid": "8-N6"
+  "qid": "8-N6",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -411,7 +476,10 @@
   "explanation": "Posterior hip dislocation stretches the sciatic nerve, usually its common peroneal component, causing foot drop. NCS help grade the injury, axonotmesis recovers without repair, and open injuries or failure to recover need exploration.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N7"
+  "qid": "8-N7",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -429,7 +497,10 @@
   "explanation": "Ulnar nerve palsy paralyses the medial lumbricals and interossei, giving hyperextension at the MCP and flexion at the IP joints of the ring and little fingers (ulnar claw), more marked in low lesions.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N8"
+  "qid": "8-N8",
+  "years": [
+   "2016"
+  ]
  },
  {
   "ncids": [
@@ -447,7 +518,10 @@
   "explanation": "Nerve conduction studies confirm carpal tunnel syndrome by showing slowed median nerve conduction across the wrist and help grade severity before surgery.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N9"
+  "qid": "8-N9",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -465,7 +539,10 @@
   "explanation": "Splints and steroid injection give temporary relief, but division of the flexor retinaculum (carpal tunnel decompression) is the definitive treatment, especially with confirmed compression or motor signs.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N10"
+  "qid": "8-N10",
+  "years": [
+   "2022"
+  ]
  },
  {
   "ncids": [
@@ -482,7 +559,10 @@
   "explanation": "Fluid retention in pregnancy is a well-recognised cause of carpal tunnel syndrome and often resolves after delivery. It is median, not ulnar, nerve compression, it can follow wrist trauma (e.g. Colles' fracture), and decompression is often needed.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "8-N11"
+  "qid": "8-N11",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -501,7 +581,10 @@
   "explanation": "The median nerve lies superficially at the front of the wrist just deep to palmaris longus and supplies sensation to the radial three and a half digits and the thenar muscles, so it is commonly cut in wrist lacerations.",
   "key_note": "K1271 not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "8-N12"
+  "qid": "8-N12",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -519,7 +602,10 @@
   "explanation": "A misplaced gluteal injection damages the sciatic nerve, usually its common peroneal part; ankle and toe dorsiflexion (tibialis anterior, extensor hallucis longus) is chiefly the L5 (L4, L5) segment, so foot drop corresponds to L5.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N13"
+  "qid": "8-N13",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -537,7 +623,10 @@
   "explanation": "The injection injures the radial nerve, causing wrist drop; wrist extension is the C6 key myotome (with contribution from C7), whereas C5 is elbow flexion and C7 elbow extension.",
   "key_note": "",
   "_new": true,
-  "qid": "8-N14"
+  "qid": "8-N14",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -555,7 +644,10 @@
   "explanation": "The median nerve lies directly beneath and slightly radial to the palmaris longus tendon at the distal wrist crease, so the needle is inserted just ulnar to the tendon, angled distally into the tunnel, to avoid intraneural injection.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "8-N15"
+  "qid": "8-N15",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "ncids": [
@@ -573,6 +665,9 @@
   "explanation": "The radial nerve runs in the spiral groove deep to the triceps on the back of the arm and can be injured by injections there, causing wrist drop.",
   "key_note": "Not marked in the source bank; answer by reviewer.",
   "_new": true,
-  "qid": "8-N16"
+  "qid": "8-N16",
+  "years": [
+   "2016"
+  ]
  }
 ]
