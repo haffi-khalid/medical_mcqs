@@ -15,7 +15,11 @@
   "answer_text": "",
   "explanation": "Acute diarrhoea is 3 or more loose or watery stools per day lasting less than 14 days. Persistent diarrhoea lasts 14 days or more, and dysentery means visible blood in the stool.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -33,7 +37,10 @@
   "answer_text": "",
   "explanation": "Rotavirus is the commonest cause of acute watery diarrhoea with vomiting in infants. Shigella and EHEC cause bloody stools.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -51,7 +58,10 @@
   "answer_text": "",
   "explanation": "Rotavirus is the leading cause of severe diarrhoea in young children and almost every child has been infected by about 2 years of age.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -69,7 +79,10 @@
   "answer_text": "",
   "explanation": "Giardia lamblia causes greasy, foul stools, bloating and malabsorption, and is common in travellers and with contaminated water.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -88,7 +101,11 @@
   "answer_text": "",
   "explanation": "Shigella causes bloody diarrhoea with high fever, and febrile or neurotoxin-mediated seizures are a recognised early feature in young children.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -107,7 +124,12 @@
   "answer_text": "",
   "explanation": "Restless or irritable, sunken eyes, drinking eagerly and a slow skin pinch (less than 2 seconds) are signs of some dehydration. Severe dehydration needs lethargy or unconsciousness, inability to drink and a very slow pinch (over 2 seconds).",
   "key_note": "One paper marked C (Severe dehydration); correct is B: with restlessness, thirst and a slow (not very slow) pinch this is some dehydration by WHO/IMCI.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -125,7 +147,10 @@
   "answer_text": "",
   "explanation": "With no signs of dehydration, Plan A applies: extra fluids, ORS after each loose stool, continued feeding, zinc for 10-14 days and advice on danger signs. Antibiotics are not indicated for watery diarrhoea.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -144,7 +169,11 @@
   "answer_text": "",
   "explanation": "This is some dehydration, treated with Plan B: ORS 75 ml/kg over 4 hours under supervision, then reassess and classify.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -163,7 +192,10 @@
   "answer_text": "",
   "explanation": "Ongoing losses during Plan B are replaced by giving extra ORS after each stool or vomit, and the child is reassessed. A switch to Plan C is needed only if severe dehydration develops.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -184,7 +216,12 @@
   "answer_text": "",
   "explanation": "Lethargy, inability to drink, sunken eyes and a very slow pinch define severe dehydration, which needs Plan C: immediate IV Ringer lactate.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -201,7 +238,10 @@
   "answer_text": "",
   "explanation": "Plan C gives 100 ml/kg of Ringer lactate: in infants 30 ml/kg in the first hour then 70 ml/kg over 5 hours; in older children 30 ml/kg in 30 minutes then 70 ml/kg over 2.5 hours.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -219,7 +259,10 @@
   "answer_text": "",
   "explanation": "This is severe dehydration. Plan C in an infant is 100 ml/kg Ringer lactate over 6 hours (30 ml/kg in the first hour, 70 ml/kg in the next 5 hours).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -239,7 +282,11 @@
   "answer_text": "",
   "explanation": "WHO recommends Ringer lactate (or normal saline if unavailable) because it replaces extracellular fluid losses and corrects acidosis. Dextrose-only solutions do not replace sodium.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -257,7 +304,10 @@
   "answer_text": "",
   "explanation": "In dehydration with shock, an isotonic crystalloid bolus of 20 ml/kg (0.9% saline, or Ringer lactate) restores intravascular volume rapidly. Dextrose-containing fluids are hypotonic and inappropriate.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -276,7 +326,11 @@
   "answer_text": "",
   "explanation": "Mucosal injury causes transient secondary lactase deficiency after prolonged diarrhoea, so a lactose-free formula is given. Antidiarrhoeals and antibiotics have no role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -296,7 +350,12 @@
   "answer_text": "",
   "explanation": "Bloody diarrhoea is treated as shigellosis: an oral antibiotic (such as ciprofloxacin or azithromycin) for 3-5 days, along with ORS, zinc and continued feeding.",
   "key_note": "One paper marked 'send home on Plan A'; correct is oral antibiotics, as dysentery needs antimicrobial treatment in addition to fluids. Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -314,7 +373,10 @@
   "answer_text": "",
   "explanation": "Stool culture identifies the pathogen (Shigella, Salmonella, Campylobacter, EHEC) and its antibiotic sensitivity.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -332,7 +394,11 @@
   "answer_text": "",
   "explanation": "Faeco-oral spread through raw vegetables and unboiled water, with bloating and foul stools, points to giardiasis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -351,7 +417,11 @@
   "answer_text": "",
   "explanation": "Chronic greasy, foul stools with cysts on microscopy are diagnostic of Giardia lamblia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -369,7 +439,11 @@
   "answer_text": "",
   "explanation": "Metronidazole (15 mg/kg/day in 3 divided doses for 5-7 days) is the standard exam answer; tinidazole and nitazoxanide are alternatives.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -387,7 +461,11 @@
   "answer_text": "",
   "explanation": "Enteric fever is caused by Salmonella enterica serotype Typhi (and paratyphi A, B), spread by the faeco-oral route.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -405,7 +483,12 @@
   "answer_text": "",
   "explanation": "In the second week of typhoid, rose spots, splenomegaly, abdominal pain and hepatomegaly appear. The 3rd week brings complications such as perforation and haemorrhage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -424,7 +507,11 @@
   "answer_text": "",
   "explanation": "Stepwise fever, abdominal symptoms alternating between diarrhoea and constipation, hepatosplenomegaly and rose spots on the trunk characterise typhoid.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -442,7 +529,10 @@
   "answer_text": "",
   "explanation": "Blood culture is the gold standard and is positive in most patients in the first week, but partial treatment reduces its yield (bone marrow culture remains positive longer). Widal and Typhidot are unreliable.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -461,7 +551,11 @@
   "answer_text": "",
   "explanation": "Sudden severe abdominal pain, distension and guarding in the 2nd to 3rd week point to ileal perforation, the commonest serious complication of typhoid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -482,7 +576,12 @@
   "answer_text": "",
   "explanation": "Enterobius (pinworm): the gravid female lays eggs on perianal skin at night, causing itching, scratching and faeco-oral autoinfection. Diagnosis is by the Scotch tape test.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -501,7 +600,11 @@
   "answer_text": "",
   "explanation": "Enterobiasis is commonest in school-age children, owing to close contact and poor hand hygiene, and spreads within families.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -519,7 +622,10 @@
   "answer_text": "",
   "explanation": "Ascaris is a large roundworm (15-35 cm) that can be passed in stool or vomited.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -536,7 +642,10 @@
   "answer_text": "",
   "explanation": "Adult Ascaris measures 15-35 cm, whereas hookworm is about 1 cm, pinworm 0.5-1 cm and schistosomes 1-2 cm.",
   "key_note": "Option C was garbled in the source ('Echinococcus enterobius'); reviewed as Enterobius vermicularis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -555,7 +664,11 @@
   "answer_text": "",
   "explanation": "A heavy Ascaris load forms a bolus that obstructs the ileum, causing colicky pain, vomiting, distension and active bowel sounds.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -573,7 +686,10 @@
   "answer_text": "",
   "explanation": "Ascaris lumbricoides, with its large size and high worm burden, is the helminth that classically causes intestinal obstruction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -591,7 +707,11 @@
   "answer_text": "",
   "explanation": "Hookworm attaches to the small bowel mucosa and causes chronic blood loss, leading to iron-deficiency anaemia. Larvae penetrate bare feet.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [],
@@ -607,6 +727,9 @@
   "answer_text": "",
   "explanation": "Large amounts of poorly absorbed sugars (fructose, sorbitol) in juice draw water into the gut lumen, causing osmotic diarrhoea that settles when the juice is stopped.",
   "key_note": "Options written by reviewer; the source gave only the answer. The source was a one-line recall fragment.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

@@ -15,7 +15,11 @@
   "answer_text": "",
   "explanation": "Prolonged unopposed oestrogen (endogenous, as in obesity and anovulation, or exogenous) drives type I endometrial cancer; it is the central causal factor, with obesity acting largely through peripheral oestrogen production.",
   "key_note": "One paper key marked A (obesity); the majority marked oestrogen, which is retained as the underlying strongest association.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -33,7 +37,10 @@
   "answer_text": "",
   "explanation": "Lynch syndrome (hereditary non-polyposis colorectal cancer) carries a 40-60% lifetime risk of endometrial cancer, mostly endometrioid, which is far higher than the relative risk from obesity, PCOS, nulliparity or unopposed oestrogen.",
   "key_note": "The question is imperfect, as unopposed oestrogen is also a major risk factor; the paper key (family history of colorectal carcinoma, i.e. Lynch syndrome) is retained.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -51,7 +58,10 @@
   "answer_text": "",
   "explanation": "Tamoxifen is an oestrogen agonist on the endometrium and increases the risk of hyperplasia, polyps and endometrial cancer. Smoking, COCP, IUDs and early menopause are protective or neutral.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -69,7 +79,11 @@
   "answer_text": "",
   "explanation": "A family history of breast, ovarian or colorectal cancer (BRCA, Lynch syndrome) raises the risk. High BMI, nulliparity and late menopause are risks; low BMI, multiparity, early menopause and progestogens are not.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -87,7 +101,10 @@
   "answer_text": "",
   "explanation": "Smoking is, if anything, weakly protective against endometrial cancer (anti-oestrogenic effect). Obesity, diabetes, nulliparity and family history all increase risk.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -106,7 +123,11 @@
   "answer_text": "",
   "explanation": "There is no screening test for endometrial cancer in asymptomatic average-risk women; early symptoms (postmenopausal bleeding) prompt investigation. Screening is considered only in high-risk groups such as Lynch syndrome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -125,7 +146,12 @@
   "answer_text": "",
   "explanation": "Pyometra in a postmenopausal woman usually results from obstruction by cervical or endometrial carcinoma (or radiotherapy stenosis), so malignancy must be excluded by biopsy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -143,7 +169,11 @@
   "answer_text": "",
   "explanation": "Pressure symptoms (urinary frequency, constipation) with pelvic pain in a postmenopausal woman point to a pelvic mass, ovarian carcinoma in the keyed answer. A polyp or fibroid would not present like this.",
   "key_note": "The question is ambiguous (endometrial or cervical carcinoma with local spread is also possible); the paper key (ovarian carcinoma) is retained.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -159,7 +189,11 @@
   "answer_text": "",
   "explanation": "Abnormal bleeding with bladder and bowel symptoms suggests locally advanced pelvic malignancy, as in cervical carcinoma invading bladder and rectum.",
   "key_note": "Recall question with only two options available in the source; the paper key marked cervical carcinoma, which is retained.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -180,7 +214,12 @@
   "answer_text": "",
   "explanation": "MRI of the pelvis is the best imaging modality for local staging of endometrial cancer (myometrial and cervical invasion, nodes). Hysteroscopy and ultrasound do not stage.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2018",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -198,7 +237,10 @@
   "answer_text": "",
   "explanation": "FIGO staging of endometrial cancer is surgico-pathological (hysterectomy, BSO and nodal assessment). MRI is the best preoperative imaging test but is not as reliable as surgical staging.",
   "key_note": "Both papers marked B (MRI); correct is D: FIGO staging is surgical. MRI is the best preoperative imaging only.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -216,7 +258,10 @@
   "answer_text": "",
   "explanation": "Stage IA disease has an excellent prognosis with five-year survival of about 85-90%; survival falls to about 15-20% for stage IV.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -241,7 +286,13 @@
   "answer_text": "",
   "explanation": "FIGO (2009) stage IA is invasion of less than half the myometrium, IB is half or more. Stage II needs cervical stromal involvement and IIIA serosa or adnexal spread.",
   "key_note": "One paper key for a similar item marked stage IC (superseded 1988 FIGO category); correct is IB under current FIGO staging.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -259,7 +310,12 @@
   "answer_text": "",
   "explanation": "Invasion of the cervical stroma without extension beyond the uterus is FIGO stage II.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -278,7 +334,10 @@
   "answer_text": "",
   "explanation": "Vaginal and/or parametrial involvement is FIGO stage IIIB. IIIA is serosal or adnexal involvement, and IIIC is nodal disease.",
   "key_note": "One paper key for a similar item marked stage 4b; correct is IIIB: vaginal extension is stage IIIB and positive washings do not upstage.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -296,7 +355,10 @@
   "answer_text": "",
   "explanation": "Pelvic nodal metastasis is stage IIIC1; the highest applicable stage is assigned over adnexal spread (IIIA).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -314,7 +376,10 @@
   "answer_text": "",
   "explanation": "Local and regional spread beyond the uterus but within the true pelvis (adnexa, vagina, parametrium, pelvic nodes) is stage III.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -342,7 +407,14 @@
   "answer_text": "",
   "explanation": "Early-stage endometrial cancer is treated surgically: total hysterectomy with bilateral salpingo-oophorectomy (with surgical staging). Adjuvant therapy depends on the histology afterwards.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025",
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -360,7 +432,12 @@
   "answer_text": "",
   "explanation": "Stage II (cervical stromal involvement) is traditionally managed by modified radical hysterectomy with BSO and nodal assessment, followed by adjuvant radiotherapy as indicated.",
   "key_note": "One paper key marked A (TAH+BSO); the majority and standard exam teaching favour modified radical hysterectomy for stage II, so C is retained.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -378,6 +455,9 @@
   "answer_text": "",
   "explanation": "With cancer, obesity and smoking she is at high risk of VTE and needs pharmacological prophylaxis (LMWH, extended for up to 28 days) as well as mechanical measures; stockings alone are inadequate.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  }
 ]

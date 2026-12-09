@@ -15,7 +15,11 @@
   "answer_text": "",
   "explanation": "The maternal mortality rate uses women of reproductive age as the denominator, whereas the maternal mortality ratio uses live births.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -33,7 +37,10 @@
   "answer_text": "",
   "explanation": "MMR is expressed per 100,000 live births.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -51,7 +58,11 @@
   "answer_text": "",
   "explanation": "Early neonatal death is death in the first 7 days of life; late neonatal death is from day 7 to 28.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -69,7 +80,11 @@
   "answer_text": "",
   "explanation": "Death from ectopic pregnancy is a direct obstetric death, arising from a complication of pregnancy itself. Indirect deaths are due to pre-existing or newly developed disease aggravated by pregnancy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -87,7 +102,11 @@
   "answer_text": "",
   "explanation": "Obstetric haemorrhage, mainly postpartum, is the leading direct cause of maternal death in low-resource settings.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -105,7 +124,12 @@
   "answer_text": "",
   "explanation": "Obesity increases the risk of anaesthetic (difficult airway) complications, hypertensive disease, thromboembolism and infection, whereas amniotic fluid embolism has no established link with BMI.",
   "key_note": "The paper key marked D (Sepsis); obesity is also a recognised risk factor for sepsis and wound infection, so A is the best answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -123,7 +147,11 @@
   "answer_text": "",
   "explanation": "Iron-deficiency anaemia is the commonest medical disorder of pregnancy worldwide, especially in developing countries.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -141,7 +169,10 @@
   "answer_text": "",
   "explanation": "Low birth weight is the characteristic outcome in adolescent pregnancy, linked to poor nutrition, immaturity and late booking.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -160,7 +191,11 @@
   "answer_text": "",
   "explanation": "Skilled attendance at birth with access to emergency obstetric care is the key proven strategy for reducing maternal deaths.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -178,7 +213,11 @@
   "answer_text": "",
   "explanation": "The three delays are: deciding to seek care, reaching a facility, and receiving adequate care at the facility. Delayed referral and treatment within the health system is the third delay.",
   "key_note": "One paper key marked D (Delay in reaching care); E is preferred as referral delay at facility level falls under receiving adequate care.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -196,7 +235,11 @@
   "answer_text": "",
   "explanation": "Maternal death review is a non-punitive process aimed at identifying avoidable factors and improving quality of care.",
   "key_note": "One paper key marked A (Document statistics only); correct is B.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -214,7 +257,11 @@
   "answer_text": "",
   "explanation": "Medication errors are addressed by systems measures such as staff training, standard protocols and checks, not by removing essential drugs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -232,6 +279,12 @@
   "answer_text": "",
   "explanation": "The mini clinical evaluation exercise (mini-CEX) is a workplace-based tool in which a student is observed taking a history and examining a real patient.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2021",
+   "2024",
+   "Year not shown"
+  ]
  }
 ]

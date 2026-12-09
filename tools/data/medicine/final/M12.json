@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "The bicarbonate-carbonic acid system is the most important extracellular buffer because it is present in high concentration and is 'open', with the lungs removing CO2 and the kidneys regenerating bicarbonate. Phosphate has a pKa nearer 7.4 but its concentration is too low.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -32,7 +35,10 @@
   "answer_text": "",
   "explanation": "The imidazole side chain of histidine has a pKa of about 6-7, close to physiological pH, so it accepts and releases H+ most effectively. Haemoglobin is rich in histidine, which is why it is an excellent buffer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -50,7 +56,10 @@
   "answer_text": "",
   "explanation": "Primary metabolic alkalosis raises bicarbonate, and the respiratory compensation is hypoventilation, which raises pCO2. Only option D has both raised, with pH still on the alkaline side.",
   "key_note": "Only D has the raised bicarbonate with compensatory raised pCO2 that characterises metabolic alkalosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -68,7 +77,10 @@
   "answer_text": "",
   "explanation": "Low pH with low bicarbonate is metabolic acidosis (this is diabetic ketoacidosis). The low PCO2 and deep breathing (Kussmaul) is respiratory compensation, but the pH is still acidaemic so it is not fully compensated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -87,7 +99,13 @@
   "answer_text": "",
   "explanation": "Anion gap = Na - (Cl + HCO3) = 134 - (91 + 13) = 30 mmol/L (normal about 8-12), a high anion gap metabolic acidosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -105,7 +123,13 @@
   "answer_text": "",
   "explanation": "Anion gap = 138 - (99 + 12) = 27, so it is high anion gap metabolic acidosis. Expected PCO2 by Winter's formula is 1.5 x 12 + 8 = 26 (+/-2), so the measured 27 is appropriate compensation and there is no second disorder.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -123,7 +147,13 @@
   "answer_text": "",
   "explanation": "Low pH with a very low bicarbonate is metabolic acidosis, and the PCO2 is not raised, so the primary disorder is metabolic.",
   "key_note": "Paper keys disagree: the compiled copy marked E (metabolic and respiratory acidosis), most paper copies marked metabolic acidosis. Strictly, the PCO2 is higher than the compensation expected for HCO3 5, but metabolic acidosis is the standard exam answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -141,7 +171,14 @@
   "answer_text": "",
   "explanation": "PaCO2 is high (respiratory acidosis from sedative-induced hypoventilation) and HCO3 is low (metabolic acidosis, here lactic from hypoperfusion). Both push pH down, giving a severe mixed acidosis; in pure respiratory acidosis HCO3 would be normal or raised.",
   "key_note": "Some paper copies marked B or A; correct is C, mixed respiratory and metabolic acidosis, because PaCO2 is high and HCO3 is low together.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -161,7 +198,14 @@
   "answer_text": "",
   "explanation": "Loss of gastric HCl leaves excess bicarbonate: high pH, high HCO3 and a near-normal PCO2 is metabolic alkalosis. Respiratory compensation in alkalosis is limited and unreliable.",
   "key_note": "Paper keys disagree: most copies marked B, the compiled copy and one paper marked E (metabolic and respiratory alkalosis). B is the standard answer. The pH was printed as 7.38 in one copy; 7.58 is used as in the other copies.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -179,7 +223,10 @@
   "answer_text": "",
   "explanation": "Mineralocorticoid excess (not deficiency) causes metabolic alkalosis with hypokalaemia; deficiency causes hyperkalaemia and mild acidosis. Vomiting, diuretics and alkali ingestion all cause alkalosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -197,7 +244,10 @@
   "answer_text": "",
   "explanation": "Lactic acidosis results from tissue hypoperfusion or hypoxia, or impaired lactate clearance (metformin). Infection by itself is not a cause unless it progresses to septic shock.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -215,7 +265,10 @@
   "answer_text": "",
   "explanation": "Failing kidneys cannot excrete H+ or regenerate bicarbonate, giving a normal or high anion gap metabolic acidosis.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -234,7 +287,11 @@
   "answer_text": "",
   "explanation": "High pH with low PaCO2 and near-normal bicarbonate is acute respiratory alkalosis from hyperventilation; alkalosis increases albumin binding of calcium, lowering ionised calcium and causing the numbness and tingling.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -252,7 +309,10 @@
   "answer_text": "",
   "explanation": "Volume depletion lowers stroke volume, so heart rate rises to maintain cardiac output; the pulse is fast and low volume.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -271,7 +331,10 @@
   "answer_text": "",
   "explanation": "Dehydration reduces renal perfusion and activates ADH and aldosterone, so urine output falls. The patient will also have tachycardia and hypotension rather than bradycardia or hypertension.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -289,7 +352,14 @@
   "answer_text": "",
   "explanation": "This is hypovolaemic hyponatraemia from GI losses with circulatory compromise. Isotonic saline restores volume, switches off ADH and corrects sodium; hypertonic saline is reserved for severe symptoms such as seizures, and water restriction is for euvolaemic SIADH.",
   "key_note": "Serum sodium was printed as 125 mmHg in the source; read as mmol/L. One copy marked dialysis (unclear mark); correct is normal saline.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -307,7 +377,12 @@
   "answer_text": "",
   "explanation": "Head injury is a classic cause of SIADH, giving euvolaemic hyponatraemia. Normal potassium argues against Addison's disease, and seizures reflect cerebral oedema from the profound hyponatraemia.",
   "key_note": "Sodium was printed in mg/dl in the source; read as mmol/L.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -326,7 +401,14 @@
   "answer_text": "",
   "explanation": "Small cell lung cancer ectopically secretes ADH, causing euvolaemic hyponatraemia with inappropriately concentrated urine. Heart failure, diarrhoea, vomiting and diuretics would give hypervolaemic or hypovolaemic states.",
   "key_note": "The urine sodium value was garbled in the source and has been replaced by 'raised'.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -345,7 +427,11 @@
   "answer_text": "",
   "explanation": "Severe symptomatic hyponatraemia (seizure, reduced consciousness) is an emergency treated with cautious hypertonic (3%) saline, aiming for a rise of no more than 8-10 mmol/L in 24 hours to avoid osmotic demyelination. Fluid restriction and demeclocycline are for chronic asymptomatic SIADH.",
   "key_note": "One paper marked C (hypertonic saline); the other copy had no key. Answer confirmed by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -363,7 +449,13 @@
   "answer_text": "",
   "explanation": "Tall, peaked T waves are the earliest ECG sign of hyperkalaemia, which is common in advanced renal disease, especially with diabetes and ACE inhibitor use.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -380,7 +472,10 @@
   "answer_text": "",
   "explanation": "ACE inhibitors reduce aldosterone, causing potassium retention, and the risk is greatest in CKD and diabetes. Check potassium and creatinine after starting or changing the dose.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -399,7 +494,12 @@
   "answer_text": "",
   "explanation": "Hypokalaemia causes T wave flattening, prominent U waves, ST depression and a prolonged QT(U) interval. Tall T waves and a sine wave are seen in hyperkalaemia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -417,7 +517,10 @@
   "answer_text": "",
   "explanation": "GI losses cause hypokalaemia with muscle weakness; flattened T waves, prominent U waves and ST depression are the characteristic ECG changes.",
   "key_note": "Source ECG (wide QRS) fits hyperkalaemia better; ECG description corrected by reviewer to hypokalaemic changes. Key A unchanged.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -435,7 +538,10 @@
   "answer_text": "",
   "explanation": "Prominent U waves occur in hypokalaemia. Hyperkalaemia gives tall T waves, PR prolongation, P wave flattening, QRS widening and a sine wave.",
   "key_note": "Original option E (small P waves) is also a hyperkalaemia feature, so the question had no true answer; option replaced by reviewer with U waves (hypokalaemia).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -452,7 +558,10 @@
   "answer_text": "",
   "explanation": "Tall, narrow, peaked (tented) T waves are the first ECG change of hyperkalaemia, followed by PR prolongation and QRS widening.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -470,7 +579,13 @@
   "answer_text": "",
   "explanation": "A regular broad complex tachycardia with occasional P waves (AV dissociation) is ventricular tachycardia, here provoked by severe hypokalaemia from GI losses. Bundle branch blocks are conduction patterns, not tachycardias.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -491,7 +606,13 @@
   "answer_text": "",
   "explanation": "In hyperkalaemia with ECG changes, intravenous calcium gluconate comes first: it stabilises the myocardial membrane within minutes but does not lower potassium. Insulin with glucose, salbutamol and dialysis then lower or remove potassium.",
   "key_note": "Glucose-insulin infusion is also a standard measure, but IV calcium is the first priority with ECG changes.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -511,7 +632,14 @@
   "answer_text": "",
   "explanation": "Insulin with glucose drives potassium into cells within 15-30 minutes. Calcium gluconate (to protect the heart) is the first step when ECG changes are present, but it is not offered here.",
   "key_note": "All papers marked glucose and insulin; calcium gluconate would normally be given first for ECG changes but is not among the options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -530,7 +658,10 @@
   "answer_text": "",
   "explanation": "Nebulised salbutamol activates beta-2 receptors and Na-K ATPase, moving potassium into cells. Beta blockers, potassium-sparing diuretics and potassium supplements worsen hyperkalaemia.",
   "key_note": "One copy marked 'Beta blockers inhalation'; correct is the beta agonist (salbutamol), since beta blockers raise potassium.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -547,7 +678,10 @@
   "answer_text": "",
   "explanation": "Insulin with glucose is the most effective rapid potassium-lowering treatment (calcium first if ECG changes). Bicarbonate has a smaller effect and is only an adjunct in severe acidosis.",
   "key_note": "Paper copies disagree: one marked IV glucose and insulin, another marked IV sodium bicarbonate; glucose and insulin is the standard answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -565,7 +699,10 @@
   "answer_text": "",
   "explanation": "Hypercalcaemia causes 'bones, stones, moans and groans': polyuria, constipation (not diarrhoea), nausea, anorexia, peptic ulcer, depression and confusion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -583,7 +720,10 @@
   "answer_text": "",
   "explanation": "Hypercalcaemia causes nephrogenic diabetes insipidus, so polyuria and polydipsia are typical; constipation rather than diarrhoea occurs. Carpopedal spasm and a positive Chvostek's sign are signs of hypocalcaemia.",
   "key_note": "Options written by reviewer; the source gave a garbled option list (one blank) and several of its options (anorexia, peptic ulceration) are also true features. Polyuria was the marked answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -602,7 +742,10 @@
   "answer_text": "",
   "explanation": "Chvostek's sign (facial twitching on tapping the facial nerve) and Trousseau's sign (carpopedal spasm on cuff inflation) are signs of latent tetany in hypocalcaemia. Schamroth's sign is clubbing.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -622,7 +765,11 @@
   "answer_text": "",
   "explanation": "Carpopedal spasm, twitching and Chvostek's sign are signs of tetany from low ionised calcium.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -640,7 +787,12 @@
   "answer_text": "",
   "explanation": "Acute symptomatic hypocalcaemic tetany needs slow IV calcium gluconate (10 ml of 10%) with ECG monitoring; oral calcium is too slow for an acute presentation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -658,7 +810,11 @@
   "answer_text": "",
   "explanation": "Hypercalcaemia shortens the ST segment and hence the QT interval, whereas hypocalcaemia prolongs it. Absent P waves, tall T waves and wide QRS are features of hyperkalaemia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -676,7 +832,10 @@
   "answer_text": "",
   "explanation": "Hypercalcaemia of malignancy causes dehydration through nephrogenic diabetes insipidus, so aggressive IV 0.9% saline rehydration is first. A bisphosphonate (pamidronate or zoledronate) follows once he is rehydrated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -693,6 +852,10 @@
   "answer": "C",
   "explanation": "Repeated antacid (milk-alkali) intake with pH 7.52, raised HCO3 and compensatory raised PaCO2 is metabolic alkalosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  }
 ]

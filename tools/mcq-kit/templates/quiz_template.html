@@ -16,8 +16,10 @@ input,button{font:inherit;font-size:14px;border:1px solid var(--line);background
 input{flex:1 1 140px;min-width:0}
 button{cursor:pointer}
 button.on{background:var(--acc);color:var(--card);border-color:var(--acc)}
-#pick{flex:1 1 100%;text-align:left;display:flex;justify-content:space-between;align-items:center}
-#pick b{font-weight:600}
+#pick,#ypick{flex:1 1 100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:6px;min-width:0}
+#pick>span:first-child,#ypick>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.two #pick,.two #ypick{flex:1 1 40%}
+#pick b,#ypick b{font-weight:600}
 .bar{height:5px;background:var(--line);border-radius:3px;margin-top:8px;overflow:hidden;display:flex}
 .bar i{display:block;height:100%}
 .meta{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);margin-top:5px;gap:8px}
@@ -65,7 +67,7 @@ main{max-width:720px;margin:0 auto;padding:14px 12px 110px}
 <body>
 <header>
  <h1><a href="../index.html" style="text-decoration:none;color:inherit;opacity:.6;font-weight:400;margin-right:8px">&#8249; Home</a>__TITLE__</h1>
- <div class="row"><button id="pick"><span>Topics: <b id="picklbl">All</b></span><span>&#9662;</span></button></div>
+ <div class="row two"><button id="pick"><span>Topics: <b id="picklbl">All</b></span><span>&#9662;</span></button><button id="ypick" hidden><span>Years: <b id="ylbl">All</b></span><span>&#9662;</span></button></div>
  <div class="row" style="margin-top:6px">
   <input id="q" type="search" placeholder="Search questions">
   <button id="shuf">Shuffle</button>
@@ -81,12 +83,17 @@ main{max-width:720px;margin:0 auto;padding:14px 12px 110px}
 </header>
 <main>
  <div class="card" id="card"></div>
- <div class="empty" id="empty" hidden>No questions match. Change the topics or filters.</div>
+ <div class="empty" id="empty" hidden>No questions match. Change the topics, years or filters.</div>
 </main>
 <div class="sheet" id="sheet" hidden><div class="panel">
  <div class="ph"><h2>Choose sections &amp; topics</h2><button id="all">All</button><button id="none">Clear</button></div>
  <div class="plist" id="plist"></div>
  <div class="pf"><button id="done" class="on">Practise <span id="selcnt"></span> MCQs</button></div>
+</div></div>
+<div class="sheet" id="ysheet" hidden><div class="panel">
+ <div class="ph"><h2>Choose past paper years</h2><button id="yall">All</button><button id="ynone">Clear</button></div>
+ <div class="plist" id="ylist"></div>
+ <div class="pf"><button id="ydone" class="on">Practise <span id="yselcnt"></span> MCQs</button></div>
 </div></div>
 <div class="ctl"><div class="row">
  <button id="prev">&#8249; Prev</button>
@@ -113,19 +120,25 @@ const secs=[...new Set(DATA.map(d=>d.s))];
 const tk=d=>d.s+'|'+d.t;
 const allKeys=new Set(DATA.map(tk));
 let sel=new Set(load(SKEY,'[]'));sel.forEach(k=>{if(!allKeys.has(k))sel.delete(k)});
-const inSel=d=>sel.size===0||sel.has(tk(d));
+const inTop=d=>sel.size===0||sel.has(tk(d));
+const YKEY='__KEY___yr_v1';
+const ynum=y=>/^\d{4}$/.test(y);
+const years=[...new Set(DATA.flatMap(d=>d.y||[]))].sort((a,b)=>ynum(a)&&ynum(b)?b-a:ynum(a)?-1:ynum(b)?1:a==='Year not shown'?1:b==='Year not shown'?-1:a<b?-1:1);
+let ysel=new Set(load(YKEY,'[]').filter(y=>years.includes(y)));
+const inYr=d=>ysel.size===0||(d.y||[]).some(y=>ysel.has(y));
+const inSel=d=>inTop(d)&&inYr(d);
 let list=[],i=0,shuffled=false,fNew=false,fWrong=false,fNB=false,session={};
 const open={};
 function topicsOf(s){return [...new Set(DATA.filter(d=>d.s===s).map(d=>d.t))]}
 function cnt(f){return DATA.filter(f).length}
 function renderPanel(){
  $('plist').innerHTML=secs.map((s,si)=>{const ts=topicsOf(s);const on=ts.filter(t=>sel.has(s+'|'+t)).length;
-  return `<div class="sg"><label class="sr"><input type="checkbox" data-s="${si}" ${on===ts.length?'checked':''}>${esc(s)}<span class="cnt">${cnt(d=>d.s===s)}</span><button class="tog" data-o="${si}">${open[si]?'&#9652;':'&#9662;'}</button></label>`+
-  (open[si]?ts.map((t,ti)=>`<label class="tr"><input type="checkbox" data-s="${si}" data-t="${ti}" ${sel.has(s+'|'+t)?'checked':''}>${esc(t)}<span class="cnt">${cnt(d=>d.s===s&&d.t===t)}</span></label>`).join(''):'')+'</div>'}).join('');
+  return `<div class="sg"><label class="sr"><input type="checkbox" data-s="${si}" ${on===ts.length?'checked':''}>${esc(s)}<span class="cnt">${cnt(d=>d.s===s&&inYr(d))}</span><button class="tog" data-o="${si}">${open[si]?'&#9652;':'&#9662;'}</button></label>`+
+  (open[si]?ts.map((t,ti)=>`<label class="tr"><input type="checkbox" data-s="${si}" data-t="${ti}" ${sel.has(s+'|'+t)?'checked':''}>${esc(t)}<span class="cnt">${cnt(d=>d.s===s&&d.t===t&&inYr(d))}</span></label>`).join(''):'')+'</div>'}).join('');
  secs.forEach((s,si)=>{const ts=topicsOf(s);const on=ts.filter(t=>sel.has(s+'|'+t)).length;
   const cb=$('plist').querySelector(`input[data-s="${si}"]:not([data-t])`);cb.indeterminate=on>0&&on<ts.length});
  $('selcnt').textContent=cnt(inSel);label()}
-function label(){if(sel.size===0){$('picklbl').textContent='All ('+DATA.length+')';return}
+function label(){ylabel();if(sel.size===0){$('picklbl').textContent='All ('+cnt(inSel)+')';return}
  const parts=[];secs.forEach(s=>{const ts=topicsOf(s);const on=ts.filter(t=>sel.has(s+'|'+t));
   if(on.length===ts.length)parts.push(s);else on.forEach(t=>parts.push(t))});
  $('picklbl').textContent=(parts.length===0?'None':parts.length<=2?parts.join(' + '):parts.length+' selections')+' ('+cnt(inSel)+')'}
@@ -139,6 +152,18 @@ $('all').onclick=()=>{sel.clear();store(SKEY,[]);renderPanel()};
 $('none').onclick=()=>{sel=new Set(['__none__']);renderPanel()};
 $('done').onclick=()=>{if(sel.has('__none__')){sel.clear();store(SKEY,[])}$('sheet').hidden=true;label();build()};
 $('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('done').click()});
+function ylabel(){const n=[...ysel];$('ylbl').textContent=ysel.size===0?'All':n[0]==='__none__'?'None':n.length<=2?n.join(' + '):n.length+' selected'}
+function renderY(){$('ylist').innerHTML=years.map((y,yi)=>`<label class="sr"><input type="checkbox" data-y="${yi}" ${ysel.has(y)?'checked':''}>${esc(y)}<span class="cnt">${cnt(d=>inTop(d)&&(d.y||[]).includes(y))}</span></label>`).join('')+
+ '<p class="prev">A question asked in several years appears under each of them. Compiled and class files are collections whose papers do not show their own year.</p>';
+ $('yselcnt').textContent=cnt(inSel);ylabel()}
+$('ylist').addEventListener('change',e=>{const y=years[+e.target.dataset.y];ysel.delete('__none__');e.target.checked?ysel.add(y):ysel.delete(y);
+ if(ysel.size===years.length)ysel.clear();store(YKEY,[...ysel]);renderY()});
+$('ypick').onclick=()=>{renderY();$('ysheet').hidden=false};
+$('yall').onclick=()=>{ysel.clear();store(YKEY,[]);renderY()};
+$('ynone').onclick=()=>{ysel=new Set(['__none__']);renderY()};
+$('ydone').onclick=()=>{if(ysel.has('__none__')){ysel.clear();store(YKEY,[])}$('ysheet').hidden=true;label();build()};
+$('ysheet').addEventListener('click',e=>{if(e.target.id==='ysheet')$('ydone').click()});
+if(years.length)$('ypick').hidden=false;
 
 function build(){const q=$('q').value.trim().toLowerCase();
  list=DATA.filter(d=>inSel(d)&&(!fNB||d.n)&&(!fNew||!res[d.id])&&(!fWrong||(res[d.id]&&res[d.id].r==='w'))&&
@@ -155,7 +180,7 @@ function show(){stats();const has=list.length>0;$('empty').hidden=has;$('card').
  if(!has){$('pos').textContent='0 questions';return}
  const d=list[i];$('pos').textContent=`Question ${i+1} of ${list.length}`;
  const picked=session[d.id];const prev=res[d.id];
- let h=`<span class="tag">${esc(d.s)} · ${esc(d.t)}</span>${d.n?' <span class="tag" style="background:#d9f2ee;color:#0f766e">New bank</span>':''}<div class="stem">${esc(d.q)}</div>`;
+ let h=`<span class="tag">${esc(d.s)} · ${esc(d.t)}</span>${d.n?' <span class="tag" style="background:#d9f2ee;color:#0f766e">New bank</span>':''}${(d.y||[]).length?` <span class="tag">Asked: ${esc(d.y.join(', '))}</span>`:''}<div class="stem">${esc(d.q)}</div>`;
  const keys=Object.keys(d.o||{});
  if(keys.length&&d.a){
   h+=keys.map(k=>{let c='';if(picked){if(k===d.a)c='correct';else if(k===picked)c='wrong';else c='dim'}
@@ -183,7 +208,7 @@ $('fNB').onclick=e=>{fNB=!fNB;e.target.classList.toggle('on',fNB);build()};
 $('reset').onclick=()=>{const b=$('reset');if(!b.dataset.arm){b.dataset.arm=1;b.textContent='Tap again to reset';
   setTimeout(()=>{delete b.dataset.arm;b.textContent='Reset'},2500);return}
  delete b.dataset.arm;b.textContent='Reset';DATA.filter(inSel).forEach(d=>delete res[d.id]);store(RKEY,res);build()};
-document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||!$('sheet').hidden)return;
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||!$('sheet').hidden||!$('ysheet').hidden)return;
  const d=list[i];if(!d)return;const key=e.key.toUpperCase();const map={'1':'A','2':'B','3':'C','4':'D','5':'E'};
  const k=map[key]||key;if(d.o&&d.o[k]&&!session[d.id]){const b=document.querySelector(`.opt[data-k="${k}"]`);if(b)b.click()}
  else if(e.key==='ArrowRight'||e.key==='Enter')go(1);else if(e.key==='ArrowLeft')go(-1)});

@@ -15,7 +15,10 @@
   "explanation": "Ultrasound is the investigation of choice for DDH in infants under about 4-6 months because the femoral head is still largely cartilaginous. X-ray becomes useful after ossification of the femoral head epiphysis.",
   "key_note": "",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "explanation": "Achondroplasia (FGFR3 mutation) gives short limbs with a normal trunk and large head, i.e. disproportionate short stature. GH deficiency, constitutional delay and familial short stature are proportionate.",
   "key_note": "Fifth option added by reviewer.",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -52,7 +58,11 @@
   "explanation": "Arthritis lasting more than 6 weeks in a child under 16 with raised inflammatory markers is JIA (here seronegative polyarticular). Rheumatic fever gives migratory, transient arthritis with carditis, and reactive arthritis is self-limiting.",
   "key_note": "",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -70,7 +80,10 @@
   "explanation": "Five or more joints with symmetrical small joint involvement and RF/anti-CCP positivity is polyarticular RF-positive JIA, which resembles adult rheumatoid arthritis.",
   "key_note": "",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -88,7 +101,10 @@
   "explanation": "Quotidian spiking fever, evanescent salmon-pink rash, arthritis, hepatosplenomegaly and neutrophilic leucocytosis characterise systemic-onset JIA (Still disease).",
   "key_note": "",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -106,7 +122,10 @@
   "explanation": "Young girl, ANA positive, few joints and chronic anterior uveitis is the classic picture of oligoarticular JIA.",
   "key_note": "",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -124,7 +143,10 @@
   "explanation": "Chronic asymptomatic anterior uveitis occurs in up to 20-30% of ANA-positive oligoarticular JIA, so regular slit-lamp screening is needed. Pericarditis belongs to systemic-onset JIA.",
   "key_note": "The paper marked C (Pericarditis); correct is B: anterior uveitis is the characteristic complication of oligoarticular JIA. Fifth option added by reviewer.",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -144,7 +166,12 @@
   "explanation": "A malar rash with photosensitivity and arthralgia in an adolescent girl suggests SLE.",
   "key_note": "Fifth option added by reviewer.",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -163,7 +190,11 @@
   "explanation": "ANA is the most sensitive test (over 95%) and is the screening test; a negative ANA virtually excludes SLE. Anti-dsDNA and anti-Smith are specific and are used for confirmation, and anti-dsDNA also tracks activity.",
   "key_note": "Papers marked Anti-dsDNA; the compiled key and standard teaching give ANA as the screening test, anti-dsDNA being a specific confirmatory test. Fifth option added by reviewer.",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -181,7 +212,10 @@
   "explanation": "Anti-Smith is the most specific antibody for SLE, though present in only about 30% of patients. Anti-dsDNA is also highly specific and correlates with nephritis; ANA is sensitive but not specific; anti-histone is typical of drug-induced lupus.",
   "key_note": "The paper marked A (Anti-dsDNA), which is also highly specific; most specific per standard teaching is anti-Smith. Fifth option added by reviewer.",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -199,6 +233,9 @@
   "explanation": "Mild to moderate SLE is treated with corticosteroids plus hydroxychloroquine; cytotoxics such as cyclophosphamide are reserved for severe organ-threatening disease such as class IV nephritis.",
   "key_note": "",
   "answer_text": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  }
 ]

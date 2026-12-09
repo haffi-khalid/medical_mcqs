@@ -14,7 +14,10 @@
   "answer": "B",
   "explanation": "Maternal hyperglycaemia causes fetal hyperinsulinism; after cord clamping the glucose supply stops but insulin stays high, so hypoglycaemia follows within hours.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "C",
   "explanation": "Infants of diabetic mothers have early hypocalcaemia (and hypomagnesaemia) from functional hypoparathyroidism; calcium is the commonest electrolyte problem.",
   "key_note": "Paper circled A (hyperkalaemia), and options B and C both read 'hypokalaemia' (a printing error); the intended answer is hypocalcaemia. Options re-written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -48,7 +54,10 @@
   "answer": "A",
   "explanation": "The commonest and most dangerous problem is hypoglycaemia from hyperinsulinism; feed early, monitor glucose and give IV dextrose if low or symptomatic. Polycythaemia is treated only if symptomatic or if the venous Hct is above 70%.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -65,7 +74,10 @@
   "answer": "A",
   "explanation": "Hyperinsulinism in infants of diabetic mothers causes hypoglycaemia in the first hours of life, the commonest treatable cause of early seizures.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -88,7 +100,13 @@
   "answer": "E",
   "explanation": "Fits within the first hours in a baby of a diabetic mother are hypoglycaemia until proved otherwise; bedside glucose is the first test and treatment is not delayed for other tests. Hypocalcaemia is checked afterwards, as it typically presents at 24 to 72 hours.",
   "key_note": "One source marked serum calcium; blood glucose is correct for seizures at 2 to 6 hours of life.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -105,7 +123,10 @@
   "answer": "B",
   "explanation": "Symptomatic or severe neonatal hypoglycaemia needs an immediate IV bolus of 2 ml/kg of 10% dextrose, then a continuous infusion at 6-8 mg/kg/min.",
   "key_note": "Source gave '2-4 ml/kg of 25% dextrose'; concentrated dextrose should be diluted to 10% in neonates. Options written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -122,7 +143,10 @@
   "answer": "A",
   "explanation": "Every newborn should get vitamin K at birth, as stores are low and breast milk contains little; a single IM dose prevents haemorrhagic disease of the newborn.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -139,7 +163,10 @@
   "answer": "B",
   "explanation": "Vitamin K 1 mg (0.5 mg if under 1.5 kg) is given intramuscularly at birth, as it is the most reliable route for preventing haemorrhagic disease of the newborn.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -157,7 +184,11 @@
   "answer": "C",
   "explanation": "Classic haemorrhagic disease of the newborn (vitamin K deficiency) presents on days 2 to 7 in a healthy, breastfed baby without prophylaxis, with GI, umbilical or skin bleeding, prolonged PT and APTT and normal platelets.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -177,7 +208,11 @@
   "answer": "C",
   "explanation": "Bleeding in a well baby in the first week with prolonged PT and APTT and normal platelets indicates vitamin K deficiency (factors II, VII, IX, X); treat with IV vitamin K.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -194,6 +229,9 @@
   "answer": "C",
   "explanation": "Deficiency of vitamin K dependent factors II, VII, IX and X prolongs both PT and APTT, while the platelet count and fibrinogen remain normal.",
   "key_note": "Paper key C kept; original options C and E both described prolonged PT and APTT, so options were reworded to make C the only correct choice.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  }
 ]

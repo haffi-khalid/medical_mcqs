@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "HbA is alpha2 beta2 (about 97% of adult Hb). HbA2 is alpha2 delta2 (2-3%) and HbF is alpha2 gamma2.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,10 @@
   "answer_text": "",
   "explanation": "Ferritin is the main storage form of iron; haemosiderin is a smaller, insoluble storage form, and transferrin is the transport protein.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -51,7 +57,11 @@
   "answer_text": "",
   "explanation": "G6PD deficiency causes haemolytic anaemia that is normocytic and normochromic (with reticulocytosis), while thalassaemias and iron deficiency are microcytic hypochromic and B12 deficiency is macrocytic.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -73,7 +83,12 @@
   "answer_text": "",
   "explanation": "Cow's milk is poor in bioavailable iron, can cause occult gut blood loss and displaces iron-rich foods, so prolonged milk feeding without weaning is the classic cause of microcytic hypochromic iron deficiency anaemia in toddlers.",
   "key_note": "One paper marked C (Folate deficiency); correct is B: cow's milk feeding with poor weaning and microcytosis points to iron deficiency.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -99,7 +114,13 @@
   "answer_text": "",
   "explanation": "Heavy bottle-milk intake with hypochromic microcytic anaemia and low reticulocytes is iron deficiency, confirmed by low serum ferritin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -118,7 +139,11 @@
   "answer_text": "",
   "explanation": "Raised TIBC with low transferrin saturation and low ferritin is the iron deficiency pattern; in anaemia of chronic disease TIBC is low or normal.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -137,7 +162,10 @@
   "answer_text": "",
   "explanation": "Iron deficiency produces microcytic hypochromic red cells with anisopoikilocytosis (pencil cells).",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -159,7 +187,13 @@
   "answer_text": "",
   "explanation": "Macrocytosis in an infant fed goat's milk without weaning indicates megaloblastic anaemia from folate deficiency.",
   "key_note": "Paper keys for the goat's milk variants disagreed (some marked iron deficiency or vitamin B12 deficiency); correct is folic acid deficiency, the classic goat's milk anaemia teaching.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023",
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -177,7 +211,10 @@
   "answer_text": "",
   "explanation": "Macrocytic anaemia with isolated red cell involvement in an infant on diluted goat's milk is due to folate deficiency, confirmed by serum or red cell folate.",
   "key_note": "The source key marked A (Vitamin B12 levels); correct is B (folic acid levels), as goat's milk is classically folate deficient.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -195,7 +232,10 @@
   "answer_text": "",
   "explanation": "Macrocytic anaemia with a diet deficient in animal-source foods suggests B12 deficiency (folate deficiency is the main alternative when the diet lacks vegetables).",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -214,7 +254,11 @@
   "answer_text": "",
   "explanation": "Phenytoin impairs folate absorption and metabolism, producing macrocytic megaloblastic anaemia that responds to folic acid.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -234,7 +278,12 @@
   "answer_text": "",
   "explanation": "Acute intravascular haemolysis (dark urine, pallor, jaundice) after an oxidant drug in a boy is G6PD deficiency (X-linked); confirm with G6PD assay, ideally after the acute phase.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -252,7 +301,10 @@
   "answer_text": "",
   "explanation": "Oxidant drugs such as primaquine and sulphonamides precipitate haemolysis in G6PD deficiency.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -270,7 +322,10 @@
   "answer_text": "",
   "explanation": "Sulphonamides are oxidant drugs that trigger haemolysis in G6PD-deficient individuals, producing jaundice and anaemia.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -288,7 +343,10 @@
   "answer_text": "",
   "explanation": "Microcytic hypochromic anaemia with hepatosplenomegaly (extramedullary haematopoiesis) points to thalassaemia rather than iron deficiency.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -306,7 +364,10 @@
   "answer_text": "",
   "explanation": "Microcytic anaemia with hepatosplenomegaly in an infant suggests beta thalassaemia major, confirmed by haemoglobin electrophoresis (or HPLC).",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -325,7 +386,11 @@
   "answer_text": "",
   "explanation": "Transfusion dependence with bony changes (thalassaemic facies) and hepatosplenomegaly is beta thalassaemia major, where HbA is absent or minimal, HbF predominates and HbA2 is variable or raised.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -344,7 +409,12 @@
   "answer_text": "",
   "explanation": "In beta thalassaemia major HbA1 is absent (or under about 10%) and HbF is above 90%; residual HbA1 of 20-40% with HbF 60-80% indicates the milder intermedia phenotype.",
   "key_note": "One variant marked E (Beta thalassaemia major); correct is D (intermedia) as HbA1 is absent in the major form.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -362,7 +432,10 @@
   "answer_text": "",
   "explanation": "Intermedia causes organomegaly and anaemia with a milder, largely transfusion-independent course, in contrast to major which presents in the first year and is transfusion dependent.",
   "key_note": "Options written by reviewer; the source gave only the answer. The stem is vague; answer follows the source.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -382,7 +455,12 @@
   "answer_text": "",
   "explanation": "Folic acid is given routinely in thalassaemia major because of increased red cell turnover. Chelation is started only after about 10-20 transfusions or ferritin above 1000 ng/mL, iron must be avoided, and splenectomy is delayed.",
   "key_note": "Flawed question: paper keys marked B (folic acid) while a compiled summary gave A (transfusion) and an AI note D (desferrioxamine). Folic acid is kept as the paper key; transfusion is also defensible if Hb is low.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -401,7 +479,11 @@
   "answer_text": "",
   "explanation": "Deferoxamine (subcutaneous or IV infusion) is the standard chelator; deferasirox is the oral alternative. Penicillamine chelates copper, and hydroxyurea raises HbF.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -420,7 +502,11 @@
   "answer_text": "",
   "explanation": "Haematopoietic stem cell transplantation from an HLA-matched donor is the only curative treatment; transfusion and chelation are supportive.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -438,7 +524,10 @@
   "answer_text": "",
   "explanation": "This is beta thalassaemia major; management is regular transfusion to keep pre-transfusion Hb above about 9-10 g/dL, with chelation and folic acid. Oral iron is contraindicated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -460,7 +549,11 @@
   "answer_text": "",
   "explanation": "Thalassaemia major is autosomal recessive: two carrier parents have a 25% risk of an affected child in every pregnancy (50% carrier, 25% normal), independent of previous children.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -478,7 +571,11 @@
   "answer_text": "",
   "explanation": "Severe haemophilia has factor activity below 1% (spontaneous bleeds), moderate 1-5% and mild above 5%.",
   "key_note": "Some papers listed only four options; options were revised by the reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -494,7 +591,10 @@
   "answer_text": "",
   "explanation": "Haemarthrosis is the commonest bleed and cause of crippling arthropathy, but intracranial haemorrhage is the leading cause of death in haemophilia.",
   "key_note": "Source stem asked for 'definitive complications' and gave only three options; reworded to the most serious complication.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -513,7 +613,11 @@
   "answer_text": "",
   "explanation": "X-linked recessive inheritance through the maternal line with haemarthrosis and bruising on starting to walk indicates haemophilia A.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -532,7 +636,11 @@
   "answer_text": "",
   "explanation": "Haemarthrosis with isolated prolonged APTT and normal PT and bleeding time in a boy is haemophilia (A is about 80-85%, B is Christmas disease). Normal bleeding time and PT exclude vWD, DIC and ITP.",
   "key_note": "Haemophilia A was marked; haemophilia B has an identical coagulation profile and needs factor assay to separate.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -551,7 +659,11 @@
   "answer_text": "",
   "explanation": "Haemophilia A and B affect the intrinsic pathway, giving isolated prolonged APTT with normal PT, platelet count and bleeding time.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -569,7 +681,10 @@
   "answer_text": "",
   "explanation": "Prolonged APTT with normal PT and platelets in a boy with haemarthrosis suggests haemophilia; specific factor VIII and IX assays identify the deficient factor and severity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -590,7 +705,12 @@
   "answer_text": "",
   "explanation": "Haemarthrosis in haemophilia A needs prompt factor VIII replacement, with rest, ice, compression and elevation. FFP gives inadequate factor levels and desmopressin is only for mild disease.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -608,7 +728,10 @@
   "answer_text": "",
   "explanation": "Haemophilia A and B are X-linked recessive, so males are affected and females are usually carriers.",
   "key_note": "Source stem was incomplete ('car accident victim has bleeding problems'); reworded to the haemophilia inheritance point it tests.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -626,7 +749,10 @@
   "answer_text": "",
   "explanation": "von Willebrand factor carries and stabilises factor VIII, so its deficiency lowers factor VIII and prolongs the APTT in addition to impairing platelet adhesion.",
   "key_note": "The paper marked D (Factor XI); correct is B (Factor VIII).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -647,7 +773,13 @@
   "answer_text": "",
   "explanation": "Most vWD (types 1 and 2) is autosomal dominant; only type 3, the severe form, is autosomal recessive.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -667,7 +799,12 @@
   "answer_text": "",
   "explanation": "Mucocutaneous bleeding with prolonged APTT in a girl (autosomal inheritance) indicates vWD, the commonest inherited bleeding disorder. ITP would have a low platelet count and normal APTT.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -685,7 +822,10 @@
   "answer_text": "",
   "explanation": "In type 2B vWD the abnormal vWF binds platelets spontaneously, and DDAVP releases more of it, worsening thrombocytopenia; DDAVP is therefore avoided.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -707,7 +847,13 @@
   "answer_text": "",
   "explanation": "Sudden petechiae and bruising in a well child after a viral illness with isolated thrombocytopenia and no organomegaly is acute ITP. HSP has a normal platelet count, and leukaemia gives organomegaly and other cytopenias.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -725,7 +871,10 @@
   "answer_text": "",
   "explanation": "ITP is an acquired autoimmune disease in which antiplatelet antibodies cause platelet destruction in the spleen; it is not inherited.",
   "key_note": "Source stem asked for the 'mode of transmission'; reworded.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -745,7 +894,10 @@
   "answer_text": "",
   "explanation": "Acute ITP is treated with prednisolone or IVIG when bleeding is significant or platelets are very low; platelets are given only for life-threatening bleeding, and splenectomy is for chronic refractory ITP.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -763,7 +915,10 @@
   "answer_text": "",
   "explanation": "Organomegaly, lymphadenopathy, bone pain or other cytopenias are atypical for ITP and suggest leukaemia or marrow failure, needing marrow examination.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -781,7 +936,10 @@
   "answer_text": "",
   "explanation": "Splenectomy predisposes to overwhelming infection by encapsulated organisms, so pneumococcal, Hib and meningococcal vaccines are given at least 2 weeks beforehand, with penicillin prophylaxis afterwards.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -799,7 +957,10 @@
   "answer_text": "",
   "explanation": "Bleeding with retinal haemorrhages reflects marked thrombocytopenia and anaemia from marrow infiltration in acute leukaemia.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -818,6 +979,10 @@
   "answer_text": "",
   "explanation": "Pancytopenia in a child suggests aplastic anaemia or leukaemia, and marrow aspiration and biopsy establish the diagnosis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  }
 ]

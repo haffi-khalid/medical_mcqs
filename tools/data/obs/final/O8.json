@@ -14,7 +14,10 @@
   "answer": "E",
   "explanation": "Preterm labour is labour before 37 completed weeks, counted from the age of viability (24 weeks in the UK teaching of Ten Teachers).",
   "key_note": "Keyed E in the papers; strictly the upper limit is 36+6 weeks (before 37 weeks), so option E is loosely worded, but it is the intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -32,7 +35,11 @@
   "answer": "B",
   "explanation": "A previous spontaneous preterm birth is the strongest single predictor of recurrence (risk 15-40%, rising with number and earliness of earlier events).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -53,7 +60,13 @@
   "answer": "A",
   "explanation": "Bacterial vaginosis (altered vaginal flora with ascending infection and inflammatory prostaglandin release) is strongly linked to preterm labour; the TORCH infections cause congenital anomalies rather than preterm labour.",
   "key_note": "Only one paper, which keyed B (Bacterial vaginosis); PROM is also a common precipitant, but B is the keyed answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2021",
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -70,7 +83,11 @@
   "answer": "C",
   "explanation": "Bacterial vaginosis is associated with PPROM, preterm labour, chorioamnionitis and late miscarriage. Neonatal ophthalmia is due to gonococcus or chlamydia.",
   "key_note": "One paper's version also listed 'preterm labour and chorioamnionitis' as an option and keyed PPROM; both are recognised associations, PPROM is the keyed answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -87,7 +104,10 @@
   "answer": "B",
   "explanation": "Previous cervical trauma (difficult instrumental delivery, conisation, forceful dilatation) causes cervical weakness and predisposes to preterm delivery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -104,7 +124,11 @@
   "answer": "A",
   "explanation": "Painless cervical dilatation in the second trimester after cone biopsy is classic cervical insufficiency from loss of cervical tissue.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -121,7 +145,10 @@
   "answer": "C",
   "explanation": "Recurrent painless second-trimester loss is the hallmark of cervical incompetence; chromosomal and endocrine causes act earlier and usually with bleeding or pain.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -139,7 +166,12 @@
   "answer": "A",
   "explanation": "Regular contractions with cervical dilatation and a mucoid show before 37 weeks indicate threatened or established preterm labour.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -156,7 +188,14 @@
   "answer": "D",
   "explanation": "Preterm labour needs regular contractions with progressive cervical change (dilatation or effacement); symptoms alone, such as pressure, backache or cramps, are non-specific.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -173,7 +212,11 @@
   "answer": "D",
   "explanation": "Transvaginal cervical length (or fetal fibronectin) is the best predictor of delivery within days; a long cervix (more than 30 mm) is strongly reassuring.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -190,7 +233,10 @@
   "answer": "B",
   "explanation": "A cervical length of 2.5 cm or less (below the 10th centile) is a short cervix and carries a markedly raised risk of spontaneous preterm birth.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -208,7 +254,12 @@
   "answer": "B",
   "explanation": "Fetal fibronectin in cervicovaginal secretions (a test mainly useful for its high negative predictive value between 24 and 34 weeks) helps confirm or exclude preterm labour; nitrazine detects liquor in PROM.",
   "key_note": "One paper marked B; the other copy was unmarked.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -225,7 +276,12 @@
   "answer": "E",
   "explanation": "A positive fetal fibronectin with symptoms and contractions at 33 weeks means a raised risk of delivery: admit, give antenatal steroids for lung maturity and tocolysis to gain time for the steroids to act.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -242,7 +298,12 @@
   "answer": "A",
   "explanation": "A negative fetal fibronectin has a negative predictive value above 95% for delivery within 7 days, so she can be reassured and sent home.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -259,7 +320,10 @@
   "answer": "E",
   "explanation": "Transvaginal ultrasound measures cervical length most accurately, especially in obese women where the transabdominal view is poor.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -276,7 +340,10 @@
   "answer": "A",
   "explanation": "With a history of spontaneous preterm birth, cervical length surveillance from 16 weeks identifies a short cervix, so that progesterone or cerclage is offered only where indicated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -293,7 +360,12 @@
   "answer": "B",
   "explanation": "History-indicated (elective) cervical cerclage is placed at 12-14 weeks for women with a history of recurrent preterm births or second-trimester losses from cervical weakness.",
   "key_note": "Variants differed on option E (cervical cap or abdominal cerclage); all marked cerclage.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -311,7 +383,12 @@
   "answer": "B",
   "explanation": "Recurrent painless-onset second-trimester losses and early preterm births justify history-indicated cervical cerclage at 12-16 weeks.",
   "key_note": "Paper key marked B (twin pregnancy); correct is C, as twins alone are not an indication for cerclage.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -328,7 +405,10 @@
   "answer": "E",
   "explanation": "A short cervix (about 25 mm or less) with a closed os and no history of preterm birth is treated with vaginal progesterone; cerclage is reserved for previous second-trimester loss or preterm birth with a short cervix.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -345,7 +425,10 @@
   "answer": "C",
   "explanation": "Screening and treating asymptomatic bacteriuria reduces pyelonephritis and preterm birth; bed rest, maintenance tocolysis and routine antibiotics with intact membranes are of no proven benefit.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -366,7 +449,12 @@
   "answer": "A",
   "explanation": "In established preterm labour before 34 weeks, antenatal corticosteroids are the priority; oxytocin would worsen the situation and caesarean is not indicated by prematurity alone.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -384,7 +472,11 @@
   "answer": "A",
   "explanation": "Steroids for lung maturity plus short-term tocolysis (nifedipine) to allow time for steroid effect and transfer is standard for threatened preterm labour at 31 weeks with intact membranes.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -401,7 +493,11 @@
   "answer": "B",
   "explanation": "With no contraindication to tocolysis, nifedipine is given to delay delivery by 24-48 hours so that steroids can take effect.",
   "key_note": "Flawed question: steroids (A) are equally essential and one paper circled A; the printed key is B (tocolysis), which is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -418,7 +514,13 @@
   "answer": "C",
   "explanation": "Betamethasone accelerates fetal type II pneumocyte maturation and surfactant production, reducing respiratory distress syndrome.",
   "key_note": "One paper key marked E (fetal brain development); correct is C, lung maturity, as the principal purpose of antenatal steroids.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -437,7 +539,15 @@
   "answer": "C",
   "explanation": "Nifedipine is first-line tocolytic: as effective as other agents, oral, with fewer maternal side effects than beta agonists. Atosiban is an alternative.",
   "key_note": "One paper keyed D (atosiban); most keyed C, nifedipine, which is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2021",
+   "2024",
+   "2025",
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -454,7 +564,10 @@
   "answer": "A",
   "explanation": "Atosiban (oxytocin receptor antagonist) has efficacy similar to nifedipine and the fewest maternal side effects.",
   "key_note": "One paper circled calcium channel blockers; the key is atosiban for the best side-effect profile, although nifedipine is the usual first-line agent.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -472,7 +585,11 @@
   "answer": "B",
   "explanation": "Vasodilatation from nifedipine causes headache and flushing most commonly; hypotension can occur but is less frequent.",
   "key_note": "Two papers disagreed (headache vs hypotension); headache is the most common side effect of nifedipine and was listed as an option, so B is kept. Where headache is not offered, hypotension is the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -489,7 +606,10 @@
   "answer": "B",
   "explanation": "Ritodrine crosses the placenta and causes fetal tachycardia (and maternal tachycardia); normal variability argues against fetal hypoxia or infection.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -506,7 +626,10 @@
   "answer": "B",
   "explanation": "In-utero transfer is safest; give the first steroid dose and tocolysis to delay delivery during transfer to a centre with NICU facilities.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -523,7 +646,11 @@
   "answer": "C",
   "explanation": "Preterm footling breech with advanced labour and a uterine scar carries a high risk of cord prolapse and head entrapment, so emergency caesarean is indicated; labour is too advanced to suppress.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -540,6 +667,11 @@
   "answer": "B",
   "explanation": "Antepartum bleeding at 28 weeks needs placenta praevia excluded by ultrasound before any digital vaginal examination.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2021",
+   "Year not shown"
+  ]
  }
 ]

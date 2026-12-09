@@ -14,7 +14,10 @@
   "answer_text": "",
   "explanation": "Nephrotic syndrome is heavy proteinuria (over 40 mg/m2/h), hypoalbuminaemia (under 2.5 g/dl), oedema and hyperlipidaemia. Haematuria and hypertension suggest nephritic syndrome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -32,7 +35,10 @@
   "answer_text": "",
   "explanation": "Minimal change disease causes about 80-85% of nephrotic syndrome in children under 10 years and responds to steroids.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -50,7 +56,10 @@
   "answer_text": "",
   "explanation": "A urine protein/creatinine ratio above 2 (over 200 mg/mmol) with oedema is nephrotic-range proteinuria.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -68,7 +77,10 @@
   "answer_text": "",
   "explanation": "The urinary protein/creatinine ratio quantifies nephrotic-range proteinuria, the defining feature. Albumin and cholesterol are supportive.",
   "key_note": "Debatable (urine R/E or serum albumin are also useful); the paper key D is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -86,7 +98,10 @@
   "answer_text": "",
   "explanation": "Quantifying proteinuria (24-hour collection, or spot protein/creatinine ratio) confirms nephrotic-range proteinuria.",
   "key_note": "Source stem was incomplete; rewritten around the source answer (24-hour urine protein). Options written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -105,7 +120,11 @@
   "answer_text": "",
   "explanation": "Minimal change disease is steroid-sensitive; oral prednisolone 2 mg/kg/day for 6 weeks then alternate days is the first-line treatment.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -124,7 +143,11 @@
   "answer_text": "",
   "explanation": "Nephrotic children have low IgG and complement deficiency, so spontaneous bacterial peritonitis is mainly due to Streptococcus pneumoniae.",
   "key_note": "One paper key marked E (Shigella); correct is B, pneumococcus.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -142,7 +165,10 @@
   "answer_text": "",
   "explanation": "Nephrotic syndrome is hypercoagulable (urinary loss of antithrombin III), causing venous thrombosis such as renal vein or deep vein thrombosis.",
   "key_note": "One paper key marked E (spontaneous bacterial peritonitis); correct is thrombosis, which fits the calf swelling. Option D reworded to cover deep vein thrombosis.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -162,7 +188,12 @@
   "answer_text": "",
   "explanation": "A latent period of 1-3 weeks after pharyngitis (3-6 weeks after skin infection) followed by nephritic syndrome is post-streptococcal glomerulonephritis. IgA nephropathy follows infection within 1-2 days.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -180,7 +211,10 @@
   "answer_text": "",
   "explanation": "Post-streptococcal glomerulonephritis shows haematuria with RBC casts and mild proteinuria.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -198,7 +232,10 @@
   "answer_text": "",
   "explanation": "After skin infection (pyoderma) the ASO response is poor, whereas anti-DNase B rises after both pharyngeal and skin infection.",
   "key_note": "Both source papers marked A (ASO); changed to B because the history is pyoderma, where anti-DNase B is the recommended test.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -216,7 +253,10 @@
   "answer_text": "",
   "explanation": "Transient low C3 (returning to normal by 6-8 weeks) is the hallmark of PSGN; ASO only shows recent streptococcal exposure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -234,7 +274,10 @@
   "answer_text": "",
   "explanation": "Hypertension drives the major complications (encephalopathy, heart failure) of acute glomerulonephritis, so BP must be monitored closely.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -253,7 +296,11 @@
   "answer_text": "",
   "explanation": "Salt and water retention causes circulatory congestion and cardiac failure, the commonest complication of acute glomerulonephritis; hypertensive encephalopathy is the most serious.",
   "key_note": "Some paper keys marked B (hypertensive encephalopathy); the two keyed versions of the full question marked A, which is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -271,7 +318,10 @@
   "answer_text": "",
   "explanation": "Severe hypertension in acute glomerulonephritis can cause hypertensive encephalopathy (headache, vomiting, fits, visual disturbance).",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -290,7 +340,11 @@
   "answer_text": "",
   "explanation": "The triad of microangiopathic haemolytic anaemia, thrombocytopenia and acute renal failure after diarrhoea is haemolytic uraemic syndrome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -311,7 +365,12 @@
   "answer_text": "",
   "explanation": "Palpable purpura, arthritis, abdominal pain and renal involvement (haematuria) form the HSP tetrad.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -329,7 +388,10 @@
   "answer_text": "",
   "explanation": "Renal involvement in HSP presents as haematuria with or without proteinuria and determines long-term prognosis.",
   "key_note": "Source stem was vague; rewritten around the source answer, haematuria. Options written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -346,7 +408,10 @@
   "answer_text": "",
   "explanation": "New wetting with urgency and frequency in a toilet-trained child is lower UTI (cystitis); confirm with urine culture.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -364,7 +429,10 @@
   "answer_text": "",
   "explanation": "Urine routine examination (with culture) is the first test to screen for UTI.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2024"
+  ]
  },
  {
   "cids": [
@@ -382,7 +450,10 @@
   "answer_text": "",
   "explanation": "E. coli causes 80-90% of childhood UTI.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -400,7 +471,10 @@
   "answer_text": "",
   "explanation": "Fever, flank pain and WBC casts indicate renal parenchymal infection, acute pyelonephritis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -418,7 +492,10 @@
   "answer_text": "",
   "explanation": "Fever, abdominal pain, pyuria and positive nitrite indicate UTI; the mild proteinuria and haematuria accompany infection.",
   "key_note": "One paper key marked A (acute glomerulonephritis); correct is E, because nitrite positivity and pyuria point to infection.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -437,7 +514,11 @@
   "answer_text": "",
   "explanation": "A weak stream in a boy with recurrent UTI suggests posterior urethral valves or reflux; MCUG shows urethral anatomy and reflux.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -455,7 +536,10 @@
   "answer_text": "",
   "explanation": "Prerenal failure from dehydration is the commonest cause overall; HUS is the commonest intrinsic cause in young children.",
   "key_note": "One paper marked A (HUS); both are taught, but prerenal azotaemia from dehydration is overall commonest, so D is kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -475,7 +559,11 @@
   "answer_text": "",
   "explanation": "Anuria with raised urea and creatinine after gastroenteritis and dehydration is prerenal acute kidney injury. HUS would need anaemia and thrombocytopenia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -493,7 +581,10 @@
   "answer_text": "",
   "explanation": "Oliguria with oedema after resuscitation indicates fluid overload, so stop further fluids and give a furosemide challenge.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -510,7 +601,10 @@
   "answer_text": "",
   "explanation": "Hyperkalaemia causes fatal arrhythmias in oliguric AKI and is treated urgently with calcium gluconate, insulin-dextrose and salbutamol.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -528,7 +622,10 @@
   "answer_text": "",
   "explanation": "Dialysis is indicated for refractory hyperkalaemia, acidosis, fluid overload and uraemic complications; hypocalcaemia is corrected with calcium.",
   "key_note": "Stem reworded as an EXCEPT question around the source answer, hypocalcaemia. Options written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -547,7 +644,11 @@
   "answer_text": "",
   "explanation": "Failing kidneys retain acid and potassium, giving metabolic acidosis and hyperkalaemia (with hyperphosphataemia and hypocalcaemia).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -565,7 +666,10 @@
   "answer_text": "",
   "explanation": "Potassium-rich fruits and vegetables such as bananas, tomatoes and oranges should be restricted in hyperkalaemic CKD.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -583,7 +687,10 @@
   "answer_text": "",
   "explanation": "Normocytic normochromic anaemia in chronic kidney disease results from reduced renal erythropoietin production.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -602,7 +709,11 @@
   "answer_text": "",
   "explanation": "Anaemia of CKD is due to erythropoietin deficiency and is treated with recombinant erythropoietin (with iron supplementation if deficient).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -620,7 +731,10 @@
   "answer_text": "",
   "explanation": "Breathlessness with a clear chest and no oedema is Kussmaul (acidotic) breathing from uraemic metabolic acidosis, relieved by sodium bicarbonate.",
   "key_note": "One AI-generated key marked B (furosemide); correct is E, as there is no sign of fluid overload.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -638,7 +752,10 @@
   "answer_text": "",
   "explanation": "IV calcium gluconate stabilises the myocardial membrane within minutes in hyperkalaemia with ECG changes; dialysis follows.",
   "key_note": "Options written by reviewer to cover the two options given in the source.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -656,6 +773,9 @@
   "answer_text": "",
   "explanation": "Urine culture with colony count is the definitive test for UTI; urinalysis only supports it.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  }
 ]

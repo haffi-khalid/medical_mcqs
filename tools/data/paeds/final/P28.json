@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "Gastric emptying (lavage or emesis) is contraindicated in hydrocarbon ingestion because of aspiration risk; observe for respiratory symptoms and obtain a chest X-ray.",
   "key_note": "Option E added by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -36,7 +39,11 @@
   "answer_text": "",
   "explanation": "Kerosene is a low-viscosity hydrocarbon that is aspirated, causing chemical pneumonitis, usually with basal (right lower lobe) infiltrates; it is not primarily infective.",
   "key_note": "Option E added by reviewer where the source listed four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -55,7 +62,11 @@
   "answer_text": "",
   "explanation": "Management of hydrocarbon pneumonitis is supportive (oxygen, ventilation if needed); decontamination is contraindicated and antibiotics and steroids are not routinely indicated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -75,7 +86,12 @@
   "answer_text": "",
   "explanation": "N-acetylcysteine replenishes glutathione and is the antidote for paracetamol toxicity; it is effective even late, but best within 8-10 hours, so at 12 hours charcoal and lavage no longer help.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -93,7 +109,10 @@
   "answer_text": "",
   "explanation": "With a massive or uncertain ingestion and symptoms, NAC should not be delayed; a 4-hour level can be plotted on the nomogram but treatment is started early and stopped if the level is safe.",
   "key_note": "Defensible alternative is B (check level); the paper key E is kept as NAC should not be delayed in a symptomatic large ingestion.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -111,7 +130,10 @@
   "answer_text": "",
   "explanation": "Symptomatic iron poisoning with shock or acidosis needs IV deferoxamine as the chelator; charcoal does not bind iron.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -130,7 +152,11 @@
   "answer_text": "",
   "explanation": "Iron causes corrosive gastrointestinal injury with vomiting, haematemesis, diarrhoea and abdominal pain in the first phase.",
   "key_note": "Option E added by reviewer where the source listed four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -149,7 +175,11 @@
   "answer_text": "",
   "explanation": "Salicylate stimulates the respiratory centre (hyperventilation), uncouples oxidative phosphorylation (fever) and causes vomiting with metabolic acidosis.",
   "key_note": "Option E added by reviewer where the source listed four options.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -167,7 +197,10 @@
   "answer_text": "",
   "explanation": "Cholinergic excess gives miosis, bradycardia, salivation, bronchorrhoea and seizures.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -185,7 +218,10 @@
   "answer_text": "",
   "explanation": "Atropine blocks muscarinic effects and is the first-line antidote, titrated to drying of secretions.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -203,6 +239,9 @@
   "answer_text": "",
   "explanation": "Pralidoxime reactivates phosphorylated cholinesterase (before enzyme ageing) and is given alongside atropine, which treats the muscarinic symptoms.",
   "key_note": "Options written by reviewer; the source gave only the answer. Stem reworded to ask for the enzyme reactivator, since atropine is the first-line antidote.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  }
 ]

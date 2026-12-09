@@ -14,7 +14,10 @@
   "answer": "E",
   "explanation": "Per NICE/RCOG: mild is 140-149/90-99, moderate 150-159/100-109, and severe is 160/110 or above. The other options mix up the bands.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,12 @@
   "answer": "B",
   "explanation": "Hypertension is confirmed by two readings at least 4 hours apart in a woman previously normotensive.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -49,7 +57,12 @@
   "answer": "E",
   "explanation": "Significant proteinuria is 300 mg or more in 24 hours (equivalent to a protein:creatinine ratio of 30 mg/mmol or more).",
   "key_note": "One paper's stem said 'eclampsia'; the intended label is pre-eclampsia (eclampsia means seizures).",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -71,7 +84,13 @@
   "answer": "E",
   "explanation": "New hypertension after 20 weeks with significant proteinuria is pre-eclampsia. No fits means not eclampsia; no haemolysis or low platelets means not HELLP.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -88,7 +107,10 @@
   "answer": "D",
   "explanation": "New hypertension after 20 weeks without proteinuria is gestational (pregnancy-induced) hypertension.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -105,7 +127,11 @@
   "answer": "D",
   "explanation": "New proteinuria (or other organ dysfunction) after 20 weeks in a woman with pre-existing hypertension is superimposed pre-eclampsia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -123,7 +149,12 @@
   "answer": "E",
   "explanation": "A single raised reading must be confirmed by repeating after about 4 hours before labelling hypertension; there is no urgency at 145/95 without proteinuria.",
   "key_note": "Some paper keys marked A (start antihypertensive); correct is B, confirm the BP by a repeat reading first.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -140,7 +171,11 @@
   "answer": "E",
   "explanation": "Hydralazine, labetalol and methyldopa treat hypertension and aspirin prevents pre-eclampsia in high-risk women; ranitidine plays no role.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -157,7 +192,11 @@
   "answer": "A",
   "explanation": "Pre-eclampsia complicates a small minority of pregnancies, about 2-3% in the standard teaching key used here.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -174,7 +213,12 @@
   "answer": "D",
   "explanation": "Renal disease, SLE, chronic hypertension and multiple pregnancy are recognised risk factors; thyroid disease is not.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -192,7 +236,13 @@
   "answer": "E",
   "explanation": "The renal lesion of pre-eclampsia is glomerular endotheliosis (swollen endothelial cells), which makes the filter leaky and reduces GFR.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -210,7 +260,12 @@
   "answer": "D",
   "explanation": "Normal pregnancy lowers plasma creatinine (below about 70 micromol/L); a creatinine at non-pregnant levels signals renal involvement, so it is the practical test.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -227,7 +282,11 @@
   "answer": "B",
   "explanation": "Abnormal uterine artery Doppler (notching, high resistance) reflects failed trophoblast invasion and predicts pre-eclampsia and IUGR.",
   "key_note": "One paper key marked C (middle cerebral artery Doppler); correct is B, uterine artery Doppler.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -246,7 +305,12 @@
   "answer": "D",
   "explanation": "Previous early-onset severe pre-eclampsia is a high-risk factor, so start low-dose aspirin from 12 weeks until delivery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -263,7 +327,10 @@
   "answer": "B",
   "explanation": "A diastolic BP of 110 mmHg or more needs antihypertensive treatment (labetalol first line); elective caesarean, home monitoring alone or extra salt are inappropriate.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -282,7 +349,12 @@
   "answer": "B",
   "explanation": "Labetalol is the first-line oral agent in pregnancy (NICE/RCOG); nifedipine or methyldopa are alternatives, and atenolol is avoided because of fetal growth restriction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -299,7 +371,10 @@
   "answer": "B",
   "explanation": "Diuretics such as spironolactone are avoided in pre-eclampsia because plasma volume is already contracted; spironolactone is also anti-androgenic to a male fetus.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -316,7 +391,10 @@
   "answer": "B",
   "explanation": "Beta-blockers, particularly atenolol, are associated with fetal growth restriction, and chronic hypertension itself impairs placental perfusion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -333,7 +411,10 @@
   "answer": "B",
   "explanation": "Poor placentation in pre-eclampsia causes uteroplacental insufficiency and fetal growth restriction.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -350,7 +431,11 @@
   "answer": "C",
   "explanation": "Hypertensive disease reduces uteroplacental flow causing growth restriction; the lie is longitudinal and no other cause is suggested.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -367,7 +452,10 @@
   "answer": "A",
   "explanation": "With delivery planned for severe fetal compromise, antenatal corticosteroids are given for lung maturity; magnesium neuroprotection is for under 30-32 weeks and antibiotics are not indicated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -384,7 +472,12 @@
   "answer": "D",
   "explanation": "Pre-eclampsia is defined by hypertension plus proteinuria, so a urine protein test is done first (dipstick, then quantification).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -402,7 +495,12 @@
   "answer": "D",
   "explanation": "Dipstick proteinuria is quantified, classically by a 24-hour urine collection (a spot protein:creatinine ratio is the modern quicker alternative).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -419,7 +517,10 @@
   "answer": "B",
   "explanation": "A spot protein:creatinine ratio (30 mg/mmol or more is significant) is quick and correlates well with 24-hour excretion.",
   "key_note": "One paper marked both B and C; correct is B.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022"
+  ]
  },
  {
   "cids": [
@@ -437,7 +538,11 @@
   "answer": "A",
   "explanation": "Visual disturbance, severe headache and epigastric pain are warning symptoms of impending eclampsia; ankle oedema, nocturia and heartburn are common in normal pregnancy.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -455,7 +560,11 @@
   "answer": "A",
   "explanation": "Severe hypertension predisposes to placental abruption (and eclampsia, stroke and HELLP); the other options are unrelated.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -473,7 +582,11 @@
   "answer": "A",
   "explanation": "Headache, visual symptoms and brisk reflexes herald imminent eclampsia (seizures); there are no haemolysis, liver or bleeding features.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -490,7 +603,10 @@
   "answer": "E",
   "explanation": "BP of 160/110 or more with proteinuria and symptoms is severe pre-eclampsia, which carries a risk of imminent eclampsia.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -508,7 +624,11 @@
   "answer": "A",
   "explanation": "Eclampsia is the occurrence of generalised tonic-clonic seizures in a woman with pre-eclampsia; the other features are warning signs.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -525,7 +645,10 @@
   "answer": "B",
   "explanation": "Most eclamptic fits are antepartum (about half, in the third trimester), with roughly 20% intrapartum and 25-30% postpartum.",
   "key_note": "Source paper marked D (within 24 hours after delivery); correct is B, as antepartum fits are the commonest.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -542,7 +665,11 @@
   "answer": "D",
   "explanation": "Seizures in a woman with pre-eclampsia are eclampsia until proven otherwise, and it may occur postnatally.",
   "key_note": "Not marked on one copy; other copies marked D.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -559,7 +686,12 @@
   "answer": "A",
   "explanation": "Severe pre-eclampsia causes placental insufficiency and fetal death; oligohydramnios is a result, not the cause.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Compiled file 2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -576,7 +708,12 @@
   "answer": "A",
   "explanation": "HELLP stands for Haemolysis, Elevated Liver enzymes, Low Platelets.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -593,7 +730,11 @@
   "answer": "C",
   "explanation": "Epigastric or RUQ pain in pre-eclampsia reflects hepatic involvement and should prompt a search for HELLP.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -613,7 +754,15 @@
   "answer": "C",
   "explanation": "Hypertension and proteinuria with anaemia (haemolysis), raised ALT and thrombocytopenia is HELLP syndrome.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2025",
+   "Compiled file 2022",
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -632,7 +781,12 @@
   "answer": "E",
   "explanation": "Hypertension with proteinuria and only mildly raised transaminases, normal Hb and platelets above 100,000 is pre-eclampsia, not yet HELLP (which needs haemolysis and platelets below 100,000).",
   "key_note": "One paper key marked A (HELLP syndrome); correct is pre-eclampsia, since platelets and Hb are normal.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -649,7 +803,10 @@
   "answer": "A",
   "explanation": "Jaundice, hypoglycaemia, coagulopathy (INR 4), encephalopathy and very high transaminases with only mild hypertension indicate acute fatty liver of pregnancy.",
   "key_note": "Paper marked D (pre-eclampsia); correct is A, acute fatty liver of pregnancy, given hypoglycaemia, INR 4 and marked hepatic failure.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -671,7 +828,15 @@
   "answer": "C",
   "explanation": "NICE recommends labetalol as first-line treatment for severe hypertension in pregnancy (nifedipine or hydralazine are alternatives).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2021",
+   "2024",
+   "2025",
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -688,7 +853,10 @@
   "answer": "D",
   "explanation": "The Magpie trial showed about 58% reduction in eclampsia with magnesium sulphate; it is superior to phenytoin, is given for severe disease, and calcium gluconate is the antidote.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -713,7 +881,16 @@
   "answer": "E",
   "explanation": "Severe pre-eclampsia with neurological symptoms needs magnesium sulphate immediately to prevent eclampsia, along with BP control.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2022",
+   "2024",
+   "2025",
+   "2026",
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -730,7 +907,10 @@
   "answer": "D",
   "explanation": "Delivery of the placenta is the only cure; at 37 weeks with severe disease the woman is stabilised and then delivered.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -747,7 +927,10 @@
   "answer": "C",
   "explanation": "Severe hypertension is treated urgently with labetalol to prevent stroke; steroids are not needed at 36 weeks, diuretics are harmful, and aspirin is preventive only.",
   "key_note": "Magnesium sulphate (also indicated) is not among the options; the marked answer, labetalol, is the best of those offered.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -764,7 +947,11 @@
   "answer": "C",
   "explanation": "Ergometrine causes vasoconstriction and can precipitate a hypertensive crisis; oxytocin is used for the third stage in hypertensive women.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -783,7 +970,13 @@
   "answer": "A",
   "explanation": "Loss of patellar reflexes appears first (at about 8-10 mmol/L), before respiratory depression and cardiac arrest, so reflexes are checked hourly.",
   "key_note": "One paper key marked dyspnoea; correct is loss of deep tendon reflexes.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2025",
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -800,7 +993,10 @@
   "answer": "C",
   "explanation": "10 ml of 10% calcium gluconate IV over 10 minutes reverses magnesium toxicity.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020"
+  ]
  },
  {
   "cids": [
@@ -817,7 +1013,10 @@
   "answer": "E",
   "explanation": "Apnoea from magnesium toxicity needs immediate stopping of the infusion, ventilatory support (ambu bag) and IV calcium gluconate.",
   "key_note": "Paper marked C (stop magnesium and give calcium gluconate); E is better as it also secures ventilation.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -834,7 +1033,11 @@
   "answer": "A",
   "explanation": "The Magpie/NICE regimen is a 4 g IV loading dose over 5-10 minutes then 1 g/hour for 24 hours after the last seizure.",
   "key_note": "One paper key marked B (2 g/hour); the standard maintenance is 1 g/hour.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -851,7 +1054,11 @@
   "answer": "E",
   "explanation": "Magnesium is excreted by the kidney, so oliguria risks toxicity; the infusion is stopped or reduced and the level checked. Fluids are restricted in pre-eclampsia to avoid pulmonary oedema.",
   "key_note": "Some paper keys marked A (increase IV fluids) or C; correct is E.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  },
  {
   "cids": [
@@ -876,7 +1083,16 @@
   "answer": "B",
   "explanation": "Magnesium sulphate is the anticonvulsant of choice for eclampsia, superior to diazepam and phenytoin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2020",
+   "2022",
+   "2024",
+   "2025",
+   "Compiled file 2022",
+   "Compiled file 2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -893,7 +1109,10 @@
   "answer": "E",
   "explanation": "The first step in any emergency is ABC, then anticonvulsant (MgSO4), BP control and planned delivery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -910,7 +1129,11 @@
   "answer": "A",
   "explanation": "In an eclamptic fit, first protect the airway and position the woman in the left lateral position to avoid aortocaval compression and aspiration, then give magnesium and treat BP.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -929,7 +1152,12 @@
   "answer": "B",
   "explanation": "Eclampsia needs IV access with magnesium sulphate to stop fits and an antihypertensive for BP control; observation alone is dangerous.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -946,7 +1174,10 @@
   "answer": "C",
   "explanation": "After an eclamptic seizure, stabilise (airway, magnesium sulphate, BP control) and then deliver; with an unfavourable cervix (Bishop 2) caesarean is the route.",
   "key_note": "Magnesium sulphate is not listed among the options; the marked answer is kept as best of those offered.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -963,7 +1194,11 @@
   "answer": "C",
   "explanation": "Severe pre-eclampsia with neurological signs and AEDF requires magnesium sulphate and delivery after stabilisation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -980,7 +1215,11 @@
   "answer": "C",
   "explanation": "In maternal arrest at 20 weeks or more, perimortem caesarean should start by 4 minutes and deliver by 5 minutes to relieve aortocaval compression and aid resuscitation.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -997,6 +1236,10 @@
   "answer": "A",
   "explanation": "Postnatal antihypertensive treatment is started at 150/100 mmHg or higher (NICE); at 150/90 continue monitoring.",
   "key_note": "Keys differed (E in one, A in others); A is kept since 150/90 is below the 150/100 treatment threshold.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025",
+   "Compiled file 2025"
+  ]
  }
 ]

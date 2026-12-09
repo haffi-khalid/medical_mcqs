@@ -15,7 +15,10 @@
   "answer_text": "",
   "explanation": "CEA is the marker for colorectal cancer, used mainly to monitor response and detect recurrence rather than for screening. AFP is for hepatocellular carcinoma and germ cell tumours, PSA for prostate, CA-125 for ovary.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -33,7 +36,11 @@
   "answer_text": "",
   "explanation": "Progressive obstructive jaundice with weight loss suggests carcinoma of the head of pancreas, for which CA 19-9 is the marker. CEA is less specific and is the colorectal marker.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -51,7 +58,10 @@
   "answer_text": "",
   "explanation": "CA 15-3 is the tumour marker of breast carcinoma. BRCA-1 is a gene, not a serum marker, and AFP and hCG relate to liver and germ cell tumours.",
   "key_note": "Yellow highlight was on D (BRCA-1) but a green correction marked E; correct is E (CA 15-3), as BRCA-1 is a gene, not a serum marker. Alkaline phosphatase (C) may also rise with liver or bone metastases, but CA 15-3 is the intended answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -69,7 +79,11 @@
   "answer_text": "",
   "explanation": "Flushing, diarrhoea and bronchospasm are the carcinoid syndrome, diagnosed by raised 24-hour urinary 5-HIAA, the breakdown product of serotonin.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -87,7 +101,12 @@
   "answer_text": "",
   "explanation": "Flushing, diarrhoea and raised serotonin are typical of carcinoid syndrome, which usually occurs once liver metastases let serotonin escape first-pass metabolism.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -106,7 +125,12 @@
   "answer_text": "",
   "explanation": "Cushing's syndrome from ectopic ACTH is a paraneoplastic effect. Pleural effusion, Pancoast tumour and dyspnoea are local effects of the tumour.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2022",
+   "2024",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -124,7 +148,10 @@
   "answer_text": "",
   "explanation": "This is ectopic ACTH Cushing's syndrome; the dexamethasone suppression test (high dose, with ACTH levels) confirms hypercortisolism and its source. The short synacthen test assesses adrenal insufficiency.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -142,7 +169,10 @@
   "answer_text": "",
   "explanation": "Small cell bronchogenic carcinoma is the classic malignant cause of SIADH via ectopic ADH. TB can also cause it, but in a wasted, clubbed smoker carcinoma is the answer.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -160,7 +190,10 @@
   "answer_text": "",
   "explanation": "Hyponatraemia with concentrated urine and normal potassium and urea in small cell lung cancer is SIADH. Addison's would give hyperkalaemia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -178,7 +211,10 @@
   "answer_text": "",
   "explanation": "Hypercalcaemia with suppressed PTH in malignancy indicates humoral hypercalcaemia from PTHrP secretion. Bone metastases are possible but PTHrP is the standard answer in this scenario.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -195,7 +231,10 @@
   "answer_text": "",
   "explanation": "Renal cell carcinoma can secrete erythropoietin ectopically, causing secondary polycythaemia, a paraneoplastic effect.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -212,7 +251,10 @@
   "answer_text": "",
   "explanation": "Velvety hyperpigmented axillary plaques are acanthosis nigricans, usually a marker of insulin resistance. Rapid onset with weight loss and itch should prompt a search for an underlying visceral (usually gastric) malignancy.",
   "key_note": "Source marked D (insulin resistance); the stem with weight loss suggests malignant acanthosis nigricans, but D is the only option that fits the skin sign.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -230,7 +272,10 @@
   "answer_text": "",
   "explanation": "Proximal weakness in a smoker with weight loss suggests Lambert-Eaton myasthenic syndrome, a paraneoplastic condition of small cell lung cancer. Diplopia can occur but is less prominent than in myasthenia gravis.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -248,7 +293,12 @@
   "answer_text": "",
   "explanation": "Lung cancer is the answer accepted in the source papers; oesophageal metastases arise mainly from lung and breast primaries.",
   "key_note": "Per source papers (all marked C); breast is the other main source of oesophageal metastases.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025",
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -266,7 +316,10 @@
   "answer_text": "",
   "explanation": "Facial swelling, headache and engorged neck, face and chest veins are superior vena cava obstruction, commonly from lung cancer or lymphoma.",
   "key_note": "Yellow highlight was on E (SIADH) but a green correction marked D; correct is D, SVC obstruction.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -284,7 +337,10 @@
   "answer_text": "",
   "explanation": "Bilateral leg weakness with upper motor neuron signs in a patient with spinal metastases is metastatic spinal cord compression, an oncological emergency needing urgent MRI, dexamethasone and radiotherapy or surgery.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -301,7 +357,10 @@
   "answer_text": "",
   "explanation": "Tumour lysis causes hyperkalaemia, hyperphosphataemia, hyperuricaemia and hypocalcaemia (calcium binds the excess phosphate), not hypercalcaemia.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -318,7 +377,10 @@
   "answer_text": "",
   "explanation": "Aggressive IV hydration (with allopurinol or rasburicase) is the first-line treatment and prophylaxis; dialysis is reserved for refractory hyperkalaemia or renal failure.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -336,7 +398,10 @@
   "answer_text": "",
   "explanation": "Chemotherapy-induced cell lysis raises uric acid and causes gout; allopurinol (or rasburicase in high-risk cases) lowers uric acid and prevents urate nephropathy.",
   "key_note": "Not marked in the source paper; answer by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -354,7 +419,10 @@
   "answer_text": "",
   "explanation": "Bone pain with raised ALP and normal X-rays suggests bony metastases, which are best screened for by a radioisotope bone scan, more sensitive than plain films.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -372,7 +440,10 @@
   "answer_text": "",
   "explanation": "An oral ulcer persisting beyond 3 weeks is malignant until proven otherwise (squamous cell carcinoma); biopsy is required.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  },
  {
   "cids": [
@@ -390,6 +461,9 @@
   "answer_text": "",
   "explanation": "Verrucous hyperplasia, submucous fibrosis, erythroplakia and (erosive) lichen planus are potentially premalignant oral lesions. Oesophageal candidiasis is not an oral mucosal lesion and is not premalignant.",
   "key_note": "Source option A (oral hairy leukoplakia) is also not premalignant, so the original had two defensible answers; replaced with oral lichen planus. Paper key D kept.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "Year not shown"
+  ]
  }
 ]

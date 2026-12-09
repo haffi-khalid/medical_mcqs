@@ -14,7 +14,10 @@
   "answer": "C",
   "explanation": "Intestinal beta-glucuronidase deconjugates bilirubin diglucuronide so that unconjugated bilirubin is reabsorbed; this is increased in neonates and contributes to physiological jaundice.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -31,7 +34,10 @@
   "answer": "A",
   "explanation": "Physiological jaundice appears after 24 hours, peaks on days 3 to 5 with a rise under 5 mg/dl/day, stays unconjugated and resolves within 1 to 2 weeks in term babies.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021"
+  ]
  },
  {
   "cids": [
@@ -49,7 +55,11 @@
   "answer": "A",
   "explanation": "Onset after 24 hours, a modest unconjugated level in a well, feeding baby fits physiological jaundice (term babies peak at up to 12-13 mg/dl around days 3 to 5).",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -66,7 +76,10 @@
   "answer": "A",
   "explanation": "Poor milk intake with excess weight loss and low urine output causes breastfeeding (lactation failure) jaundice by reduced gut clearance and increased enterohepatic circulation. Breast milk jaundice occurs in a thriving baby and peaks in the second week.",
   "key_note": "Paper circled D (Crigler-Najjar); correct is A: weight loss and oliguria point to inadequate intake. Option E added by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2026"
+  ]
  },
  {
   "cids": [
@@ -84,7 +97,11 @@
   "answer": "A",
   "explanation": "Jaundice in the first 24 hours is pathological; a group O mother with a group A baby (both Rh positive) gives ABO haemolytic disease from maternal IgG anti-A.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -104,7 +121,11 @@
   "answer": "B",
   "explanation": "An AB mother has no anti-A or anti-B antibodies, so ABO haemolytic disease is impossible; a Rh-negative mother with a Rh-positive baby causes early severe unconjugated hyperbilirubinaemia. The level is too high for physiological jaundice.",
   "key_note": "Several papers marked ABO incompatibility (and one version gave mother B negative); ABO disease needs a group O mother, so Rh incompatibility is correct. Stem unified to the AB-negative version; the A negative mother with an O positive baby version also gave Rh.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -121,7 +142,10 @@
   "answer": "D",
   "explanation": "Rh disease is usually more severe than ABO disease: it may cause hydrops fetalis, severe anaemia and early jaundice, and the baby is Rh positive with a positive direct Coombs test.",
   "key_note": "Option E added by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023"
+  ]
  },
  {
   "cids": [
@@ -141,7 +165,13 @@
   "answer": "A",
   "explanation": "Deep jaundice with lethargy, hypotonia and poor reflexes indicates acute bilirubin encephalopathy; a flat fontanelle and absence of fever argue against meningitis or bleed.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -158,7 +188,10 @@
   "answer": "B",
   "explanation": "Very high unconjugated bilirubin with lethargy and posturing (opisthotonus) is acute bilirubin encephalopathy (kernicterus); this is an emergency needing exchange transfusion.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -179,7 +212,12 @@
   "answer": "C",
   "explanation": "Fever, lethargy and respiratory distress within the first days of life indicate congenital (early-onset) pneumonia, usually from ascending or intrapartum infection.",
   "key_note": "Another paper's key marked RDS for an afebrile 3-day-old version; congenital pneumonia kept as correct.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2023",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -197,7 +235,11 @@
   "answer": "A",
   "explanation": "Fever or temperature instability, poor feeding and lethargy with leucopenia and thrombocytopenia indicate neonatal sepsis; the Hb and Hct are normal for a newborn.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -214,7 +256,10 @@
   "answer": "B",
   "explanation": "Both papers marked Streptococcus pneumoniae, linking the maternal respiratory infection with neonatal meningitis.",
   "key_note": "Option E added by reviewer. The answer is the paper key and rests on the maternal URTI clue; E. coli and group B streptococcus are the commonest neonatal meningitis organisms overall.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -231,7 +276,10 @@
   "answer": "B",
   "explanation": "A maternal UTI is a source of E. coli, a leading cause of neonatal sepsis and meningitis; leucopenia indicates overwhelming sepsis.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -251,7 +299,12 @@
   "answer": "A",
   "explanation": "Fever, lethargy and seizures with PROM suggest neonatal meningitis, which is confirmed by CSF examination and culture; do LP once the baby is stable.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024",
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -268,7 +321,10 @@
   "answer": "A",
   "explanation": "This is early-onset bacterial meningitis (group B streptococcus, E. coli, Listeria); empirical ampicillin plus an aminoglycoside covers these. Ceftriaxone is avoided in neonates because of hyperbilirubinaemia and calcium interactions.",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  },
  {
   "cids": [
@@ -286,7 +342,11 @@
   "answer": "B",
   "explanation": "Microcephaly, cataract (absent red reflex) and hepatosplenomegaly are features of congenital rubella syndrome, along with sensorineural deafness and patent ductus arteriosus.",
   "key_note": "Options written by reviewer; the source gave only the answer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2021",
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -303,7 +363,10 @@
   "answer": "A",
   "explanation": "Hydrocephalus (enlarging head), chorioretinitis and diffuse intracranial calcifications are the classic toxoplasmosis triad, with jaundice and hepatosplenomegaly. CMV usually gives microcephaly with periventricular calcification.",
   "key_note": "Source answer was congenital CMV; toxoplasmosis fits an enlarging head better, since CMV causes microcephaly. Options written by reviewer.",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2024"
+  ]
  },
  {
   "cids": [
@@ -320,6 +383,9 @@
   "answer_text": "",
   "explanation": "Athetoid movements, dysarthria and a history of severe neonatal jaundice indicate chronic bilirubin encephalopathy (dyskinetic cerebral palsy).",
   "key_note": "",
-  "figure": ""
+  "figure": "",
+  "years": [
+   "2025"
+  ]
  }
 ]
