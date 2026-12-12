@@ -1,0 +1,192 @@
+{
+ "n": 14,
+ "title": "Obstetric emergencies",
+ "sections": [
+  {
+   "h": "Maternal collapse",
+   "points": [
+    "Leading causes of maternal death: **thromboembolism**, haemorrhage, sepsis, amniotic fluid embolism, cardiac disease",
+    "Approach: **ABCDE**; check breathing for a maximum of **10 seconds**",
+    "No breathing with a clear airway = no circulation: start CPR **30:2**, compressions 100 per minute",
+    "**Left lateral tilt of 15 to 20 degrees** early, to relieve aorto-caval compression",
+    "Disability by **AVPU**; **GCS 8 or less** means compromised airway, needs intubation",
+    "Resuscitation is harder: aspiration risk, higher oxygen consumption, **reduced functional residual capacity**, difficult intubation",
+    "**MEOWS** chart detects early deterioration"
+   ]
+  },
+  {
+   "h": "Sepsis",
+   "points": [
+    "Key organisms in puerperal sepsis: **group A beta-haemolytic streptococcus** and **E. coli**",
+    "Severe sepsis: temperature **above 38 or below 36**, heart rate above **100**, respiratory rate above **20**",
+    "White cell count above **17** or below **4** x 10^9/l with over 10% immature band forms",
+    "**Blood cultures before antibiotics**; broad-spectrum antibiotics within **1 hour**",
+    "Each hour of antibiotic delay raises mortality by about **8%**",
+    "Hypotension or **lactate 4 mmol/l or more**: give at least **20 ml/kg** crystalloid",
+    "No response to fluids: **vasopressors** to keep mean arterial pressure **65 mmHg or more**",
+    "Very broad cover: **piperacillin/tazobactam or a carbapenem plus clindamycin**",
+    "**Clindamycin** covers MRSA and switches off **exotoxin** production; gentamicin covers gram negatives"
+   ]
+  },
+  {
+   "h": "Antepartum haemorrhage",
+   "points": [
+    "Definition: vaginal bleeding after **20 weeks**; complicates **2 to 5%** of pregnancies",
+    "Causes: placental (abruption, praevia), fetal (**vasa praevia**), maternal (trauma, ectropion, cervical carcinoma, infection)",
+    "Exclude placenta praevia by ultrasound **before** speculum examination of the cervix",
+    "Suspected praevia or abruption: cross-match **6 units** of blood",
+    "Abruption risk factors: **hypertension**, smoking, abdominal trauma, **cocaine**, polyhydramnios, multiple pregnancy, FGR",
+    "Praevia risk factors: **previous caesarean**, multiple gestation, uterine structural anomaly, assisted conception",
+    "Praevia diagnosis: **transvaginal ultrasound**; suspect if low-lying placenta at the 20 week scan",
+    "If bleeding settles: admit for **48 hours** (high re-bleed risk)",
+    "Rhesus negative: **Kleihauer test** and anti-D",
+    "Bleeding over 500 ml below **35 weeks**: consider antenatal corticosteroids",
+    "Vasa praevia vessels: **velamentous cord insertion** or a succenturiate lobe; treat by emergency caesarean if baby alive"
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "Abruption",
+     "Placenta praevia",
+     "Vasa praevia"
+    ],
+    "rows": [
+     [
+      "Bleeding",
+      "Painful, may be concealed",
+      "Painless",
+      "Painless, at membrane rupture"
+     ],
+     [
+      "Blood source",
+      "Maternal and/or fetal",
+      "Maternal",
+      "Fetal"
+     ],
+     [
+      "Greater danger",
+      "Fetus",
+      "Mother",
+      "Fetus (nearly always fatal)"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Postpartum haemorrhage",
+   "points": [
+    "PPH: blood loss of **500 ml or more**; affected **13%** of pregnancies in England",
+    "**Major** obstetric haemorrhage: **2,500 ml or more**, transfusion of 5 or more units, or treatment for coagulopathy",
+    "Commonest cause: **uterine atony**",
+    "Atony risks: **macrosomia**, multiple pregnancy, prolonged labour, oxytocin, induction, grand multiparity, polyhydramnios, antepartum haemorrhage, abruption",
+    "Placenta accreta risk exceeds **60%** after 3 or more caesareans",
+    "Minimal signs until **1,000 ml** lost; **hypotension is very late** (after 2,000 ml)",
+    "First step: **rub up a contraction** (uterine massage), empty uterus of clot, **empty the bladder**",
+    "Drug ladder: oxytocin **5 to 10 units** IV/IM, then **40 units** in saline over 4 hours",
+    "Then misoprostol **800 to 1,000 micrograms rectally**",
+    "Then **Syntometrine** (ergometrine 500 micrograms plus Syntocinon 5 units); repeat ergometrine 500 micrograms IM or slow IV",
+    "**Carboprost 0.25 mg IM**, at least 15 minutes apart, maximum **8 doses**; contraindicated in **asthma**",
+    "**Ergometrine** and Syntometrine contraindicated in **hypertension**: use misoprostol",
+    "Still bleeding: consider DIC; theatre for **uterine balloon**, iliac ligation, uterine artery embolization, **hysterectomy**"
+   ]
+  },
+  {
+   "h": "Eclampsia",
+   "points": [
+    "Generalized convulsions and/or coma with pre-eclampsia, no other neurological cause",
+    "Incidence **27.5 per 100,000** pregnancies; case fatality **3.1%**",
+    "Commonest cause of death: **cerebral haemorrhage** (formerly pulmonary oedema)",
+    "HELLP: **stroke** is the commonest cause of death (45%)",
+    "First line: **magnesium sulphate 4 g** loading, then **1 g/hour** for 24 hours after delivery",
+    "Overdose: respiratory depression, cardiac arrest. Antidote: **10 ml of 10% calcium gluconate** slowly IV"
+   ]
+  },
+  {
+   "h": "Amniotic fluid embolism",
+   "points": [
+    "Incidence **2 per 100,000** deliveries; prevention unknown",
+    "Causes acute **cardiorespiratory collapse** and severe **DIC**",
+    "Usually diagnosed at **post-mortem**: fetal squames or hair in maternal pulmonary capillaries",
+    "Risk factors: **induction of labour** (35%), ethnic-minority women aged 35 or over, multiple pregnancy",
+    "Supportive treatment only; about **30%** die in the first hour, only **10%** survive overall",
+    "**Perimortem caesarean within 5 minutes** of cardiac arrest, for the mother's benefit"
+   ]
+  },
+  {
+   "h": "Umbilical cord prolapse",
+   "points": [
+    "Cord descends alongside or past the presenting part with **ruptured membranes**; **0.1 to 0.6%** of pregnancies; perinatal mortality 91 per 1,000",
+    "Cord **presentation**: cord below the presenting part with membranes intact",
+    "Risk factors: polyhydramnios, multiparity, second twin, **unstable, transverse or oblique lie**, birthweight below 2.5 kg",
+    "Prevention: transverse, oblique or unstable lie admitted electively after **37+0 weeks**",
+    "Management: **elevate the presenting part** or fill the bladder; **do not handle the cord** (spasm)",
+    "Position: **knee to chest** or left lateral, head down",
+    "Caesarean: **category 1** if pathological fetal heart pattern, category 2 if normal"
+   ]
+  },
+  {
+   "h": "Shoulder dystocia",
+   "points": [
+    "Prevalence **0.58 to 0.70%**; recurrence **10 to 15%**",
+    "Risk factors: **macrosomia**, poorly controlled diabetes, obesity, previous shoulder dystocia, instrumental delivery",
+    "Warning: failure of restitution, **turtle sign** (head retracts against perineum)",
+    "Fetal: **brachial plexus injury 2 to 7%** at birth (1 to 3% at 12 months), fractured clavicle or humerus 1 to 2%",
+    "First: **McRoberts position** (thighs flexed and abducted on to abdomen); succeeds in about **90%**",
+    "Then **suprapubic pressure** on the posterior aspect of the anterior shoulder; consider episiotomy",
+    "Then deliver the **posterior arm** or rotate: Rubin II, Woods' screw, reverse Woods' screw; then all fours",
+    "Last resort: **symphysiotomy, cleidotomy, Zavanelli** manoeuvre"
+   ]
+  },
+  {
+   "h": "Thrombosis and thromboembolism",
+   "points": [
+    "**Leading direct cause** of maternal death (2009 to 2012); VTE is **10 times** commoner in pregnancy",
+    "Suspected DVT: **compression duplex ultrasound**; if negative but suspicion high, repeat or MR venography",
+    "Suspected PE: chest X-ray, leg Doppler, then **V/Q scan or CTPA**",
+    "**D-dimers not helpful** in pregnancy (physiologically raised)",
+    "Treatment: therapeutic **low-molecular-weight heparin** in two divided daily doses by weight",
+    "Collapsed PE: IV **unfractionated heparin**, thrombolysis, or surgical embolectomy"
+   ]
+  },
+  {
+   "h": "Uterine inversion",
+   "points": [
+    "**First degree**: fundus reaches but does not pass the cervix",
+    "**Second degree**: through the cervix but within the vagina",
+    "**Third degree**: fundus outside the vagina; **total**: vagina and uterus both inverted",
+    "Occurs with a **hypotonic uterus** when the placenta is pulled while still attached",
+    "Management: immediate **manual replacement**; then in theatre under anaesthetic",
+    "Then **hydrostatic replacement** with **2 to 3 litres** warm saline; oxytocin once uterus contracts; surgery last"
+   ]
+  },
+  {
+   "h": "Uterine rupture",
+   "points": [
+    "Commonest in women with a **previous caesarean**",
+    "Incidence **2 per 10,000** overall; **21 per 10,000** planning VBAC, **3 per 10,000** planning elective caesarean",
+    "Risk factors: **two or more caesareans**, under **12 months** since last caesarean, induction and oxytocin use",
+    "Greatest risk with a previous caesarean: **prostaglandin induction** of labour with an unfavourable cervix",
+    "Also previous myomectomy that **breached the endometrial cavity**",
+    "Signs: sudden severe abdominal pain, maternal shock, fetal distress, **presenting part not palpable** vaginally",
+    "Deliver by the quickest route, then **urgent laparotomy** to repair"
+   ]
+  },
+  {
+   "h": "Impacted head at caesarean section",
+   "points": [
+    "About **10%** of caesareans are at full dilatation; consultant should be present",
+    "Let the uterus relax; **flex and rotate** the head to transverse, deliver by lateral flexion",
+    "Uterine relaxants: **GTN spray or terbutaline** (then risk of PPH); or senior assistant flexes and rotates head vaginally"
+   ]
+  }
+ ],
+ "traps": [
+  "Praevia endangers the mother; abruption endangers the fetus more; vasa praevia bleeding is fetal blood",
+  "A soft abdomen or normal ultrasound does not exclude abruption",
+  "Hypotension is a late sign of haemorrhage; do not wait for it or trust a single haemoglobin",
+  "Carboprost: avoid in asthma. Ergometrine and Syntometrine: avoid in hypertension",
+  "Magnesium toxicity antidote is calcium gluconate",
+  "McRoberts comes before suprapubic pressure and internal manoeuvres",
+  "Perimortem caesarean is done to help maternal resuscitation, not to save the fetus"
+ ]
+}

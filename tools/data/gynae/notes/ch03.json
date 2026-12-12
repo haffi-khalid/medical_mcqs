@@ -1,0 +1,238 @@
+{
+ "n": 3,
+ "title": "Hormonal control of the menstrual cycle and hormonal disorders",
+ "sections": [
+  {
+   "h": "Hypothalamo-pituitary-ovarian axis",
+   "points": [
+    "**GnRH** (hypothalamic peptide) must be released in **pulsatile** fashion to drive LH and FSH",
+    "LH and FSH come from **basophil cells** of the anterior pituitary",
+    "**Low oestrogen**: negative feedback on LH; **high oestrogen**: positive feedback, giving the LH surge",
+    "Oestrogen positive feedback works by raising **GnRH receptor** concentrations",
+    "**COCP** holds oestrogen in the negative-feedback range, so gonadotrophins stay low",
+    "Progesterone: **low levels positive** feedback (pre-ovulation), **high levels negative** (luteal); needs **oestrogen priming**"
+   ]
+  },
+  {
+   "h": "Ovarian cycle",
+   "points": [
+    "Oocytes in primordial follicles are arrested in the **first prophase of meiosis**",
+    "Early follicle growth is hormone independent; without LH and FSH it fails at the **preantral stage**",
+    "**Theca cells**: LH drives androgen production from cholesterol",
+    "**Granulosa cells**: FSH drives **aromatization** of androgens to oestrogen",
+    "Dominant follicle: most efficient **aromatase** activity and most FSH-induced LH receptors",
+    "**Inhibin** (granulosa) down-regulates FSH; **activin** does the opposite",
+    "**Kisspeptin** mediates leptin's effect; receptor **gpr-54** mutation: delayed or absent puberty",
+    "Follicular phase averages **14 days**; dominant follicle reaches about **20 mm**",
+    "**LH surge** lasts **24 to 36 hours**: best predictor of ovulation (urine kits), restarts meiosis",
+    "Follicle rupture needs prostaglandins: women trying to conceive should avoid **aspirin and ibuprofen**",
+    "Corpus luteum vascularized via **VEGF**; progesterone is highest in the luteal phase",
+    "Luteal phase is **14 days** with little variation; no βhCG leads to **luteolysis** and menstruation"
+   ]
+  },
+  {
+   "h": "Endometrium and menstruation",
+   "points": [
+    "Proliferative phase: thickness rises from **0.5 mm** to **3.5 to 5 mm**; pseudostratified epithelium",
+    "Secretory phase: tortuous glands, spiral arteries grow; progesterone induces the **decidua**",
+    "**Pinopodes** appear after day **21 to 22**: progesterone dependent, mark receptivity for implantation",
+    "**Basalis** (lower 25%) is retained; **stratum compactum** (upper 25%) and spongiosum are shed",
+    "Hormone fall causes **vasoconstriction of spiral arterioles**, ischaemia and tissue loss; **fibrinolysis is enhanced**",
+    "Endometrial haemostasis does not involve clot formation or fibrosis",
+    "Vasoconstrictors: **PGF2α**, endothelin-1, PAF. Vasodilators: PGE2, prostacyclin, nitric oxide",
+    "NSAIDs act on **COX-2** dependent prostaglandin synthesis",
+    "Repair: VEGF and FGF are angiogenic; **EGF** mediates oestrogen-induced regeneration"
+   ]
+  },
+  {
+   "h": "Puberty",
+   "points": [
+    "GnRH pulses increase from age **8 to 9 years**, at first sleep related; **leptin** is permissive",
+    "First sign: **breast budding (thelarche)**, **2 to 3 years** before menarche",
+    "Pubic hair (**adrenarche**) depends on adrenal androgens, usually after thelarche",
+    "Mean age of menarche **12.8 years**; early cycles anovulatory, regular pattern may take over **3 years**",
+    "**Precocious puberty**: onset before **8** in girls, **9** in boys",
+    "Central: gonadotrophin dependent, often idiopathic; up to **25%** from CNS malformation or brain tumour",
+    "Peripheral: gonadotrophin independent, **always pathological** (exogenous oestrogen, hormone-secreting tumour)",
+    "**Delayed puberty**: no secondary sexual characteristics by **14 years**",
+    "**Hypogonadotrophic hypogonadism** (central): constitutional, anorexia, excess exercise, chronic illness (diabetes, renal failure); rarely pituitary tumour, **Kallmann**",
+    "**Hypergonadotrophic hypogonadism** (gonadal failure, high gonadotrophins): **Turner**, XX gonadal dysgenesis, premature ovarian failure, chemo or radiotherapy"
+   ]
+  },
+  {
+   "h": "Disorders of sexual development",
+   "points": [
+    "**Turner (45XO)**: most common chromosomal anomaly in females, **1 in 2,500** live female births",
+    "Turner: short stature, neck webbing, wide carrying angle, **streak gonads**",
+    "Associations: **coarctation of aorta**, inflammatory bowel disease, deafness, renal anomalies, autoimmune thyroid disease",
+    "About **10%** of Turner diagnosed in adolescence; mosaics may menstruate with early cessation; pregnancy only with **ovum donation**",
+    "**Swyer syndrome** (46XY complete gonadal dysgenesis): streak gonads, no AMH so **uterus present**, female phenotype",
+    "Swyer: SRY mutation in about **15%**; high malignancy risk, **remove gonads at diagnosis**",
+    "**Ovotesticular DSD**: ovarian and testicular tissue both present; XX/XY mosaicism in up to **20%** of mixed gonadal dysgenesis",
+    "**CAIS**: most common 46XY DSD; testes secrete AMH so **no uterus**; female external genitalia",
+    "CAIS presents with **primary amenorrhoea** or inguinal hernia; gonadectomy may wait until **after puberty**, then HRT",
+    "Short vagina: **dilators** (at least **30 minutes** a day) are most effective; surgery only if dilation fails",
+    "**5-alpha-reductase deficiency**: XY, cannot make **dihydrotestosterone**; ambiguous genitalia or virilization at puberty",
+    "**CAH**: most common 46XX DSD; over **90%** are **21-hydroxylase** deficiency",
+    "CAH: **two-thirds salt losing**; lifelong hydrocortisone, plus **fludrocortisone** for salt losers"
+   ],
+   "table": {
+    "head": [
+     "Old term",
+     "Accepted term"
+    ],
+    "rows": [
+     [
+      "Intersex",
+      "DSD"
+     ],
+     [
+      "Male pseudohermaphrodite; undervirilization or undermasculinization of XY male",
+      "46XY DSD"
+     ],
+     [
+      "Female pseudohermaphrodite; overvirilization or masculinization of XX female",
+      "46XX DSD"
+     ],
+     [
+      "True hermaphrodite",
+      "Ovotesticular DSD"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Amenorrhoea and oligomenorrhoea: causes",
+   "points": [
+    "**Amenorrhoea**: no menstruation for more than **6 months**, not due to pregnancy, lactation or menopause",
+    "**Primary amenorrhoea**: no menstruation by **16 years**",
+    "**Oligomenorrhoea**: intervals over **35 days**, only 4 to 9 periods a year",
+    "Hypothalamic: exercise, weight loss, stress, craniopharyngioma, **Kallmann** (X-linked recessive GnRH deficiency), sarcoidosis, TB, drugs",
+    "Pituitary: **prolactinoma** is the most common adenoma; **Sheehan** (necrosis after obstetric haemorrhage)",
+    "Ovarian: PCOS (anovulation); **premature ovarian failure** is cessation before **40 years**",
+    "Endometrial: Müllerian defects, outflow obstruction (haematocolpos); **Asherman** scarring causes secondary amenorrhoea"
+   ],
+   "table": {
+    "head": [
+     "Clue in history",
+     "Suggests"
+    ],
+    "rows": [
+     [
+      "Delayed or incomplete puberty",
+      "Congenital malformation or chromosomal abnormality"
+     ],
+     [
+      "Oligomenorrhoea, hirsutism, difficulty losing weight",
+      "PCOS"
+     ],
+     [
+      "Secondary amenorrhoea",
+      "Premature ovarian failure"
+     ],
+     [
+      "Cyclical pain without menstruation",
+      "Congenital malformation, imperforate hymen"
+     ],
+     [
+      "Dramatic weight loss, exercise, stress, systemic disease",
+      "Hypothalamic malfunction"
+     ],
+     [
+      "Previous evacuation of uterus",
+      "Asherman"
+     ],
+     [
+      "Headache, visual disturbance",
+      "Pituitary adenoma"
+     ],
+     [
+      "Galactorrhoea",
+      "Prolactinoma"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Amenorrhoea: investigation and management",
+   "points": [
+    "**Pregnancy test** if sexually active; thyroid function if clinically indicated",
+    "Raised LH or testosterone suggests PCOS; **raised FSH** suggests ovarian failure; raised prolactin suggests prolactinoma",
+    "**MRI brain** and visual fields for suspected pituitary lesion; **karyotype** diagnoses Turner",
+    "Hysteroscopy is not routine: only for suspected Asherman or cervical stenosis"
+   ],
+   "table": {
+    "head": [
+     "Cause",
+     "Management"
+    ],
+    "rows": [
+     [
+      "Low BMI",
+      "Dietary advice and support"
+     ],
+     [
+      "Hypothalamic lesion (glioma)",
+      "Surgery"
+     ],
+     [
+      "Hyperprolactinaemia or prolactinoma",
+      "Dopamine agonist (cabergoline or bromocriptine); surgery if medication fails"
+     ],
+     [
+      "Premature ovarian failure",
+      "HRT or COCP"
+     ],
+     [
+      "PCOS",
+      "COCP, clomiphene"
+     ],
+     [
+      "Asherman",
+      "Adhesiolysis and IUD insertion at hysteroscopy"
+     ],
+     [
+      "Cervical stenosis",
+      "Hysteroscopy and cervical dilatation"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Polycystic ovary syndrome",
+   "points": [
+    "Most common cause of **anovulation**; polycystic ovaries on scan in about **25%** of women; the syndrome affects **5 to 10%**",
+    "Oligo/amenorrhoea in up to **75%**, subfertility up to 75%, obesity at least **40%**",
+    "Also hirsutism, acne, **acanthosis nigricans**; may be asymptomatic",
+    "Raised **LH**, hyperandrogenism, insulin resistance; long-term risk of **type 2 diabetes** and cardiovascular events",
+    "Diagnosis: **2 of 3** of oligo/amenorrhoea, clinical or biochemical hyperandrogenism, polycystic ovaries on ultrasound",
+    "Scan criteria: **8 or more** subcapsular follicles under **10 mm** with increased stroma",
+    "**COCP** (first-line medical treatment) regulates cycles and raises **SHBG**, lowering free testosterone; cyclical progesterone gives withdrawal bleeds",
+    "**Clomiphene** induces ovulation; **metformin** is less effective and does not improve pregnancy outcome",
+    "**Weight loss** and aerobic exercise are most important: improve insulin resistance and promote ovulation; laparoscopic **ovarian drilling**",
+    "Hirsutism: **eflornithine** cream, **cyproterone acetate**, laser or electrolysis"
+   ]
+  },
+  {
+   "h": "Premenstrual syndrome",
+   "points": [
+    "Cyclical symptoms in the **luteal phase**, resolving by the end of menstruation; serotonin implicated",
+    "Diagnosis rests on cyclicity: **prospective symptom chart**",
+    "COCP works best **bicycling or tricycling**; transdermal oestrogen; **SSRIs** have good evidence",
+    "**GnRH analogues** very effective; add continuous combined HRT against osteoporosis",
+    "Hysterectomy with bilateral oophorectomy only after a **GnRH analogue trial**",
+    "Vitamin B6, magnesium, calcium may help; St John's wort promising for mood; **evening primrose oil** has no evidence; CBT works well with SSRIs"
+   ]
+  }
+ ],
+ "traps": [
+  "Stratum **basalis** is not shed in menstruation; the compactum is",
+  "**Swyer** has a uterus; **CAIS** does not. Both are XY with female phenotype",
+  "Oestrogen: low negative, high positive. Progesterone: low positive, high negative",
+  "Theca cells respond to **LH** (androgens); granulosa cells respond to **FSH** (aromatase)",
+  "Polycystic ovaries on scan alone do not make PCOS",
+  "Delayed puberty cut-off is **14 years**; primary amenorrhoea cut-off is **16 years**",
+  "Kallmann is hypogonadotrophic; Turner is hypergonadotrophic",
+  "Prolactinoma is treated first with a dopamine agonist (cabergoline or bromocriptine), surgery only if that fails"
+ ]
+}

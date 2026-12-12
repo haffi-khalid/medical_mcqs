@@ -1,0 +1,218 @@
+{
+ "n": 15,
+ "title": "Malignant disease of the uterus",
+ "sections": [
+  {
+   "h": "Epidemiology",
+   "points": [
+    "Endometrial cancer: the **most common gynaecological malignancy** in UK women; incidence 95 per 100,000",
+    "Lifetime risk about **1 in 46**; mean age at diagnosis **62 years**",
+    "About **25%** occur **before the menopause**",
+    "Incidence rising because of the **ageing population, obesity** and fewer hysterectomies for benign disease",
+    "Tumours of the myometrium (**sarcomas**) are rare, about 5% of uterine cancers"
+   ]
+  },
+  {
+   "h": "Classification",
+   "points": [
+    "Arises from the **glandular** component of the endometrium; stromal tumours are exceedingly rare",
+    "**Type 1**: endometrioid adenocarcinoma, **75 to 80%** of tumours; **oestrogen driven**; arises from **endometrial hyperplasia**",
+    "**Type 2**: high-grade **serous and clear cell**; arises from **atrophic endometrium**; more aggressive, worse prognosis",
+    "Graded 1 to 3; **grade 3** is high grade and more aggressive",
+    "**Complex hyperplasia with atypia**: premalignant; **25 to 50%** risk of progression; often coexists with low-grade endometrioid cancer"
+   ]
+  },
+  {
+   "h": "Aetiology and risk factors",
+   "points": [
+    "Type 1 risk reflects lifetime exposure to **oestrogen unopposed by progesterone**",
+    "**Obesity**: anovulatory cycles, fewer pregnancies, and **aromatization of androgens to oestrogen** in adipose tissue after menopause",
+    "**Diabetes**: insulin and insulin-like growth factor stimulate endometrial proliferation",
+    "**Tamoxifen**: a SERM, antioestrogenic in breast but **stimulatory in endometrium**; raloxifene has less endometrial effect",
+    "Other risks: **nulliparity**, **late menopause over 52 years**, unopposed oestrogen therapy, family history of colorectal and endometrial cancer",
+    "**PCOS** with primary infertility: risk factor for premenopausal endometrial cancer",
+    "**Lynch syndrome**: autosomal dominant; mismatch repair genes **MLH1, MSH2, MSH6**, less often PMS2",
+    "Lynch syndrome: lifetime endometrial cancer risk **40 to 60%**; also colorectal, ovarian and urothelial tumours",
+    "Protective: hysterectomy, **COCP**, progestin-based contraceptives including injectables, intrauterine devices (Cu-IUD and LNG-IUS), pregnancy, **smoking**",
+    "Risk factors for type 2 are poorly understood"
+   ]
+  },
+  {
+   "h": "Prevention and screening",
+   "points": [
+    "Lynch syndrome: offer **prophylactic hysterectomy** after completion of childbearing",
+    "**No evidence** supports screening in high-risk groups or the general population"
+   ]
+  },
+  {
+   "h": "Clinical features",
+   "points": [
+    "Usually presents **early** with **postmenopausal bleeding (PMB)**",
+    "**5 to 10%** of women with PMB have an underlying gynaecological malignancy; always investigate",
+    "Premenopausal women: heavy, irregular or **intermenstrual bleeding**",
+    "Advanced disease: abdominal pain, urinary, bowel or respiratory symptoms",
+    "May be found incidentally as **abnormal glandular cytology** on a cervical smear",
+    "Signs: blood from the cervical os, bulky uterus; pelvic examination is **normal in most**",
+    "Inspect vulva, vagina and cervix to exclude other cancers",
+    "Benign causes of PMB: **unscheduled bleeding on HRT** and **vaginal atrophy**"
+   ]
+  },
+  {
+   "h": "Investigation of PMB",
+   "points": [
+    "Mainstays: **TVUSS, hysteroscopy and endometrial biopsy**, often in a one-stop clinic",
+    "Endometrial thickness **under 4 mm**: cancer very unlikely, no further tests",
+    "Thicker than this: **hysteroscopy and/or biopsy**",
+    "Hysteroscopy: outpatient under local anaesthetic; general anaesthetic for **cervical stenosis** or poor tolerance",
+    "Gold standard for diagnosis: **endometrial biopsy** with or without hysteroscopy",
+    "Histology reports **type and grade**"
+   ]
+  },
+  {
+   "h": "Staging",
+   "points": [
+    "**MRI** of the pelvis defines extent of disease (depth of myometrial invasion) for **FIGO** staging",
+    "**CT chest, abdomen and pelvis** for high-grade tumours, to exclude distant metastases",
+    "Stage **IA or IB** endometrioid tumours: surgery at the local hospital",
+    "**High-grade** or **stage II and above**: surgery in a cancer centre",
+    "Cervical involvement on MRI corresponds to **stage II** and changes the operation",
+    "Most cancers present at **stage I**"
+   ],
+   "table": {
+    "head": [
+     "Stage",
+     "FIGO definition",
+     "5-year survival"
+    ],
+    "rows": [
+     [
+      "I",
+      "Confined to uterine body",
+      "88%"
+     ],
+     [
+      "IA",
+      "Less than 50% invasion",
+      ""
+     ],
+     [
+      "IB",
+      "More than 50% invasion",
+      ""
+     ],
+     [
+      "II",
+      "Tumour invading cervix",
+      "75%"
+     ],
+     [
+      "III",
+      "Local and or regional spread of tumour",
+      "55%"
+     ],
+     [
+      "IIIA",
+      "Invades serosa of uterus",
+      ""
+     ],
+     [
+      "IIIB",
+      "Invades vagina and/or parametrium",
+      ""
+     ],
+     [
+      "IIIC",
+      "Metastases to pelvic and/or para-aortic nodes",
+      ""
+     ],
+     [
+      "IV",
+      "Invades bladder, with or without bowel, with or without distant metastases",
+      "16%"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Surgery",
+   "points": [
+    "Surgery is the mainstay: **total hysterectomy and BSO**, abdominal or laparoscopic",
+    "**Laparoscopic** surgery is now standard of care; difficult with morbid obesity or adhesions",
+    "Cervical involvement: **modified radical hysterectomy** (adds a vaginal cuff, paracervical and parametrial tissue)",
+    "Grade 3 or type 2: many centres add **pelvic and para-aortic node dissection**; nodal disease in **one-third**",
+    "Node dissection is contentious: the **ASTEC** study showed no survival benefit from pelvic node dissection",
+    "Assess anaesthetic fitness: obesity, diabetes, hypertension, cardiovascular disease, sleep apnoea are common"
+   ]
+  },
+  {
+   "h": "Adjuvant, hormonal and fertility-sparing treatment",
+   "points": [
+    "Postoperative radiotherapy **reduces local recurrence** but does **not improve survival**",
+    "**Vault brachytherapy** for local disease; brachytherapy plus **external beam** for locally advanced (stage III) disease",
+    "Chemotherapy: advanced or metastatic disease, with little supporting evidence",
+    "**High-dose oral or intrauterine progestins (LNG-IUS)**: for the unfit or those wanting fertility",
+    "Hormone therapy suits only **complex atypical hyperplasia** and **low-grade stage IA** tumours; moderate response, **high relapse**",
+    "Fertility: refer for ovarian conservation, egg retrieval and **surrogacy** advice"
+   ]
+  },
+  {
+   "h": "Prognosis",
+   "points": [
+    "Overall 5-year survival **80%**",
+    "Stage I ranges from **93%** (low-grade IA) to **66%** (high-grade IB)",
+    "Adverse features: older age, **grade 3**, **type 2 histology**, deep myometrial invasion, lymphovascular space invasion, nodal involvement, distant metastases"
+   ]
+  },
+  {
+   "h": "Sarcomas of the uterus",
+   "points": [
+    "Classes: **pure**, **mixed epithelial** and **heterologous** sarcomas; commonest are leiomyosarcoma and carcinosarcoma",
+    "Leiomyosarcoma: malignant change in a fibroid is rare (**0.75%**); MRI may show **necrosis** within the fibroid",
+    "Leiomyosarcoma adjuvant treatment if mitotic count exceeds **10 per high powered field**",
+    "Carcinosarcoma was formerly called **malignant mixed Mullerian tumour**",
+    "Carcinosarcoma 5-year survival: **73%** if confined to uterus, **25%** if spread outside",
+    "Heterologous elements: tissues not normally in the uterus, such as **bone, cartilage and skeletal muscle**"
+   ],
+   "table": {
+    "head": [
+     "Tumour",
+     "Who and how",
+     "Key facts"
+    ],
+    "rows": [
+     [
+      "Endometrial stromal sarcoma",
+      "Perimenopausal; irregular bleeding, soft enlarged uterus",
+      "Mostly low grade; surgery"
+     ],
+     [
+      "Leiomyosarcoma",
+      "Rapidly growing pelvic mass and pain",
+      "Vascular spread to lung and brain; surgery"
+     ],
+     [
+      "Carcinosarcoma",
+      "Postmenopausal; PMB, fleshy mass protruding from cervix; prior pelvic irradiation",
+      "Surgery then radiotherapy"
+     ],
+     [
+      "Rhabdomyosarcoma",
+      "Children; grape-like mass from cervix, watery discharge",
+      "Primitive rhabdomyoblasts; high recurrence"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Endometrial cancer is the most common gynaecological malignancy; ovarian cancer causes the most deaths",
+  "Type 1 arises from hyperplasia (oestrogen driven); type 2 arises from atrophic endometrium",
+  "MRI stages endometrial cancer; CT is added only for high-grade tumours; biopsy makes the diagnosis",
+  "A normal pelvic examination does not exclude endometrial cancer",
+  "Endometrial thickness under 4 mm on TVUSS needs no further investigation",
+  "Stage II (cervical involvement) needs a modified radical hysterectomy, not a simple hysterectomy",
+  "Adjuvant radiotherapy lowers local recurrence without improving survival",
+  "Tamoxifen stimulates the endometrium although it blocks oestrogen in the breast",
+  "Stage IA and IB are split at 50% myometrial invasion; nodal metastases make it stage IIIC, not IV"
+ ]
+}

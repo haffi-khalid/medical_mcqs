@@ -1,0 +1,152 @@
+{
+ "n": 16,
+ "title": "Premalignant and malignant disease of the lower genital tract",
+ "sections": [
+  {"h": "HPV and aetiology", "points": [
+   "Cervical cancer is caused by **persistent high-risk HPV** infection",
+   "HPV: small **double-stranded DNA** virus, over 100 types, sexually transmitted",
+   "Low risk: **HPV 6 and 11** (benign warts); high risk: **HPV 16, 18, 31, 33 and 45**",
+   "Up to **80%** of adults show past infection; most is transient",
+   "**Smoking** impairs viral clearance; **HIV** and immunosuppressed transplant recipients are at high risk"
+  ]},
+  {"h": "Transformation zone and CIN", "points": [
+   "Ectocervix: squamous epithelium; endocervix: **columnar** epithelium with crypts",
+   "**Transformation zone**: between original and current squamocolumnar junction, formed by **metaplasia**; site of premalignancy and malignancy",
+   "**Nabothian follicle**: mucus retention where squamous epithelium covers columnar epithelium",
+   "**CIN** is intraepithelial; cancer once the **basement membrane** is breached",
+   "**Low grade (CIN 1)**: abnormal cells in the bottom third; **high grade (CIN 2 and 3)**: top two-thirds",
+   "Low-grade CIN regresses in up to **60%**; untreated high-grade CIN becomes cancer in about **20%**"
+  ]},
+  {"h": "Cytology, HPV testing and screening", "points": [
+   "**Liquid-based cytology** has replaced the Pap smear; normal in over 95%",
+   "**Dyskaryosis**: low grade (borderline or mild) or high grade (**moderate and severe**)",
+   "Sensitivity of one smear for high-grade CIN: only **40 to 70%**",
+   "High-risk HPV testing: very high **negative predictive value**",
+   "**High-grade cytology**: urgent colposcopy",
+   "**Minor abnormalities**: reflex high-risk HPV test; negative returns to routine recall, positive goes to colposcopy",
+   "**Primary HPV screening**: HPV test first, reflex cytology if positive",
+   "**Inadequate cytology**: repeat in 3 months",
+   "UK programme: women aged **25 to 64**, every **3 to 5 years**",
+   "**Under 25s are not screened**: lesions usually regress and treatment risks obstetric harm"
+  ]},
+  {"h": "Colposcopy", "points": [
+   "Cervix examined under **5 to 20 fold** magnification",
+   "**Acetic acid**: coagulates nucleoproteins, so CIN turns **white**",
+   "**Iodine**: CIN lacks glycogen, so it **fails to stain brown**",
+   "High grade: **see and treat** at the same visit; low grade: repeat colposcopy and cytology at **6 months**"
+  ]},
+  {"h": "Treatment of CIN", "points": [
+   "High-grade CIN: UK choice is **LLETZ** (loop diathermy) under local anaesthetic",
+   "Excision at least **7 mm deep**, because CIN extends into crypts",
+   "LLETZ: **95%** negative cytology at 6 months; **1%** of specimens show unsuspected microscopic cancer",
+   "Large or repeated excisions: **midtrimester miscarriage and preterm delivery**",
+   "**Cold coagulation**: a hot probe; destructive, **no specimen**",
+   "**Cone biopsy**: general anaesthetic; **5%** cervical stenosis or incompetence",
+   "**Test of cure** at **6 months**: high-risk HPV test plus cytology; negative: recall in **3 years**; positive: colposcopy"
+  ]},
+  {"h": "HPV vaccination", "points": [
+   "UK school programme: girls aged **12 to 13 years**",
+   "**Bivalent**: types 16 and 18, which cause over **70%** of cervical cancers",
+   "**Quadrivalent** (from 2011): adds types **6 and 11** (genital warts)"
+  ]},
+  {"h": "Cervical cancer: presentation and pathology", "points": [
+   "**Postcoital**, intermenstrual, prolonged or postmenopausal bleeding; friable mass that **bleeds on contact**",
+   "Advanced: pain, **vesicovaginal fistula**, anaemia, **renal failure from ureteric blockage**",
+   "**Squamous cell carcinoma 70%**; adenocarcinoma 30% in the UK, less often detected by screening",
+   "Adenocarcinoma precursor: **CGIN**, within the endocervical canal",
+   "Spread: **parametria**, bladder, vagina, rectum; nodes **iliac, obturator**, para-aortic; late to liver and lungs"
+  ]},
+  {"h": "Cervical cancer: investigation and staging", "points": [
+   "First investigation: **biopsy**",
+   "**MRI** of abdomen and pelvis; **chest X-ray**; examination under anaesthetic and **cystoscopy** if operability unclear",
+   "FIGO staging is **clinical**; other gynaecological cancers are staged by surgery and pathology",
+   "FIGO staging includes an **intravenous urogram**, superseded by MRI in higher income countries"
+  ],
+  "table": {"head": ["Stage", "Extent of disease", "5-year survival"], "rows": [
+   ["I", "Confined to the cervix", "83%"],
+   ["IA", "Microscopic: horizontal dimension 7 mm, depth of invasion 5 mm", ""],
+   ["IA1", "Horizontal 7 mm, depth 3 mm", ""],
+   ["IA2", "Horizontal 7 mm, depth between 3 and 5 mm", ""],
+   ["IB", "Clinical lesions confined to cervix, or preclinical lesions greater than IA", ""],
+   ["IB1", "Clinical lesion no greater than 4 cm", ""],
+   ["IB2", "Clinical lesion greater than 4 cm", ""],
+   ["II", "Beyond cervix: vagina (not lower third) and/or parametrium (not reaching pelvic side wall)", "65%"],
+   ["IIA", "Involves the vagina", ""],
+   ["IIB", "Infiltrates the parametrium", ""],
+   ["III", "Lower third of vagina and/or pelvic side wall", "36%"],
+   ["IIIA", "Lower third of vagina", ""],
+   ["IIIB", "Pelvic wall and/or hydronephrosis or non-functioning kidney from ureteric obstruction", ""],
+   ["IVA", "Mucosa of bladder or rectum and/or beyond the true pelvis", "10%"],
+   ["IVB", "Spread to distant organs", ""]
+  ]}},
+  {"h": "Cervical cancer: treatment", "points": [
+   "**IA1**: local excision (loop or cone) with clear margins; fertility preserved",
+   "**IB1**: radical (**Wertheim's**) hysterectomy and bilateral pelvic node dissection",
+   "IB1, fertility wanted: **radical trachelectomy** and pelvic node dissection; long-term cure less established",
+   "IB, unfit or too overweight: **pelvic radiotherapy**, similar success to surgery",
+   "**Stages II to IV**: radiotherapy with or without chemotherapy",
+   "Radical hysterectomy removes **uterus, cervix, upper third of vagina, paracervical tissue**; **ovaries can be spared**",
+   "Complications: **bladder atony**, sexual dysfunction from vaginal shortening, **lymphoedema**",
+   "**Cisplatin** with radiotherapy improves cure rates over radiotherapy alone",
+   "External beam: usually **45 Gy** in fractions over **4 weeks**; brachytherapy acts within **5 mm** of the rod",
+   "Radiotherapy: **5%** serious early effects (bowel perforation); late **vaginal stenosis**, haematuria, mucous diarrhoea; **menopause** if premenopausal"
+  ]},
+  {"h": "Vaginal cancer", "points": [
+   "Rare: **1 to 2%** of gynaecological malignancies; most vaginal tumours are **metastases** from endometrium and cervix",
+   "Primary: usually **squamous cell carcinoma**; peak age **60 to 70 years**",
+   "**Sarcoma botryoides**: young girls, peak at **8 years**",
+   "Over **60%** HPV associated; risks: previous cervical disease, **VaIN** (10% progression), pelvic radiotherapy",
+   "Bleeding or blood-stained discharge; mass or ulcer usually at the **top of the vagina**",
+   "Treatment: mostly **primary radiotherapy**; surgery for some early tumours"
+  ],
+  "table": {"head": ["FIGO stage", "Extent", "5-year survival"], "rows": [
+   ["I", "Confined to vagina", "75%"],
+   ["II", "Invades subvaginal tissue", "40%"],
+   ["III", "Invades pelvic side wall", "30%"],
+   ["IV", "Bladder or bowel mucosa, or beyond true pelvis", "0 to 20%"]
+  ]}},
+  {"h": "Vulval premalignancy and cancer", "points": [
+   "**VIN**: high-risk HPV; multifocal leukoplakic, erythematous or pigmented lesions; excision, laser or **imiquimod**; malignancy risk **10%**, higher if immunocompromised",
+   "**Lichen sclerosus**: leukoplakia in a **figure of eight**; superpotent steroid if symptomatic; malignancy risk **10%**",
+   "**Extramammary Paget's**: well-demarcated erythema with **cake icing** effect; wide excision; **10%** invasive disease, **30%** associated internal malignancy",
+   "Almost **90% squamous cell carcinoma**; others: melanoma, basal cell carcinoma, Bartholin gland adenocarcinoma",
+   "Two pathways: **HPV-associated on VIN 3** (younger) and **non-HPV on lichen sclerosus** (older)",
+   "Spread: local, then **inguinofemoral nodes**, then pelvic nodes; blood spread is late",
+   "**Biopsy** confirms; include the lesion edge"
+  ],
+  "table": {"head": ["Stage", "Extent of disease", "5-year survival"], "rows": [
+   ["I", "Confined to vulva", "90%"],
+   ["IA", "2 cm or less, stromal invasion 1 mm or less, no nodes", ""],
+   ["IB", "Over 2 cm or stromal invasion over 1 mm, no nodes", ""],
+   ["II", "Extends to lower third of urethra or vagina, or anus", "50%"],
+   ["III", "Positive inguinofemoral nodes", "30%"],
+   ["IIIA1", "1 node metastasis 5 mm or more", ""],
+   ["IIIA2", "1 to 2 node metastases under 5 mm", ""],
+   ["IIIB1", "2 or more node metastases 5 mm or more", ""],
+   ["IIIB2", "3 or more node metastases under 5 mm", ""],
+   ["IIIC", "Extracapsular spread", ""],
+   ["IV", "Invades regional or distant sites", "15%"],
+   ["IVA1", "Upper urethral or vaginal mucosa, bladder or rectal mucosa, fixed to pelvic bone", ""],
+   ["IVA2", "Fixed or ulcerated inguinofemoral nodes", ""],
+   ["IVB", "Distant metastases including pelvic nodes", ""]
+  ]}},
+  {"h": "Vulval cancer: treatment", "points": [
+   "Radical excision with margin of at least **10 mm**; under **5 mm** needs re-excision or radiotherapy",
+   "Invasion over **1 mm**: groin node surgery; under 1 mm, nodal metastasis under 5%",
+   "Lesions within **10 mm of the midline** need **bilateral** groin surgery",
+   "Groin lymphadenectomy: wound breakdown, lymphocyst, **chronic lymphoedema**; only **15%** have node metastases",
+   "**Sentinel node biopsy**: tumours **under 4 cm** with over 1 mm invasion; radioactive tracer plus **blue dye**",
+   "Positive sentinel node: full groin lymphadenectomy; danger is **false negatives**",
+   "**Adjuvant radiotherapy**: close or involved margins, or **two or more** positive groin nodes",
+   "**Neoadjuvant** (chemo)radiotherapy: very large tumours or those involving urethra or anus"
+  ]}
+ ],
+ "traps": [
+  "Cervical cancer staging is clinical; ovarian and endometrial staging rely on surgery and pathology",
+  "Hydronephrosis makes cervical cancer stage IIIB; bladder or rectal mucosa makes it IVA",
+  "Cold coagulation uses heat and gives no specimen",
+  "Minor cytological abnormality leads to a reflex HPV test, not straight to colposcopy",
+  "Most tumours found in the vagina are metastases",
+  "Vulval cancer: any positive inguinofemoral node is stage III; pelvic nodes are IVB"
+ ]
+}

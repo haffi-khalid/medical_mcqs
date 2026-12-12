@@ -1,0 +1,189 @@
+{
+ "n": 4,
+ "title": "Assessment of fetal wellbeing",
+ "sections": [
+  {
+   "h": "Ultrasound principles and safety",
+   "points": [
+    "Obstetric ultrasound first described by **Ian Donald** (Glasgow, 1959)",
+    "Frequency used: **3.5 to 7.0 MHz**",
+    "**Transvaginal** scan: early pregnancy, cervical length, lower placental edge, women with much abdominal adipose tissue",
+    "**Transabdominal** probe generally used after **12 weeks**",
+    "Reflection depends on the difference in **acoustic impedance** (related to density) between adjacent tissues",
+    "**Doppler shift**: frequency change proportional to red cell velocity; higher frequency if flow is towards the beam",
+    "**ALARA** principle: As Low As Reasonably Achievable; keep scans short, especially before **10 weeks**"
+   ]
+  },
+  {
+   "h": "Early pregnancy and dating",
+   "points": [
+    "**Gestational sac** seen from 4 to 5 weeks; **yolk sac** at about 5 weeks",
+    "Embryo measurable at 5 to 6 weeks; **fetal heart** beat by about **6 weeks**",
+    "**Missed miscarriage**: fetus seen but no heartbeat",
+    "**Blighted ovum** (anembryonic pregnancy): empty gestation sac",
+    "**Ectopic** suspected: positive pregnancy test with empty uterus, adnexal mass or fluid in pouch of Douglas",
+    "**Crown-rump length** dates pregnancy up to **13 weeks + 6 days**",
+    "**Head circumference** dates pregnancy from **14 to 20 weeks**; BPD and femur length also usable",
+    "Earlier measurement is more accurate; dating is unreliable after **20 weeks**",
+    "**EFW** from combined AC, HC, BPD and FL is more accurate than any single measure",
+    "**Asymmetric FGR**: brain sparing, HC relatively large compared with AC",
+    "Diabetic pregnancy: disproportionately large **abdominal circumference**",
+    "**Cessation of growth**: ominous sign of placental failure"
+   ]
+  },
+  {
+   "h": "Multiple pregnancy",
+   "points": [
+    "**Monochorionic** twins: higher perinatal mortality and risk of twin-to-twin transfusion syndrome",
+    "Monochorionic membrane: **two layers of amnion**, very thin septum",
+    "Dichorionic membrane: **two chorion and two amnion** layers, thick septum",
+    "**Twin peak (lambda) sign**: placental tissue at the membrane base, indicates **dichorionic**",
+    "Best time to determine chorionicity: **9 to 10 weeks**",
+    "**Two placental masses** or **different-sex** fetuses also confirm dichorionicity"
+   ]
+  },
+  {
+   "h": "Anomalies, placenta and cervix",
+   "points": [
+    "Major structural abnormalities occur in **2 to 3%** of pregnancies",
+    "Commonly detected: spina bifida, hydrocephalus, **achondroplasia**, exomphalos, gastroschisis, cleft lip, cardiac defects; hydrocephalus and neuronal migration disorders may appear late",
+    "Anomaly scan detection rate: **40 to 90%**; a normal scan does not guarantee a normal baby",
+    "Detection varies with anomaly type, maternal **body mass index** and fetal position",
+    "First trimester **soft markers**: absent nasal bone, increased **nuchal translucency**",
+    "Refer to fetal medicine if **nuchal fold over 6 mm** or two or more soft markers at anomaly scan",
+    "Low-lying placenta at 20 weeks: **15 to 20%** of women; only **10%** of these end as placenta praevia",
+    "Low-lying placenta: repeat scan at **34 weeks**",
+    "About **50%** of women delivering before 34 weeks have a short cervix at midtrimester",
+    "Cervical length: **transvaginal** probe; serial scans from **16 weeks** if previous spontaneous preterm birth or midtrimester loss",
+    "Short cervix: **progesterone** or **cervical cerclage** may reduce recurrent preterm birth",
+    "Raised liquor: **oesophageal atresia, anencephaly**; reduced liquor: **renal agenesis, posterior urethral valves**, FGR"
+   ]
+  },
+  {
+   "h": "Scan schedule",
+   "points": [
+    "NICE: offer scans at **10 to 14 weeks** and **18 to 21 weeks**",
+    "First trimester scan: gestational age, multiple pregnancy, **nuchal translucency** for Down's screening",
+    "**18 to 21 week** scan: screens for structural anomalies",
+    "Later scans only with a **clinical indication** or need for additional antenatal care"
+   ]
+  },
+  {
+   "h": "Amniotic fluid volume",
+   "points": [
+    "**Maximum vertical pool**: under **2 cm** oligohydramnios, over **8 cm** polyhydramnios",
+    "**AFI**: sum of the deepest cord-free vertical pool in each of four quadrants",
+    "Third trimester AFI normal: **10 to 25 cm**",
+    "AFI below 10 cm reduced; below **5 cm** oligohydramnios; above **25 cm** polyhydramnios",
+    "FGR lowers liquor: blood diverted from kidneys, so reduced **urine output**"
+   ]
+  },
+  {
+   "h": "Cardiotocograph",
+   "points": [
+    "Position: **left lateral** or semi-recumbent to avoid vena caval compression; record at least 30 minutes",
+    "Two transducers: **tocodynometer** for contractions, **Doppler ultrasound** for fetal heart rate",
+    "Four features: **baseline rate, baseline variability, accelerations, decelerations**",
+    "Normal baseline at term: **110 to 150 bpm**; up to **160 bpm** before term",
+    "Judge the baseline over **5 to 10 minutes**",
+    "Baseline falls with gestation as **parasympathetic** tone matures",
+    "**Tachycardia**: maternal or fetal infection, acute hypoxia, fetal anaemia, adrenoceptor agonists such as ritodrine",
+    "**Baseline variability**: fluctuations 2 to 6 times per minute; abnormal if under **10 bpm**",
+    "Reduced variability: hypoxia, infection, **opioids**, hypnotics, fetal sleep",
+    "Fetal deep sleep cycles last **20 to 30 minutes**",
+    "**Short-term (beat-to-beat) variability** rises with gestation; not visible on a standard CTG, needs computer analysis",
+    "**Acceleration**: rise of at least **15 bpm** for at least **15 seconds**",
+    "**Reactive trace**: two or more accelerations in 20 to 30 minutes; indicates a non-hypoxic fetus",
+    "**Deceleration**: fall of 15 bpm or more for more than 15 seconds; hypoxia or cord compression",
+    "**Late** decelerations occur after uterine tightening",
+    "**Suspicious CTG**: deliver if many risk factors; repeat later in the day if none",
+    "**Computerized CTG**: objective; reduces perinatal mortality compared with standard CTG",
+    "**Short-term variation of 3 ms or less**: metabolic acidaemia and early neonatal death"
+   ]
+  },
+  {
+   "h": "Biophysical profile",
+   "points": [
+    "Five components: **breathing movements, body movements, tone, CTG, amniotic fluid volume**",
+    "Each scores **2 or 0**; total 0 to 10",
+    "**8 or 10** normal; **6** equivocal, repeat within hours; **0, 2 or 4** abnormal",
+    "Fetuses sleep about **30%** of the time; scan at least 30 minutes",
+    "Systematic review: no reduction in perinatal deaths; **insufficient evidence** for use in high-risk pregnancy",
+    "Perinatal death: death in utero or within the **first week** of life"
+   ],
+   "table": {
+    "head": [
+     "Parameter",
+     "Score 2",
+     "Score 0"
+    ],
+    "rows": [
+     [
+      "Non-stress CTG",
+      "Reactive",
+      "Fewer than 2 accelerations in 40 minutes"
+     ],
+     [
+      "Breathing",
+      "30 seconds or more in 30 minutes",
+      "Under 30 seconds in 30 minutes"
+     ],
+     [
+      "Body movements",
+      "3 or more in 30 minutes",
+      "2 or fewer in 30 minutes"
+     ],
+     [
+      "Tone",
+      "One episode of limb flexion",
+      "No movement or flexion"
+     ],
+     [
+      "Amniotic fluid",
+      "Cord-free pocket over 1 cm",
+      "Pocket under 1 cm"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Doppler studies",
+   "points": [
+    "**Umbilical artery**: placental resistance; diastolic flow normally increases through gestation",
+    "High pulsatility or resistance index means **high resistance**",
+    "Umbilical artery resistance index above the **95th centile**: poor placental perfusion",
+    "**Absent or reversed end-diastolic flow**: strongly linked to fetal hypoxia and intrauterine death",
+    "Umbilical Doppler in high-risk pregnancy cut perinatal deaths from **1.7% to 1.2%**",
+    "Hypoxia: flow redistributed to **brain, heart and adrenals**; **middle cerebral artery** pulsatility index falls (cerebral redistribution)",
+    "Absent diastolic flow in **fetal aorta** implies acidaemia",
+    "**Ductus venosus**: most sensitive index of acidaemia and incipient heart failure",
+    "**Retrograde DV a-wave**: overt cardiac compromise, fetal death imminent, consider delivery",
+    "Fetal anaemia: MCA **peak systolic velocity** above the **95th centile**; used in Rhesus disease, twin-to-twin transfusion (donor twin) and parvovirus hydrops",
+    "**Uterine artery** Doppler: early diastolic **notch** predicts pre-eclampsia, FGR and abruption",
+    "Bilateral notches at 20 to 24 weeks: **60 to 70%** develop a complication",
+    "Uterine artery Doppler at **20 to 24 weeks** stratifies SGA risk; if abnormal, serial growth scans plus umbilical artery Doppler",
+    "**Cerebroplacental ratio**: MCA to umbilical artery pulsatility index ratio; abnormal predicts adverse outcome",
+    "Early-onset SGA is before **34 weeks**; late-onset after 34 weeks"
+   ]
+  },
+  {
+   "h": "Invasive procedures, 3D and MRI",
+   "points": [
+    "Ultrasound guides **amniocentesis, chorion villus sampling, cordocentesis**, bladder shunts and fetoscopy",
+    "**3D and 4D** ultrasound: adjunct for corpus callosum, spine, cleft lip and palate",
+    "**MRI**: better tissue characterization, especially fetal brain; ultrafast images in under 1 second",
+    "Fetal brain MRI after **laser** for twin-to-twin transfusion looks for ischaemic lesions"
+   ]
+  }
+ ],
+ "traps": [
+  "CRL dates up to 13 weeks + 6 days; HC from 14 to 20 weeks; no accurate dating after 20 weeks",
+  "Lambda (twin peak) sign means dichorionic; a thin septum means monochorionic",
+  "MCA pulsatility index falls in hypoxia; MCA peak systolic velocity rises in anaemia",
+  "Umbilical artery Doppler reflects the placenta; MCA and ductus venosus reflect the fetal response",
+  "Reduced fetal movements in a known small fetus: CTG is the first test, not Doppler",
+  "Fetal lie is not an indicator of fetal wellbeing",
+  "BPP score 6 is equivocal, not abnormal; repeat to exclude fetal sleep",
+  "Hydropic fetus after parvovirus exposure: MCA Doppler; treat with fetal blood transfusion rather than delivery"
+ ]
+}

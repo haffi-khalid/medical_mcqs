@@ -1,0 +1,202 @@
+{
+ "n": 11,
+ "title": "Perinatal infections",
+ "sections": [
+  {
+   "h": "Rubella",
+   "points": [
+    "**Togavirus**, droplet spread; febrile rash, but **20 to 50%** of mothers asymptomatic",
+    "Congenital rubella syndrome: **sensorineural deafness**, cataracts, blindness, encephalitis, endocrine problems",
+    "Fetal infection over **80%** in first 12 weeks, **25%** at end of second trimester",
+    "Defects in **100%** infected in the first 11 weeks; **16 to 20 weeks**: minimal risk of deafness only; after **20 weeks**: no risk",
+    "Infection before **16 weeks**: offer termination; later: reassure",
+    "**Live vaccine**: contraindicated in pregnancy; give postpartum, with contraception for **1 month**",
+    "UK routine screening stopped **April 2016**"
+   ]
+  },
+  {
+   "h": "Syphilis",
+   "points": [
+    "**Treponema pallidum**, sexually acquired; primary: **painless** genital ulcer at **3 to 6 weeks**",
+    "Secondary: **6 weeks to 6 months**; maculopapular rash, mucous membrane lesions",
+    "Untreated: **20%** cardiovascular tertiary syphilis, **5 to 10%** neurosyphilis",
+    "Early untreated maternal syphilis: **70 to 100%** of infants infected, about **25%** stillborn",
+    "Fetal effects: growth restriction, **hydrops**, congenital syphilis, stillbirth, preterm birth, neonatal death",
+    "Non-treponemal tests: **VDRL, RPR** (anticardiolipin; false positive in **lupus**)",
+    "Treponemal tests: **EIA, TPHA, FTA-abs**; EIA over 98% sensitive and 99% specific; **FTA-abs** is definitive",
+    "Screening false-positive rate **20%**: refer to GUM clinic; tests negative during incubation (average **25 days**)",
+    "**Parenteral penicillin** (benzathine): **98%** success in preventing congenital syphilis",
+    "**Jarisch-Herxheimer** reaction: fever and worse symptoms for 12 to 24 hours; may cause contractions and fetal distress"
+   ]
+  },
+  {
+   "h": "Toxoplasmosis",
+   "points": [
+    "**Toxoplasma gondii**: protozoan in **cat faeces**, soil, undercooked meat",
+    "Usually asymptomatic or **glandular fever-like**; UK does not screen; advise food and hand hygiene",
+    "Fetus: **ventriculomegaly** or microcephaly, **chorioretinitis**, cerebral calcification; most are asymptomatic at birth",
+    "Diagnosis: **Sabin Feldman dye test**; IgM may persist for years; **amniotic fluid PCR** for the fetus",
+    "**Spiramycin** (2 to 3 g daily for 3 weeks) reduces transplacental infection"
+   ],
+   "table": {
+    "head": [
+     "Trimester",
+     "Transmission",
+     "Fetal damage"
+    ],
+    "rows": [
+     [
+      "First",
+      "10%",
+      "85%"
+     ],
+     [
+      "Third",
+      "85%",
+      "10%"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Cytomegalovirus",
+   "points": [
+    "**DNA herpes virus**; respiratory droplets, excreted in urine; about **40%** of UK women susceptible",
+    "Congenital CMV in **1 to 2 per 200** infants; **13%** have problems at birth (hearing loss, learning difficulty)",
+    "Symptomatic congenital CMV: **40%** after primary infection, **1%** after reactivation; reactivation causes 30 to 50% of congenital infections",
+    "Fetal scan: growth restriction, microcephaly, **intracranial calcification**, ventriculomegaly, ascites, hydrops",
+    "Diagnosis: **seroconversion** against the booking sample (IgM alone is not enough); **amniotic fluid PCR**",
+    "Normal scan after confirmed infection: still **20%** risk of neurological abnormality"
+   ]
+  },
+  {
+   "h": "Chickenpox",
+   "points": [
+    "**Varicella zoster**; over **90%** of UK adults immune; about **3 per 1,000** pregnancies",
+    "Maternal: **pneumonia** in 10%, hepatitis, encephalitis; mortality **five times** that of non-pregnant adults",
+    "Significant contact: same room for **15 minutes** or face to face",
+    "Infectious from **48 hours before the rash** until vesicles crust (about 5 days)",
+    "After contact: check **VZV IgG**; if non-immune give **VZIG**, effective up to **10 days** after contact",
+    "Rash: **oral aciclovir 800 mg five times daily for 7 days** if within **24 hours** of onset and beyond **20 weeks**",
+    "**VZIG** has no benefit once the rash has developed",
+    "**Fetal varicella syndrome** (about 1%): dermatomal **skin scarring**, eye defects, **limb hypoplasia**, microcephaly; none after **28 weeks**",
+    "Detailed fetal scan at **16 to 20 weeks** or **5 weeks** after infection",
+    "Avoid delivery until **5 to 7 days** after rash onset",
+    "Neonate gets **VZIG** if born within **7 days** of maternal rash, or mother's rash appears within 7 days after birth",
+    "**Shingles** on a covered site: remote risk to a pregnant contact"
+   ]
+  },
+  {
+   "h": "Parvovirus B19",
+   "points": [
+    "**Respiratory droplet** spread; **50%** of women immune; common in those working with young children; child has **slapped cheek** rash",
+    "Transplacental transmission **17 to 33%**; fetus most vulnerable in the **second trimester**",
+    "Causes fetal **aplastic anaemia**, then **hydrops** from high output cardiac failure",
+    "High **middle cerebral artery** velocity suggests fetal anaemia",
+    "Diagnosis: maternal **IgM** seroconversion; **PCR** is the most sensitive test",
+    "Treatment: **in utero transfusion**; no neurological damage; fetal loss **10%** before 20 weeks, **1%** after"
+   ]
+  },
+  {
+   "h": "Listeria and malaria",
+   "points": [
+    "**Listeria monocytogenes**: motile **gram-positive bacillus**, intracellular; pregnancy risk about **18 times** higher",
+    "Sources: unpasteurized milk, **soft cheese**, pâté; multiplies at **refrigerator** temperature",
+    "Flu-like illness; **20%** miscarriage or stillbirth, over **50%** preterm, neonatal mortality **38%**",
+    "Clue: **meconium** staining in a preterm fetus; treat with IV **ampicillin 2 g every 6 hours**",
+    "Malaria: **Plasmodium falciparum** (female anopheline mosquito) has the worst prognosis; parasitaemia higher in **primiparous** women",
+    "Parasites sequester in the **placenta** even when blood films are negative",
+    "Maternal: cyclical fever, severe anaemia, **hypoglycaemia**, pulmonary oedema (about **50%** mortality); fetal: preterm delivery, FGR"
+   ]
+  },
+  {
+   "h": "Herpes simplex",
+   "points": [
+    "Genital herpes mostly **HSV-2**; commonest ulcerative sexually transmitted infection; painful ulcers, primary may cause **urinary retention**",
+    "Greatest risk: **primary** infection in the third trimester, especially within **6 weeks** of delivery (transmission **41%**)",
+    "First episode in third trimester: recommend **caesarean section**",
+    "**Recurrent** lesions at labour: risk only **1 to 3%**; caesarean not indicated",
+    "**Aciclovir 400 mg three times daily**; suppressive from **36 weeks**",
+    "Avoid **fetal scalp electrodes**, scalp sampling and membrane rupture"
+   ],
+   "table": {
+    "head": [
+     "Neonatal herpes",
+     "Death (treated)",
+     "Neurological morbidity"
+    ],
+    "rows": [
+     [
+      "Skin, eye, mouth",
+      "Rare",
+      "Under 2%"
+     ],
+     [
+      "Local CNS",
+      "6%",
+      "70%"
+     ],
+     [
+      "Disseminated",
+      "30%",
+      "17%"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Group B streptococcus",
+   "points": [
+    "**Streptococcus agalactiae**: gram-positive coccus, vaginal commensal in about **21%**",
+    "Commonest cause of severe **early-onset** (under **7 days**) neonatal infection; mortality 6% term, 18% preterm",
+    "Incidence **0.5 per 1,000** births, **2.5 per 1,000** with carriage this pregnancy; no universal UK screening; no **antenatal** treatment of carriage",
+    "Risk factors: fever over **38°C**, membranes ruptured over **18 hours**, under **37 weeks**, previous affected infant, GBS this pregnancy, GBS **bacteruria**",
+    "Intrapartum **IV penicillin 3 g, then 1.5 g four-hourly**; allergy: **clindamycin 900 mg** eight-hourly",
+    "No prophylaxis for planned caesarean with intact membranes, or carriage in a **previous** pregnancy only"
+   ]
+  },
+  {
+   "h": "Chlamydia and gonorrhoea",
+   "points": [
+    "**Chlamydia trachomatis**: obligate intracellular; commonest sexually transmitted organism; often asymptomatic",
+    "Chlamydia: preterm rupture of membranes, low birthweight; neonatal **conjunctivitis and pneumonia**",
+    "Treat with **azithromycin or erythromycin**; avoid **doxycycline**",
+    "**Neisseria gonorrhoeae**: gram-negative diplococcus; neonatal **ophthalmia neonatorum**; treat with **cephalosporins** and cover chlamydia"
+   ]
+  },
+  {
+   "h": "HIV",
+   "points": [
+    "**RNA retrovirus**; depletes **CD4** cells; vertical transmission mainly late third trimester, labour, delivery, breastfeeding",
+    "Interventions cut transmission from **25 to 30%** to under **2%** (UK rate **0.57%**)",
+    "Three measures: **antiretrovirals** (mother, and neonate for **4 to 6 weeks**), **caesarean** if viral load high, **no breastfeeding**",
+    "If not needed for her own health, start therapy at **28 to 32 weeks**",
+    "Vaginal delivery if viral load under **50 copies/ml at 36 weeks**",
+    "Caesarean if on **zidovudine monotherapy**, viral load above 50, or **hepatitis C** coinfection",
+    "Viral load over **1,000**: IV zidovudine at caesarean or membrane rupture",
+    "Infant diagnosis by **PCR** (maternal antibody crosses placenta): birth, 3 weeks, 6 weeks, 6 months",
+    "**Breastfeeding** doubles the transmission rate"
+   ]
+  },
+  {
+   "h": "Hepatitis B and C",
+   "points": [
+    "**HBV**: DNA virus; incubation **6 weeks to 6 months**; all pregnant women screened",
+    "Infants become carriers in **85%** if mother is **e antigen** positive, **31%** if negative",
+    "Baby gets **immunoglobulin plus vaccine** at birth (about **95%** preventable); vaccine at birth, **1 and 6 months**",
+    "**HCV**: RNA virus; vertical transmission **3 to 5%**, higher with HIV; no routine screening",
+    "HCV test: **antibody** then confirmatory **PCR**; interferon and **ribavirin** contraindicated in pregnancy",
+    "HCV alone: no elective caesarean; recommended only if also **HIV positive**"
+   ]
+  }
+ ],
+ "traps": [
+  "Toxoplasmosis: transmission **rises** with gestation while severity of damage **falls**",
+  "CMV and parvovirus: IgM alone is not proof; show **seroconversion** from the booking sample",
+  "VZIG **prevents** chickenpox after contact; **aciclovir** treats it once the rash appears",
+  "Parvovirus causes anaemia and hydrops but **no neurological damage**",
+  "Recurrent genital herpes is **not** an indication for caesarean; a third trimester first episode is",
+  "GBS found antenatally is **not treated antenatally**; antibiotics are given in labour",
+  "UK routine antenatal screening: **syphilis, HIV, hepatitis B**; not rubella (since 2016), toxoplasmosis, chickenpox, parvovirus, GBS or hepatitis C"
+ ]
+}

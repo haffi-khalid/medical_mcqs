@@ -1,0 +1,175 @@
+{
+ "n": 1,
+ "title": "Obstetric history and examination",
+ "sections": [
+  {
+   "h": "Dating the pregnancy",
+   "points": [
+    "Pregnancy is dated from the **LMP**, not conception; median duration **280 days (40 weeks)**",
+    "LMP dating assumes a **28 day** cycle, ovulation on **day 14** and a normal cycle (not just after the pill or a recent pregnancy)",
+    "EDD: LMP plus **9 months and 7 days**; if cycle longer than 28 days, add the difference",
+    "Ultrasound dating valid only **before 20 weeks**; later, variable fetal growth makes it unreliable",
+    "**Ultrasound dates** are more accurate than a certain LMP (ovulation timing is variable)",
+    "NICE: date by **crown-rump length** from **10+0 to 13+6 weeks**, by **head circumference** from **14 to 20 weeks**",
+    "Accurate dating underpins **fetal growth** assessment; reduces premature induction for **postmaturity** and early elective caesarean"
+   ]
+  },
+  {
+   "h": "Social history",
+   "points": [
+    "Maternal mortality higher in **older women**, the **most deprived** areas and some **ethnic minority** groups",
+    "**One third** of women experiencing domestic violence are hit for the first time while pregnant",
+    "All women should be seen **alone at least once** in pregnancy to allow disclosure of abuse",
+    "**Smoking**: dose-dependent fall in **birthweight**; also raises miscarriage, stillbirth and neonatal death",
+    "Alcohol: **complete abstinence** advised (safety unproven); probably harmless below **one drink per day**; **binge drinking** causes **fetal alcohol syndrome**",
+    "About **0.5 to 1%** continue recreational drugs in pregnancy; **cocaine and crack cocaine** are the most harmful"
+   ]
+  },
+  {
+   "h": "Previous obstetric history",
+   "points": [
+    "**Gravidity**: total number of pregnancies regardless of outcome",
+    "**Parity**: live births at any gestation or stillbirths after **24 weeks**; **twins count as 2**",
+    "Twins delivered, pregnant again: **gravida 2, para 2**; six miscarriages plus one live birth, pregnant again: **gravida 8, para 1** (or para **1+6**)",
+    "Record previous **mode of delivery**: caesarean section, difficult vaginal delivery, **postpartum haemorrhage**, significant perineal trauma",
+    "Recurrent miscarriage: risk of further miscarriage and **FGR**",
+    "Previous preterm delivery, abruption or FGR: each carries increased **recurrence** risk",
+    "Early-onset pre-eclampsia: increased risk of **pre-eclampsia and FGR**",
+    "**Macrosomic baby** or **unexplained stillbirth**: think **gestational diabetes**"
+   ]
+  },
+  {
+   "h": "Past gynaecological history",
+   "points": [
+    "Very long cycles suggest **polycystic ovarian syndrome**: insulin resistance, higher **gestational diabetes** risk",
+    "Conception soon after **combined pill** or **depot progesterone** makes LMP dating unreliable",
+    "Pregnancy with an **intrauterine device** in situ: increased **miscarriage** risk",
+    "Previous **pelvic inflammatory disease**: increased **ectopic pregnancy** risk",
+    "Previous ectopic: recurrence risk **1 in 10**; offer an **early ultrasound** to locate the pregnancy",
+    "Due cervical smear: take in the **first trimester**; does **not cause miscarriage**; state pregnancy on the form",
+    "Do not defer smears in high-risk women (previous abnormal or very overdue smear); deferral delays **cervical cancer** diagnosis",
+    "**Knife cone biopsy**: cervical incompetence (preterm delivery) and **stenosis** (dystocia in labour)",
+    "**LLETZ**: very small rise in preterm birth; more than one excision shortens the cervix and raises the risk",
+    "**Antiphospholipid syndrome**: further pregnancy loss, FGR and pre-eclampsia",
+    "**Balanced translocation**: occasionally congenital abnormality; **multiple first trimester terminations**: possible preterm delivery from cervical weakness",
+    "**Donor egg or sperm**: increased **pre-eclampsia** risk; do not record IVF or donor gametes without **written permission**"
+   ]
+  },
+  {
+   "h": "Medical, drug and family history",
+   "points": [
+    "Ask about **psychiatric history** at booking; significant illness needs a **multidisciplinary team**",
+    "Women with **epilepsy** often reduce medication through fear of fetal effects; they must **continue** it",
+    "**Prepregnancy counselling** for women on potentially harmful drugs such as some **anticonvulsants**",
+    "First-degree relative with **diabetes**: gestational diabetes; with **pre-eclampsia**: pre-eclampsia",
+    "First-degree relative with **thromboembolism**: thrombophilia and thrombosis; with serious psychiatric disorder: **puerperal psychosis**",
+    "Both parents: ask about congenital abnormality and genetic problems such as **haemoglobinopathies**"
+   ],
+   "table": {
+    "head": [
+     "Pre-existing disease",
+     "Effect on pregnancy"
+    ],
+    "rows": [
+     [
+      "Diabetes mellitus",
+      "Macrosomia, FGR, congenital abnormality, pre-eclampsia, stillbirth, neonatal hypoglycaemia"
+     ],
+     [
+      "Hypertension",
+      "Pre-eclampsia"
+     ],
+     [
+      "Renal disease",
+      "Worsening renal disease, pre-eclampsia, FGR, preterm delivery"
+     ],
+     [
+      "Epilepsy",
+      "More fits, congenital abnormality"
+     ],
+     [
+      "Venous thromboembolism",
+      "Higher risk in pregnancy; with thrombophilia possibly pre-eclampsia, FGR"
+     ],
+     [
+      "HIV",
+      "Mother-to-child transfer if untreated"
+     ],
+     [
+      "Connective tissue disease (SLE)",
+      "Pre-eclampsia, FGR"
+     ],
+     [
+      "Myasthenia gravis, myotonic dystrophy",
+      "Fetal neurological effects, maternal muscle fatigue in labour"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Weight, blood pressure and urine",
+   "points": [
+    "**BMI below 20**: higher risk of **FGR** and perinatal mortality",
+    "**BMI above 30**: gestational diabetes, hypertension, increased birthweight, higher perinatal mortality; fetal assessment harder",
+    "Normal booking weight and nutrition: **no need to repeat** weight measurement",
+    "BP: record as early as possible, then at **every visit**",
+    "Hypertension first found in early pregnancy: above **140/90 mmHg** twice at least **4 hours** apart; seek renal, endocrine, collagen-vascular causes",
+    "**90%** is essential hypertension, a **diagnosis of exclusion**",
+    "Measure BP **seated or semi-recumbent**; a cuff that is **too small over-estimates** BP",
+    "Use **Korotkoff V** (disappearance), more reproducible than IV; record to the nearest **2 mmHg**, no rounding",
+    "Screen all women for **asymptomatic bacteriuria** by **midstream urine culture** early in pregnancy; treatment reduces **pyelonephritis**",
+    "Acute pyelonephritis raises pregnancy loss and **premature labour** risk",
+    "Repeat visits: reagent strip urinalysis; any **proteinuria** needs evaluation for **pre-eclampsia**",
+    "Routine **heart auscultation** and formal **breast examination** are unnecessary; examine the heart if from a rheumatic heart disease area, or known murmur or heart disease"
+   ]
+  },
+  {
+   "h": "Abdominal examination and symphysis-fundal height",
+   "points": [
+    "Position: **semi-recumbent**; never flat in late pregnancy; **left lateral tilt** avoids **aortocaval compression**",
+    "**Linea nigra**: faint brown line from umbilicus to symphysis pubis; **striae gravidarum**: stretch marks",
+    "Palpation assesses **number, size, lie, presentation and engagement**",
+    "Measure **SFH** at each visit from **24 weeks**, tape centimetre marks **face down**, plot on a chart",
+    "**Customized SFH charts** use maternal height, weight, ethnicity and parity; mark **10th and 90th centiles**",
+    "Mean SFH about **20 cm at 20 weeks**, rising **1 cm per week** (36 cm at 36 weeks)",
+    "**Serial** measurements detect growth trends better than one-off values",
+    "Large SFH: **multiple pregnancy, macrosomia, polyhydramnios**",
+    "Small SFH: **FGR, oligohydramnios**"
+   ]
+  },
+  {
+   "h": "Lie, presentation, engagement and auscultation",
+   "points": [
+    "A pole is a head or bottom: **1 or 2 poles** singleton, **3 or 4** twins; large **fibroids** can mimic a pole",
+    "Assess lie and presentation only in late pregnancy, after **36 weeks** if uncomplicated",
+    "**Longitudinal**: a pole over the pelvis; **oblique**: leading pole just to one side; **transverse**: fetus directly across",
+    "Presentation: **cephalic** or **breech**; palpate two-handed; fetal position (occipito-anterior, lateral, posterior) guides auscultation",
+    "Whole head palpable and mobile: free, **5/5**; **engaged** when immobile with only **1/5 or 2/5** palpable",
+    "**Pinard stethoscope** is placed over the fetal **shoulder**; if heart not heard, switch to hand-held **Doppler**; with twins **both** hearts must be heard"
+   ]
+  },
+  {
+   "h": "Pelvic examination and other signs",
+   "points": [
+    "**Routine** antenatal pelvic examination is not necessary; usually a **speculum** examination suffices",
+    "Indications: excessive or offensive discharge, bleeding (placenta praevia excluded), smear, suspected **ruptured membranes**, assessing **FGM**",
+    "Consent and a **female chaperone** (never a relative) are needed, whatever the examiner's sex",
+    "**Cusco speculum**: insert blades **vertically**, rotate to horizontal with ratchet uppermost; no **antiseptic cream** if taking bacteriology swabs",
+    "Digital examination adds cervical **consistency and effacement**; allows **Bishop's score** before induction",
+    "Digital examination contraindicated: known **placenta praevia**, bleeding with unknown placental site and unengaged presenting part, **prelabour rupture of membranes**",
+    "Suspected pre-eclampsia: check ankle reflexes; **more than 3 beats of clonus** is pathological",
+    "Limb oedema affects **80%** of term pregnancies, a poor pre-eclampsia marker; note **facial** (non-dependent) oedema"
+   ]
+  }
+ ],
+ "traps": [
+  "Parity counts stillbirths after 24 weeks and live births at any gestation; twins add 2 to parity but 1 to gravidity",
+  "CRL dates the pregnancy up to 13+6 weeks; head circumference from 14 to 20 weeks; no scan dating after 20 weeks",
+  "The scan EDD is used regardless of the LMP",
+  "Korotkoff V, not IV, is the diastolic reading; a small cuff over-estimates",
+  "Unexplained stillbirth and macrosomia in a previous pregnancy point to gestational diabetes",
+  "Cone biopsy causes both incompetence (preterm delivery) and stenosis (dystocia)",
+  "Prelabour rupture of membranes: speculum yes, digital examination no (ascending infection)",
+  "Oedema is too common to indicate pre-eclampsia; clonus above 3 beats is pathological"
+ ]
+}

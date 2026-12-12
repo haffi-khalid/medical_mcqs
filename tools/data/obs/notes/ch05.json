@@ -1,0 +1,200 @@
+{
+ "n": 5,
+ "title": "Prenatal diagnosis",
+ "sections": [
+  {
+   "h": "Why test, and screening test attributes",
+   "points": [
+    "**Prenatal diagnosis**: identifying disease in the fetus before birth, usually after a positive screen",
+    "Triggers: **family history** of genetic disease, past **RhD alloimmunization**, serum screening (trisomy 21), 12 week dating or **20 week anomaly** scan",
+    "Screening test attributes: **relevance**, effect on management, **sensitivity**, **specificity**, predictive value, affordability, equity",
+    "**Sensitivity**: high detection rate; **specificity**: excludes the vast majority who are unaffected"
+   ]
+  },
+  {
+   "h": "Classification of tests",
+   "points": [
+    "Main **non-invasive** test: **ultrasound** for structural anomalies (neural tube defect, gastroschisis, cystic adenomatoid lung malformation, twin-to-twin transfusion)",
+    "**Viral serology**: no IgG or IgM early, then IgM and IgG later, suggests infection during pregnancy",
+    "Serology done only if scan suggests infection (**hydrops, ventriculomegaly**) or after exposure, for example parvovirus",
+    "**CVS and amniocentesis**: the two commonest invasive tests; give karyotype and single gene diagnosis (Down's, cystic fibrosis, thalassaemia)",
+    "**Cordocentesis**: rarely used; example **alloimmune thrombocytopaenia**",
+    "Ultrasound then invasive test: **diaphragmatic hernia, exomphalos, ventriculomegaly, duodenal atresia** (linked to chromosomal abnormality)",
+    "Invasive tests do **not** detect structural defects; **spina bifida** is diagnosed by ultrasound"
+   ]
+  },
+  {
+   "h": "Pretest counselling",
+   "points": [
+    "Clinician must know: condition and severity, accurate risk, that a test exists, sample needed, lab accuracy, **culture failure** rate, reporting time",
+    "Involve **Clinical Genetics** to confirm the history and the risk estimate",
+    "Options after an affected result: **continue** with planned care, **terminate**, or gain information on **recurrence risk**",
+    "Consent must be informed and free of **duress**; record on a consent form",
+    "Review **bloodborne virus** screening (HIV, hepatitis) before any invasive test; if unavailable, counsel on **vertical transmission** risk"
+   ]
+  },
+  {
+   "h": "Chorion villus sampling",
+   "points": [
+    "Samples rapidly dividing **trophoblast** cells of placental villi; placenta has the same genetic make-up as the fetus",
+    "Routes: **transabdominal** needle (commoner) or **transcervical** catheter or biopsy forceps",
+    "Transabdominal may fail with a **retroverted uterus** or a low **posterior** placenta",
+    "Prior scan: **viability**, singleton, gestation, placental site",
+    "Not before **10 weeks**; done from **11 weeks**; earlier CVS is linked to **limb defects**",
+    "Additional miscarriage risk about **2%**, on top of background risk",
+    "Common aneuploidies (21, 18, 13, X, Y) in **48 hours**; full culture **7 to 10 days**",
+    "**Placental mosaicism**: two cell lines in about **1%** of CVS, more than amniocentesis; may be **confined to placenta**",
+    "Mosaic result: discuss with genetics; may need **amniotic fluid** sampling to settle it",
+    "Advantages: **earlier**, surgical termination still possible, **more DNA** for rapid PCR (preferred for haemoglobinopathies)"
+   ]
+  },
+  {
+   "h": "Amniocentesis",
+   "points": [
+    "Takes **15 to 20 ml** of fluid containing amniocytes and fibroblasts from membranes, skin and genitourinary tract",
+    "Needle under **continuous ultrasound** control; done from **15 weeks**",
+    "Total loss after amniocentesis (background plus procedure): **1.9%**; quoted procedure risk **1%**",
+    "**Early amniocentesis** (before 14 to 15 weeks): more fetal loss, **talipes** and respiratory morbidity",
+    "Results timing as CVS: rapid aneuploidy **48 hours**, culture **7 to 10 days**",
+    "Also tests fluid for fetal viral infection, for example **cytomegalovirus**",
+    "Old uses now replaced by ultrasound: **AFP** for spina bifida, **spectrophotometry** (optical density at **450 nm**, bilirubin) for RhD disease"
+   ]
+  },
+  {
+   "h": "Cordocentesis and aftercare",
+   "points": [
+    "Indications: **fetal blood** needed or rapid full karyotype; commonest is suspected severe **fetal anaemia or thrombocytopaenia**, with immediate transfusion available",
+    "Site: cord at its **placental insertion**, because it is fixed there",
+    "From about **20 weeks**; miscarriage risk **2 to 5%**, varies with indication and placental position",
+    "Aftercare: label sample with the patient, document, avoid **strenuous exercise for 24 hours**",
+    "Mild pain should settle with **paracetamol**; report fever, bleeding, persistent pain or **fluid leak**",
+    "**RhD negative**: give **anti-D**, with a **Kleihauer test** if beyond 20 weeks"
+   ],
+   "table": {
+    "head": [
+     "Test",
+     "From",
+     "Miscarriage risk"
+    ],
+    "rows": [
+     [
+      "CVS",
+      "11 weeks",
+      "2%"
+     ],
+     [
+      "Amniocentesis",
+      "15 weeks",
+      "1%"
+     ],
+     [
+      "Cordocentesis",
+      "About 20 weeks",
+      "2 to 5%"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Down's syndrome screening",
+   "points": [
+    "**Down's syndrome**: commonest reason for invasive prenatal testing in the UK",
+    "NICE: offer screening to all; test should detect at least **75%** for a **3%** false-positive rate",
+    "First trimester **combined test** (recommended): **NT** plus CRL at 11+2 to 14+1 weeks, with **hCG and PAPP-A** at 10+0 to 14+1 weeks",
+    "**Quadruple test** (late bookers or NT not measurable): **hCG, AFP, unconjugated oestriol, inhibin A** at **14+2 to 20+0 weeks**",
+    "Down's pattern: **raised** hCG, inhibin A and NT; **reduced** PAPP-A, AFP and oestriol",
+    "Marker sources: PAPP-A and hCG from **syncytiotrophoblast**; AFP from fetal **yolk sac and liver**; oestriol from placenta and **fetal adrenals**; inhibin A from placenta",
+    "Risk rises with **maternal age**; age risk is adjusted by the markers",
+    "Screening is not diagnosis: at a **1:10** risk, 90% of fetuses are normal",
+    "**Previous Down's pregnancy**: classed screen positive whatever the markers",
+    "Extra markers: **nasal bone**, frontomaxillary nasal angle, **tricuspid regurgitation**, **ductus venosus** waveform; raise sensitivity, cut false positives"
+   ]
+  },
+  {
+   "h": "Cell-free fetal DNA",
+   "points": [
+    "**cffDNA** comes from fetus and placenta; fetal fraction about **10% at 10 weeks**, rising with gestation",
+    "Usually undetectable by the **first day** after birth",
+    "Uses: **fetal RhD** group, **fetal sex** in X-linked disorders, **skeletal dysplasias** such as achondroplasia",
+    "**NIPT** detects about **98%** of Down's, Patau's and Edward's; **not diagnostic**, confirm by invasive test",
+    "Low fetal fraction gives inconclusive results; **maternal obesity** is a cause; repeat later",
+    "Before **9 weeks**: take two samples **1 week apart**",
+    "**FGFR3** mutation (achondroplasia, thanatophoric dysplasia): found in an unaffected mother's blood means an affected fetus",
+    "Skeletal dysplasia on scan: long bones below the **3rd centile**, small narrow chest, normal head and abdomen",
+    "RhD-positive DNA in an **RhD-negative** mother means an RhD-positive fetus, at risk of haemolytic disease; **Kell** can also be typed",
+    "**X-linked recessive** carrier mother (Duchenne): **1 in 4** fetuses affected; Y DNA absent means female, so no CVS needed"
+   ]
+  },
+  {
+   "h": "Other new developments",
+   "points": [
+    "**Fetal MRI**: better for CNS anomalies, especially the cause of **ventriculomegaly**; limited by fetal motion",
+    "**3D ultrasound**: surface rendering shows **cleft lip and palate**; can show an intact **corpus callosum**",
+    "**Chromosomal microarray**: finds **submicroscopic** abnormalities missed by karyotype; needs fetal tissue from an invasive test",
+    "Microarray may give results of **uncertain significance**; counsel fully beforehand"
+   ]
+  },
+  {
+   "h": "Neural tube and abdominal wall defects",
+   "points": [
+    "Ultrasound detects at least **90%** of neural tube defects, gastroschisis and exomphalos",
+    "Spina bifida signs: **lemon-shaped** head, **banana-shaped** cerebellum, ventriculomegaly, talipes",
+    "Spina bifida outlook: **lower lesions** do better; problems with mobility, **bladder and bowel continence**, low IQ, repeated surgery",
+    "Neural tube defect recurrence: **5%** after one, **12%** after two, **20%** after three affected pregnancies",
+    "Risk factors: maternal **diabetes**, **epilepsy** and antiepileptic drugs, **obesity**; commoner in Ireland, Scotland and North West England",
+    "Folic acid **400 micrograms** from at least **3 months** before conception through the first trimester; **5 mg** after an affected pregnancy",
+    "Exomphalos cannot be diagnosed before **12 weeks** (physiological herniation); other anomalies in **70 to 80%**, chromosomal in about **one-third**",
+    "Gastroschisis: fetus often small; induce about **37 weeks**; no benefit from **caesarean**; survival up to **97%** in simple cases",
+    "Gastroschisis: late bowel dilatation risks ischaemia and **atresia**; repair by primary closure or a **silo**; caesarean may be indicated if liver also herniated"
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "Exomphalos",
+     "Gastroschisis"
+    ],
+    "rows": [
+     [
+      "Covering",
+      "Membrane, smooth outline",
+      "None, free bowel loops"
+     ],
+     [
+      "Cord",
+      "Inserts into apex of sac",
+      "Defect lateral, usually right"
+     ],
+     [
+      "Chromosomal risk",
+      "High, offer karyotype",
+      "Not increased"
+     ],
+     [
+      "Other anomalies",
+      "Very high, with genetic syndromes",
+      "Relatively low"
+     ],
+     [
+      "Contents",
+      "May include liver, stomach, spleen",
+      "Usually small bowel only"
+     ],
+     [
+      "Liquor",
+      "Polyhydramnios",
+      "Oligohydramnios"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "AFP is **reduced** in Down's syndrome; a raised AFP gives a low-chance result",
+  "NIPT with cffDNA is a **screening** test for aneuploidy, not a diagnostic one",
+  "No invasive test is suitable at **9 weeks**; only cffDNA testing is possible then",
+  "Mosaicism is commoner with **CVS** than amniocentesis and may be confined to the placenta",
+  "**Fetal anaemia** is diagnosed by cordocentesis; middle cerebral artery Doppler only screens for it",
+  "Gastroschisis lies to the **right** of the cord with no sac; exomphalos has the cord at its apex",
+  "A female fetus of a Duchenne carrier is never affected, but has a **1 in 2** chance of being a carrier"
+ ]
+}

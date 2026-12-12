@@ -1,0 +1,184 @@
+{
+ "n": 4,
+ "title": "Disorders of menstrual bleeding",
+ "sections": [
+  {
+   "h": "Terminology of abnormal uterine bleeding",
+   "points": [
+    "**AUB**: umbrella term for disorders of menstrual bleeding",
+    "**HMB** replaces menorrhagia",
+    "**BEO** (bleeding of endometrial origin) replaces dysfunctional uterine bleeding: a **diagnosis of exclusion**",
+    "**IMB**: bleeding between periods; often endometrial or cervical polyps, also endometriosis",
+    "**PCB**: bleeding after sex; often a cervical abnormality",
+    "**PMB**: bleeding more than **1 year** after periods stop; exclude endometrial pathology or vaginal atrophy",
+    "FIGO **PALM** (structural): Polyps, Adenomyosis, Leiomyoma, Malignancy",
+    "FIGO **COEIN** (non-structural): Coagulopathy, Ovulatory, Endometrial, Iatrogenic, Not classified",
+    "Initial work-up: speculum, swabs, smear if due, then TVUSS and endometrial biopsy as needed"
+   ]
+  },
+  {
+   "h": "Heavy menstrual bleeding: definition and causes",
+   "points": [
+    "Defined as loss over **80 ml** per period; in practice diagnosed on the woman's **own perception**",
+    "Measured blood loss correlates poorly with haemoglobin",
+    "Most common menstrual disorder: **20 to 30%** of women of reproductive age",
+    "**5%** of women aged 30 to 49 consult their GP with HMB each year",
+    "**Fibroids** account for **30%** of HMB",
+    "**Adenomyosis**: **70%** have AUB or HMB",
+    "Other causes: endometrial polyps, **von Willebrand disease**, PID, thyroid disease, warfarin, IUD, endometrial or cervical carcinoma",
+    "Coagulation disorders are present in **20%** of women with unexplained HMB",
+    "BEO: disordered endometrial **prostaglandin** production and abnormal vascular development implicated",
+    "HMB since **menarche**: pathology much less likely",
+    "Heavy irregular anovulatory bleeds: early puberty, PCOS, perimenopause"
+   ],
+   "table": {
+    "head": [
+     "Associated symptom",
+     "Suggests"
+    ],
+    "rows": [
+     [
+      "Irregular bleeding, IMB, PCB",
+      "Endometrial or cervical polyp, or other cervical abnormality"
+     ],
+     [
+      "Easy bruising, bleeding from other sites, PPH, postoperative or dental bleeding, family history",
+      "Coagulation disorder"
+     ],
+     [
+      "Unusual vaginal discharge",
+      "PID"
+     ],
+     [
+      "Urinary symptoms, abdominal mass or fullness",
+      "Pressure from fibroids"
+     ],
+     [
+      "Weight change, skin changes, fatigue",
+      "Thyroid disease"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Investigations for HMB (NICE)",
+   "points": [
+    "**FBC in all** women; **serum ferritin** should not be done",
+    "**Coagulation screen** only if HMB since menarche or family history of coagulation defect",
+    "**Hormone testing** should not be done; **thyroid tests** only if history suggests thyroid disease",
+    "**Pelvic ultrasound** if PCB, IMB, pain or pressure symptoms, enlarged uterus or palpable mass",
+    "High vaginal and endocervical swabs",
+    "**Endometrial biopsy**: age over **45**, treatment failure, HMB with IMB, or before ablation",
+    "PMB with endometrial thickness over **4 mm** on TVUSS also needs biopsy or hysteroscopy",
+    "**Outpatient hysteroscopy** with biopsy: biopsy failed or insufficient, TVUSS inconclusive, or treatable polyp or submucosal fibroid",
+    "Hysteroscopy under general anaesthetic: outpatient not tolerated, cervix needs dilating, large polyps or fibroids"
+   ]
+  },
+  {
+   "h": "Medical management of HMB",
+   "points": [
+    "Medical treatment first when there is no structural or histological abnormality",
+    "NICE order: **LNG-IUS**, then tranexamic acid, mefenamic acid or COCP, then norethisterone, then GnRH agonists",
+    "**LNG-IUS**: first line if use for at least **12 months** is expected; unsuitable if wishing to conceive",
+    "**Norethisterone 15 mg daily** from day **6 to day 26** of the cycle",
+    "**GnRH agonists**: short term only because hypo-oestrogenism predisposes to **osteoporosis**",
+    "GnRH agonist uses: shrink fibroids preoperatively, suppress endometrium before hysteroscopy, respite to restore haemoglobin"
+   ],
+   "table": {
+    "head": [
+     "Drug",
+     "Action",
+     "Blood loss reduction"
+    ],
+    "rows": [
+     [
+      "LNG-IUS",
+      "Intrauterine progestogen",
+      "About 95% by 1 year"
+     ],
+     [
+      "Tranexamic acid",
+      "Antifibrinolytic, taken during menses",
+      "50%"
+     ],
+     [
+      "Mefenamic acid",
+      "Inhibits prostaglandin synthesis",
+      "30%"
+     ],
+     [
+      "COCP",
+      "Hormonal",
+      "Slightly lighter periods"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Surgical management of HMB",
+   "points": [
+    "For failed medical treatment or associated pressure symptoms or prolapse",
+    "**Family must be complete** before hysterectomy and also before endometrial ablation",
+    "Pregnancy after ablation risks prematurity and **morbidly adherent placenta**",
+    "**Ablation** suits a uterus no bigger than **10 weeks** size with fibroids under **3 cm**",
+    "First generation: transcervical resection of endometrium, rollerball",
+    "Second generation (should be offered, and before hysterectomy): **impedance controlled**, **thermal balloon**, **microwave**",
+    "After ablation: **40%** amenorrhoea, **40%** markedly lighter, **20%** no change",
+    "**Myomectomy**: large fibroids with pressure symptoms in women wishing to conceive",
+    "**Transcervical resection** of a large submucosal fibroid also preserves fertility",
+    "**UAE** (artery embolization): HMB associated with fibroids",
+    "**Hysterectomy**: non-responders; may be first line for large fibroids with pressure symptoms or prolapse"
+   ]
+  },
+  {
+   "h": "Acute HMB",
+   "points": [
+    "Admit, pelvic examination, FBC, coagulation screen, biochemistry, IV access, resuscitate or transfuse",
+    "**Tranexamic acid** oral or IV; **high-dose progestogens** to arrest bleeding; TVUSS",
+    "Medium term: consider suppression with GnRH analogue or ulipristal acetate; then long-term plan"
+   ]
+  },
+  {
+   "h": "Dysmenorrhoea: types and assessment",
+   "points": [
+    "Painful menstruation, affecting **45 to 95%** of women of reproductive age",
+    "**Primary**: since menarche, unlikely to have pathology; improves after childbirth and with age",
+    "**Secondary**: develops over time, usually has a cause",
+    "Secondary causes: **endometriosis**, adenomyosis, PID; rarely cervical stenosis and haematometra",
+    "Pain **preceding the period** is a vital clue to **endometriosis**",
+    "Pain with passage of clots: reducing flow may help",
+    "Flushing and nausea in primary dysmenorrhoea may be **prostaglandin** related",
+    "Endometriosis signs: pelvic mass (endometrioma), **fixed uterus**, nodules in pouch of Douglas or uterosacral ligaments",
+    "**Red flags**: abnormal cervix, persistent PCB or IMB, pelvic mass that is not obviously uterus",
+    "Pelvic examination is omitted in adolescents"
+   ]
+  },
+  {
+   "h": "Dysmenorrhoea: investigation and treatment",
+   "points": [
+    "High vaginal and endocervical swabs; TVUSS for endometrioma or adenomyosis (enlarged heterogeneous uterus)",
+    "**Diagnostic laparoscopy**: history suggests endometriosis, symptoms persist with normal swabs and scan, or patient wants a diagnosis",
+    "Laparoscopy is not usually done for primary dysmenorrhoea",
+    "Hysteroscopy for suspected cervical stenosis only; not routine",
+    "**NSAIDs** (naproxen, ibuprofen, mefenamic acid): effective in most women",
+    "**COCP**: widely used but little trial evidence in primary dysmenorrhoea",
+    "Progestogens (desogestrel, medroxyprogesterone, etonogestrel) cause anovulation and amenorrhoea",
+    "**LNG-IUS**: effective, also treats endometriosis and adenomyosis; often first line before laparoscopy",
+    "**Heat**: strong evidence, as effective as NSAIDs",
+    "Low fat vegetarian diet and exercise may help",
+    "**GnRH analogues**: not first line; if pain persists on them, hysterectomy is unlikely to help",
+    "Surgery: laparoscopic adhesiolysis, treatment of endometriosis, drainage of endometriomas"
+   ]
+  }
+ ],
+ "traps": [
+  "Ferritin and hormone profile are **not** part of HMB work-up; FBC is for everyone",
+  "HMB aged over **45** with a normal-sized uterus: next step is **endometrial biopsy**",
+  "First line for HMB when not wishing to conceive: **LNG-IUS**, not COCP or ablation",
+  "Tranexamic acid reduces loss by 50%, mefenamic acid by 30%",
+  "Endometrial ablation is not for women who want future pregnancy",
+  "The 4 mm endometrial thickness cut-off relates to PMB",
+  "Primary dysmenorrhoea starts at menarche; pain before the period points to endometriosis",
+  "BEO is diagnosed only after other causes are excluded"
+ ]
+}

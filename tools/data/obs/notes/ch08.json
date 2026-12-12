@@ -1,0 +1,214 @@
+{
+ "n": 8,
+ "title": "Preterm labour",
+ "sections": [
+  {
+   "h": "Definition and epidemiology",
+   "points": [
+    "Preterm labour (PTL): onset of labour before **37 weeks**",
+    "Worldwide **15 million** preterm births a year; **1.1 million** die; up to **three times** commoner in emerging economies",
+    "Preterm delivery types: spontaneous PTL **50%**, PPROM **25%**, maternal or fetal indication **25%**",
+    "Indicated deliveries: usually **pre-eclampsia**, FGR, maternal cardiac or renal disease",
+    "50% survival reached at **24 weeks** in high-income countries; not until **34 weeks** in low-income countries",
+    "Preterm birth rate rose from about 6% in the 1960s to a peak near **10%**",
+    "Most important cause of perinatal morbidity and mortality, and of **under-5** mortality worldwide",
+    "Humans are prone to PTL: possible link to **bipedalism** (narrow pelvis) and **encephalization** (large head)"
+   ]
+  },
+  {
+   "h": "Risk factors",
+   "points": [
+    "Maternal age: **teenagers** and advanced age; more common in **first pregnancies**",
+    "Social: deprivation, unmarried status, stress, poor nutrition",
+    "Substances: **smoking**, cocaine, alcohol; smoking cessation programmes reduce preterm birth",
+    "Ethnicity: higher in **African or Afro-Caribbean** women",
+    "**85%** of preterm deliveries from PTL and PPROM occur in low-risk women"
+   ]
+  },
+  {
+   "h": "Endocrinology of labour",
+   "points": [
+    "Quiescence maintained by **progesterone**, relaxin, hCG and prostacyclin",
+    "Labour onset: more **gap junctions** synchronize the myometrium",
+    "**Contraction-associated proteins**: gap junction proteins, oxytocin and prostanoid receptors, PG synthesis enzymes",
+    "Contractions are a **late** event, after cervical remodelling and membrane activation",
+    "Human progesterone levels **stay high**; labour involves functional withdrawal (more **PRA**, less PRB, NFκB)",
+    "**RU486** (progesterone receptor antagonist) can induce labour",
+    "Labour is inflammatory: raised **IL-1β, IL-6, TNFα**",
+    "Oxytocin production does **not** rise; myometrial sensitivity rises through more **oxytocin receptors**",
+    "Receptor activation releases intracellular calcium, activating **myosin light chain kinase**",
+    "Prostaglandins come from **arachidonic acid**; **PGHS-2** is rate limiting",
+    "**PGF2α** procontractile; **PGI2** prorelaxant; PGE2 either (EP1 and 3 contract, EP2 and 4 relax)",
+    "**Amnion** is the main site of PG synthesis; myometrium the site of action",
+    "Chorion **PGDH** metabolizes PGs; it falls at labour onset"
+   ]
+  },
+  {
+   "h": "Causes: cervical weakness and infection",
+   "points": [
+    "Cervical weakness: **painless** cervical dilatation; history of painless second trimester loss",
+    "Common risk factor: previous **cervical surgery**",
+    "**Three or more** operative cervical dilatations may also raise risk; a single one is unlikely to",
+    "**Chorioamnionitis**: major cause, especially before 32 weeks",
+    "It raises preterm delivery risk **threefold** with intact and **fourfold** with ruptured membranes",
+    "Usual route: **ascending** from the vagina",
+    "Infection complicates **33%** of deliveries after PPROM; positive amniotic cultures in **83%** of babies under 1 kg",
+    "**Bacterial vaginosis**: 16% of pregnant women; relative risk 5 to 7.5 if found before 16 weeks",
+    "Treating bacterial vaginosis does not consistently reduce preterm delivery; **screen high-risk women** and treat positives",
+    "Fetal inflammatory response causes **periventricular leukomalacia**; raised amniotic IL-6 linked to IVH and PVL"
+   ]
+  },
+  {
+   "h": "Causes: distension, uterine anomalies, haemorrhage, stress",
+   "points": [
+    "Multiple births (only **2%** of pregnancies): **56%** deliver before 37 weeks; 10 to 15% before 32 weeks",
+    "Mean delivery: triplets **32 weeks**, quadruplets **28 weeks**",
+    "Twins: **six to sevenfold** cerebral palsy risk; 100-fold if one twin dies antenatally",
+    "Polyhydramnios: preterm delivery in **7 to 25%**",
+    "Severe polyhydramnios: amnio-drainage or **indomethacin** (reduces fetal urine); watch the ductus arteriosus",
+    "**Müllerian anomalies**: up to 4% of women; adverse outcome in up to 25% (miscarriage, PPROM, preterm birth, FGR, breech)",
+    "Bleeding releases **thrombin**, which directly stimulates contractions",
+    "**Subchorionic haematoma** in early pregnancy raises later PPROM risk",
+    "Placental abruption: **1%** of pregnancies; fetal death common when **50% or more** of the placenta separates",
+    "Abruption risks: pre-eclampsia, hypertension, previous abruption, trauma, **smoking, cocaine**, multiple pregnancy, polyhydramnios, thrombophilia, advanced age, PPROM",
+    "Stress pathway may involve early rise in **corticotrophin-releasing hormone**"
+   ]
+  },
+  {
+   "h": "Assessment and tocolysis",
+   "points": [
+    "Threatened PTL: up to **70%** do not deliver that admission; up to 50% reach term",
+    "**Fetal fibronectin**: glycoprotein 'glue' at the chorion-decidua interface; tested in cervicovaginal fluid at **22 to 36 weeks**",
+    "Negative fibronectin: very high **negative predictive value**, most go home; positive: admit for tocolysis and steroids",
+    "Aim of tocolysis: time for **corticosteroids** and in utero transfer",
+    "Tocolysis does **not** improve neonatal outcome",
+    "First choice: **nifedipine** or **atosiban**",
+    "Network meta-analysis: **PG inhibitors and calcium channel blockers** probably the best tocolytics",
+    "Beta-agonists: rarely used in UK; risk greater with large fluid volumes, multiple pregnancy, cardiac disease",
+    "Side-effects least with atosiban, intermediate with nifedipine, greatest with **beta-agonists**",
+    "Indomethacin ductus closure: risk rises sharply from **32 weeks**; reversible on stopping",
+    "Magnesium sulphate: no proven tocolytic benefit; used for **neuroprotection** (less cerebral palsy)"
+   ],
+   "table": {
+    "head": [
+     "Tocolytic",
+     "Action",
+     "Key problem"
+    ],
+    "rows": [
+     [
+      "Ritodrine, salbutamol, terbutaline",
+      "β2 agonist, raises cyclic AMP",
+      "Pulmonary oedema (1 in 350 to 400)"
+     ],
+     [
+      "Indomethacin",
+      "Non-specific COX inhibitor",
+      "Ductus closure, oligohydramnios, necrotizing enterocolitis"
+     ],
+     [
+      "Nifedipine",
+      "Blocks L-type calcium channels",
+      "Intermediate side-effects"
+     ],
+     [
+      "Atosiban",
+      "Oxytocin and vasopressin V1a antagonist",
+      "Best tolerated"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Corticosteroids and antibiotics",
+   "points": [
+    "**Corticosteroids**: greatest influence on preterm neonatal outcome",
+    "Single course cuts mortality **31%**, RDS **44%**, IVH **46%**",
+    "**Betamethasone or dexamethasone**: both cross the placenta in active form",
+    "Avoid dexamethasone preparations with **sulphite** preservative (neurotoxicity)",
+    "Repeated courses: concern over lower **birthweight** and brain size",
+    "**ORACLE**: erythromycin improved neonatal outcome in PPROM; no benefit with intact membranes",
+    "PPROM: **erythromycin for 10 days**"
+   ]
+  },
+  {
+   "h": "PPROM",
+   "points": [
+    "Occurs in about **2%** of pregnancies; up to **one-third** of preterm deliveries",
+    "**50%** deliver within 1 week, 75% within 2 weeks",
+    "Diagnosis: history plus **pool of liquor** on speculum examination",
+    "PPROM before 23 weeks: **pulmonary hypoplasia** (about 50% at 19 weeks, 10% at 25 weeks)",
+    "Amniotic fluid over **2 cm**: less pulmonary hypoplasia",
+    "Before **34 weeks**: conservative unless chorioamnionitis; after **37 weeks**: immediate induction",
+    "Surveillance: temperature, pulse, CTG, rising **white cell count or CRP**",
+    "Genital swab cultures correlate poorly with chorioamnionitis",
+    "**Tocolysis is contraindicated** in PPROM"
+   ]
+  },
+  {
+   "h": "Prediction",
+   "points": [
+    "Previous preterm delivery raises risk **four times**",
+    "Two previous preterm deliveries: relative risk **6.5**; two previous term deliveries: 0.5",
+    "Cervical length: **transvaginal ultrasound** is the most accurate method",
+    "Cervical length plus history predicts **80.6%** of extremely early spontaneous preterm delivery",
+    "Universal cervical length screening is not approved: **not cost effective**"
+   ]
+  },
+  {
+   "h": "Prevention",
+   "points": [
+    "Intramuscular **hydroxyprogesterone caproate**: for previous preterm birth (licensed in USA)",
+    "Vaginal progesterone: for short cervix; **OPPTIMUM** trial found no benefit",
+    "Cerclage timing: best after **12 to 14 weeks**; usual suture **Mersilene tape** (non-absorbable)",
+    "Benefit shown with **three or more** previous late miscarriages or preterm deliveries",
+    "Vaginal suture usually removed **without regional anaesthesia**",
+    "Neither progesterone nor cerclage reduces preterm delivery in **multiple pregnancy**",
+    "Transabdominal cerclage: after failed vaginal cerclage or extensive cervical surgery; needs **two laparotomies**",
+    "**Arabin pessary** may reduce preterm delivery; studies ongoing"
+   ],
+   "table": {
+    "head": [
+     "Cerclage",
+     "Indication or technique"
+    ],
+    "rows": [
+     [
+      "History indicated",
+      "Multiple midtrimester losses or preterm deliveries"
+     ],
+     [
+      "Ultrasound indicated",
+      "Cervix under 25 mm with cervical surgery or previous preterm birth"
+     ],
+     [
+      "Rescue",
+      "Cervix dilating without contractions"
+     ],
+     [
+      "McDonald",
+      "Purse-string at cervicovaginal junction, no bladder mobilization"
+     ],
+     [
+      "Shirodkar",
+      "High purse-string after bladder mobilization, above cardinal ligaments"
+     ],
+     [
+      "Transabdominal",
+      "At cervicoisthmic junction by laparotomy or laparoscopy; preconception or first trimester"
+     ]
+    ]
+   }
+  }
+ ],
+ "traps": [
+  "Circulating oxytocin does **not** rise at labour onset; the receptors do",
+  "Progesterone does **not** fall before human labour, unlike in rodents and sheep",
+  "Magnesium sulphate is for **neuroprotection**, not effective tocolysis",
+  "Antibiotics help in **PPROM**, not in preterm labour with intact membranes",
+  "Tocolytics delay delivery but do not improve neonatal outcome; **steroids** do",
+  "Fibronectin is most useful when **negative**",
+  "Tocolysis is contraindicated in PPROM because of **infection** risk",
+  "McDonald needs no bladder mobilization; **Shirodkar** does"
+ ]
+}

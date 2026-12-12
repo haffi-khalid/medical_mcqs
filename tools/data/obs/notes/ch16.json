@@ -1,0 +1,243 @@
+{
+ "n": 16,
+ "title": "The neonate",
+ "sections": [
+  {
+   "h": "Transition and neonatal physiology",
+   "points": [
+    "Main transition: **lung fluid replaced by air**; fetal lung fluid cleared via **lymphatics** over hours",
+    "Airway: large head, short neck, prominent occiput, high anterior larynx, so use **neutral position**",
+    "Loss of placental flow closes **ductus venosus**; **ductus arteriosus** closes gradually during first week",
+    "**Persistent pulmonary hypertension**: likelier if cold, acidotic, infected or meconium aspiration; causes profound hypoxia",
+    "Renal clearance rises after first days, so **adjust drug doses**; high neonatal creatinine may reflect **maternal renal function**",
+    "Most common endocrine problem: **maternal hypothyroidism**; maternal **Graves' disease** (active or latent) can cause neonatal hyperthyroidism",
+    "Weight: term babies may lose **10%** of birthweight, regained within **1 week**; excess loss rarely causes **hypernatraemia**"
+   ]
+  },
+  {
+   "h": "Glucose and jaundice",
+   "points": [
+    "Glucose **not measured** in healthy term babies; at-risk babies screened with **prefeed** glucose",
+    "Hypoglycaemia risks: **FGR**, prematurity, asphyxia, **diabetic mother** (hyperinsulinism), maternal **beta-blockers**, infection",
+    "Severe or symptomatic hypoglycaemia: emergency, give **intravenous glucose**",
+    "**Unconjugated** bilirubin rises because liver enzymes take **3 to 4 days** to induce; slower in breastfed babies, harmless",
+    "Jaundice within **24 hours** is pathological: usually **infection or haemolysis**",
+    "Unconjugated bilirubin is **neurotoxic**; conjugated is not",
+    "Conjugated jaundice: **biliary atresia** at term; **parenteral nutrition** in preterm babies",
+    "First line: **phototherapy** (visible blue or green light, photoisomerization); protect eyes; can pause for breastfeeding",
+    "**Exchange transfusion** if phototherapy fails: aliquots every 5 minutes over **4 hours**, replacing twice the circulating volume",
+    "Positive **DAT** (rhesus or ABO disease): **immunoglobulin** reduces need for exchange transfusion"
+   ]
+  },
+  {
+   "h": "Care at birth and breathing difficulties",
+   "points": [
+    "**Apgar score**: conventional assessment, minimal predictive value",
+    "Premature babies: do not dry; place in **plastic bag** immediately to prevent heat and water loss",
+    "Cardiac massage only if heart rate under **60** per minute; airway comes first",
+    "Meconium aspiration: damage occurs before birth, so **perineal suction** is useless; inspect cords only if respiratory difficulty",
+    "All significant respiratory distress: **antibiotics** until infection excluded"
+   ],
+   "table": {
+    "head": [
+     "Condition",
+     "Cause and association",
+     "X-ray or course",
+     "Treatment"
+    ],
+    "rows": [
+     [
+      "Surfactant deficient lung disease",
+      "Rare at term; insulin-dependent diabetic mother",
+      "Ground glass, air bronchograms",
+      "Oxygen, ventilation, surfactant"
+     ],
+     [
+      "Transient tachypnoea",
+      "Persisting lung fluid; 5 per 1,000; caesarean without labour",
+      "Perihilar shadowing, fissure fluid; resolves in 1 to 3 days",
+      "Conservative; oxygen usually under 40%"
+     ],
+     [
+      "Meconium aspiration",
+      "Chemical pneumonitis",
+      "Worsens over 24 to 48 hours",
+      "Ventilation, surfactant, ECMO if refractory"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Bacterial infection",
+   "points": [
+    "Proven early-onset infection: **2 to 4 per 1,000** live births; about 1 in 10 neonates treated on suspicion",
+    "Stop antibiotics at **36 hours** if well, cultures negative and two **CRP** values under 10 mg/l",
+    "Most common gram-positive cause: **group B streptococcus**; about **20%** carry it; prophylaxis and treatment **benzyl penicillin**",
+    "Proven GBS infection: treat at least **7 days**",
+    "Common gram-negative cause: **E. coli**; initial treatment **gentamicin**",
+    "Non-capsulate **Haemophilus influenzae**: not covered by Hib vaccine; **cefotaxime**",
+    "Congenital syphilis: treat if suspected, or maternal treatment incomplete or within **4 weeks** of birth; IV **benzyl penicillin** 2 weeks or more"
+   ]
+  },
+  {
+   "h": "Viral infections",
+   "points": [
+    "Neonatal **HSV**: 20% fatal, over 60% of survivors disabled; localized, CNS or disseminated; IV **aciclovir**",
+    "Maternal **primary** genital herpes at birth: **50%** neonatal risk; recurrence under **5%**; caesarean protects in primary infection",
+    "Varicella: born **under 5 days** after maternal rash means no antibody protection, severe disease with pneumonitis",
+    "**ZIG** if maternal chickenpox from 7 days before to 7 days after birth; maternal **shingles**: baby protected",
+    "HIV: maternal load under **50 copies/ml**: **zidovudine** alone for **4 weeks**; higher load: **three-drug** prophylaxis",
+    "HIV transmission: under **1%** with prophylaxis, 15% without",
+    "Symptomatic congenital **CMV**: learning disability, sensorineural hearing loss; IV **ganciclovir** for **6 weeks**"
+   ]
+  },
+  {
+   "h": "Seizures and feeding",
+   "points": [
+    "Seizures: **1 to 2 per 1,000**; most common cause **hypoxic-ischaemic encephalopathy** (about half)",
+    "Other causes: stroke, intracranial haemorrhage, meningitis, hypocalcaemia, hypomagnesaemia, hypoglycaemia",
+    "Tonic-clonic seizures rare; observation unreliable, use **EEG or CFM**; first-line imaging **MRI**",
+    "**Jitters**: up to half of babies, 1 to 3 Hz, on stimulation, stop when restrained",
+    "Conventional treatment: **phenobarbital**",
+    "About half have neurodevelopmental abnormality; **10 to 20%** have later seizures",
+    "Expressed breast milk protects preterm babies from **NEC**",
+    "Tongue-tie: divide surgically only if breastfeeding support fails"
+   ]
+  },
+  {
+   "h": "Congenital anomalies",
+   "points": [
+    "Most common syndrome: **trisomy 21**; always test; **FISH** result in 24 to 48 hours, karyotype defines type",
+    "Non-disjunction: recurrence **1%**, no family testing; cardiac defect in about **one-third**; main early problem is feeding",
+    "Cleft lip or palate: feeding adaptations (flexible teat); surgery not urgent, at **6 to 12 months**",
+    "Transposition without atrial or ventricular communication: urgent **septostomy** within 6 to 12 hours",
+    "Duct-dependent lesions: keep duct open with IV **prostaglandin E2**; unexpected cases present when duct closes",
+    "Cyanotic heart disease: saturation **unchanged by extra oxygen**, unlike respiratory failure",
+    "Cyanotic causes: **transposition**, pulmonary atresia or stenosis (tetralogy of Fallot), total anomalous pulmonary venous drainage",
+    "Early heart failure or collapse: **hypoplastic left heart**, coarctation, interrupted arch, critical aortic stenosis",
+    "Hypospadias: **1 in 300** boys; misplaced meatus, chordee, limited foreskin; surgery at **6 to 12 months**; avoid **circumcision**",
+    "Impalpable testes: consider **ambiguous genitalia**; do not assign a sex"
+   ]
+  },
+  {
+   "h": "Encephalopathy",
+   "points": [
+    "Causes: HIE, infection (including HSV), drugs, CNS malformations, metabolic conditions",
+    "**Therapeutic hypothermia**: standard of care for HIE, started as soon as possible; whole body or selective head cooling",
+    "Cooling cut death or major disability from 61% to 46% (risk ratio **0.75**)",
+    "**MRI** is key, informative from days **2 to 14**; cranial ultrasound usually uninformative; CT for suspected trauma",
+    "**Basal ganglia** injury: acute short hypoxia (under 20 to 30 minutes); dyskinetic cerebral palsy",
+    "**Cortex**: chronic hypoxia, learning difficulties; **internal capsule**: spastic hemiplegia",
+    "Poor predictors of prognosis: **cord pH**, CTG, Apgar scores",
+    "Poor outcome: seizures within **6 hours**, prolonged resuscitation, no gag, multiorgan failure, burst suppression on CFM",
+    "Good outcome: oral feeding within **7 days**, normal MRI and CFM"
+   ],
+   "table": {
+    "head": [
+     "Sarnat",
+     "Grade I mild",
+     "Grade II moderate",
+     "Grade III severe"
+    ],
+    "rows": [
+     [
+      "Alertness",
+      "Hyperalert",
+      "Lethargy",
+      "Coma"
+     ],
+     [
+      "Tone",
+      "Normal or increased",
+      "Hypotonic",
+      "Flaccid"
+     ],
+     [
+      "Seizures",
+      "None",
+      "Frequent",
+      "Uncommon"
+     ],
+     [
+      "Pupils",
+      "Dilated, reactive",
+      "Small, reactive",
+      "Variable, fixed"
+     ],
+     [
+      "Respiration",
+      "Regular",
+      "Periodic",
+      "Apnoea"
+     ],
+     [
+      "Duration",
+      "Under 24 hours",
+      "2 to 14 days",
+      "Weeks"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Other problems",
+   "points": [
+    "**Erb's palsy**: C5, C6; arm at side, internally rotated, pronated; **Klumpke's**: C8, T1, rare; full recovery in **75%**",
+    "Facial palsy: pressure from maternal **sacral promontory**; recovers within **3 weeks**",
+    "Fractures: most common **clavicle**, humeral shaft, femoral shaft; almost all heal without sequelae",
+    "**Vitamin K** for all babies; oral or IM (IM is one dose)",
+    "SIDS advice: sleep on **back**, cot in parents' room, feet at cot end, head uncovered, no smoking, no sofa sleeping"
+   ]
+  },
+  {
+   "h": "Screening and immunization",
+   "points": [
+    "Baby check within **48 hours**; screening is examination, hearing check and blood spot",
+    "DDH: **1 to 2 per 1,000**; positive screen or clicky hip needs ultrasound; first line **Pavlik harness**",
+    "Hearing: **otoacoustic emissions**, then automated auditory brainstem response if failed",
+    "Blood spot about **day 5**: sickle cell, cystic fibrosis, congenital hypothyroidism, six metabolic conditions including PKU and MCADD",
+    "Maternal hepatitis B: vaccinate within **24 hours**; add **HBV immunoglobulin** unless mother has anti-HBe antibodies",
+    "**BCG**: where TB incidence is **40 per 100,000** or more, or parent or grandparent born in such a country"
+   ]
+  },
+  {
+   "h": "Preterm babies",
+   "points": [
+    "Extreme prematurity: under **29 weeks**; survival about 20% at 23 weeks, 50% at 24, 70% at 25, 95% at 30",
+    "Nuffield framework: 20 to 22 weeks comfort care; 23 weeks parental preference; **24 weeks** onwards full intensive care",
+    "Antenatal **steroids** are key; antenatal **magnesium** gives modest neuroprotection",
+    "Preterm brain injury: **intraventricular haemorrhage** and **periventricular leucomalacia**",
+    "Surfactant via endotracheal tube or during CPAP; pneumothorax rare after steroids and surfactant",
+    "**Bronchopulmonary dysplasia**: birth before **30 weeks**; defined by oxygen need at 36 weeks postmenstrual age",
+    "Hypotension: **dopamine and dobutamine** most used; PDA can cause fatal **pulmonary haemorrhage**",
+    "Oral feeding from about **34 weeks**; donor breast milk if maternal milk unavailable",
+    "**NEC**: 5 to 10% of babies under **1,500 g**; feed intolerance, bilious aspirate, distension, bloody stool",
+    "NEC X-ray: **pneumatosis intestinalis**; triple antibiotics; definitive treatment **surgery** once stable; risk of short bowel syndrome",
+    "Late-onset infection: **coagulase-negative staphylococci** most common; fungal infection 1 to 10%",
+    "**ROP**: born before **32 weeks** or under 1,500 g; **laser** superseded cryotherapy; oxygen only part of cause"
+   ]
+  },
+  {
+   "h": "Fetal medicine outcomes and breastfeeding",
+   "points": [
+    "Severe hydrops born alive: mortality about **50%**",
+    "Congenital diaphragmatic hernia: survival **50%**; pulmonary hypoplasia and hypertension dominate; repair when stable",
+    "TTTS: donor has chronic hypoxia and NEC risk; recipient has **high-output cardiac failure**",
+    "Gastroschisis: labour unchanged; wrap bowel in clear plastic; primary repair or staged **silo**",
+    "Pulmonary hypoplasia: PPROM before **20 weeks**",
+    "Spina bifida: labour unchanged; closure within **48 hours** prevents infection, does not improve neurology",
+    "Absolute contraindications to breastfeeding: **cytotoxic and radioactive** medicines only"
+   ]
+  }
+ ],
+ "traps": [
+  "Neonatal airway needs the neutral position, not the adult sniffing position",
+  "Healthy term baby without risk factors needs no glucose check; postfeed and random values are not useful",
+  "Primary maternal herpes carries 50% risk, recurrent under 5%",
+  "Varicella: severe if born within 5 days of maternal rash, but ZIG window is 7 days either side of birth",
+  "Sarnat: seizures are frequent in grade II but uncommon in grade III",
+  "Diaphragmatic hernia and NEC surgery wait until the baby is stable",
+  "Phototherapy uses visible light, not ultraviolet",
+  "Cord pH, CTG and Apgar scores do not predict outcome of HIE well"
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "n": 2,
+ "title": "Antenatal care",
+ "sections": [
+  {
+   "h": "Development of antenatal care",
+   "points": [
+    "About **830 women** die daily from preventable pregnancy causes; **99%** in low-income countries",
+    "**Cranbrook Report (1959)**: hospital beds for **70%** of deliveries; **Peel Report (1970)**: a bed for every woman",
+    "**Changing Childbirth (1993)**: hand-held notes, midwifery-led care in **30%**, known midwife at delivery in **75%**, fewer visits for low-risk women"
+   ]
+  },
+  {
+   "h": "Aims and models of care",
+   "points": [
+    "Aims: optimize outcomes; prevent, detect and manage adverse factors; advise and educate; treat **minor ailments**; general health screening",
+    "**Consultant care**: complex pregnancy led by the hospital obstetric team",
+    "**Midwifery care**: community-based, no complicating factors",
+    "**Shared care**: risk factor such as **previous caesarean**; obstetric input plus routine community care",
+    "Smoking in pregnancy: **FGR, preterm labour, placental abruption, intrauterine fetal death**"
+   ]
+  },
+  {
+   "h": "BMI, diet, exercise and breastfeeding",
+   "points": [
+    "**BMI above 35**: review by an obstetric consultant or suitable professional",
+    "Recommended weight gain: normal BMI **11 to 16 kg**; overweight **7 to 11 kg**; obese **5 to 9 kg**",
+    "**BMI above 30**: folic acid **5 mg daily** prepregnancy and for the first **12 weeks**",
+    "BMI above 30: **GDM three times** more likely; miscarriage risk rises from 20% to **25%**; stillbirth doubles from 0.5% to **1%**",
+    "BMI above 40: **neural tube defect** risk **three times** that of BMI below 30",
+    "Obesity doubles **macrosomia** (over 4 kg) from 7% to **14%**; also raises VTE, pre-eclampsia, caesarean, wound infection and postnatal depression",
+    "Aerobic and strength exercise is **safe and beneficial**; avoid **contact sports**; **pelvic floor exercises** may reduce later incontinence",
+    "WHO: breastfeed within **1 hour** of birth, exclusively for **6 months**, continue to at least **2 years**"
+   ]
+  },
+  {
+   "h": "Place of birth",
+   "points": [
+    "About **2%** of women in England and Wales deliver at **home**",
+    "First-time mothers at home: about **twice** the poor perinatal outcomes of hospital birth"
+   ],
+   "table": {
+    "head": [
+     "Setting",
+     "Transfer: nulliparous",
+     "Transfer: multiparous",
+     "Adverse events per 1,000"
+    ],
+    "rows": [
+     [
+      "Home",
+      "45%",
+      "12%",
+      "9.3 (first-time mothers)"
+     ],
+     [
+      "Freestanding midwifery unit",
+      "40%",
+      "10%",
+      "4.5"
+     ],
+     [
+      "Alongside midwifery unit",
+      "40%",
+      "10%",
+      "4.7"
+     ],
+     [
+      "Obstetric unit",
+      "",
+      "",
+      "5.3"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Urine, blood pressure and full blood count",
+   "points": [
+    "**MSU** for culture at booking screens for **asymptomatic bacteriuria** (preterm delivery, pyelonephritis)",
+    "Urinalysis **every visit**: protein (renal disease, pre-eclampsia), persistent **glycosuria** (diabetes), **nitrites** (UTI, send MSU)",
+    "BP falls a few mmHg in the **first trimester**, returns to prepregnancy levels by the end of the **second**",
+    "Chronic hypertension found early: antihypertensives plus **low-dose aspirin** (less pre-eclampsia, lower perinatal mortality)",
+    "Anaemia: Hb below **110 g/l** first trimester, **105 g/l** second and third, **100 g/l** postpartum",
+    "Check **MCV**: microcytic suggests **iron deficiency**; macrocytic suggests **folate or vitamin B12** deficiency",
+    "First line: trial of **oral iron**; a rise at **2 weeks** confirms response",
+    "Known haemoglobinopathy: check serum ferritin; oral iron if below **30 µg/l**",
+    "**Gestational thrombocytopaenia** usually appears after **28 weeks**; low first trimester platelets need investigation (referral often below **100 x 10^9/l**)"
+   ]
+  },
+  {
+   "h": "Blood group and anti-D",
+   "points": [
+    "Booking blood group identifies **rhesus D-negative** women",
+    "Sensitizing events: **chorionic villus sampling, amniocentesis, abdominal trauma**",
+    "Give anti-D as soon as possible, always within **72 hours**",
+    "Below **12 weeks**: only after **ectopic, molar pregnancy, therapeutic termination**, or bleeding that is repeated, heavy or painful",
+    "Up to 20 weeks: minimum **250 IU**; test for feto-maternal haemorrhage **not required**",
+    "Routine prophylaxis: single large dose at **28 weeks**, or two doses at **28 and 34 weeks**",
+    "Postpartum anti-D once **cord blood** confirms a rhesus D-positive baby"
+   ]
+  },
+  {
+   "h": "Haemoglobinopathy screening",
+   "points": [
+    "Thalassaemias are **autosomal recessive**; carriers especially common in **Southeast Asia**",
+    "Alpha chains: **four genes**, two on each **chromosome 16**; beta: **two genes**, one on each **chromosome 11**",
+    "**Beta-thalassaemia major**: both genes affected, lifelong transfusion; **intermedia**: milder, not transfusion dependent",
+    "UK screening at booking: **Family Origin Questionnaire** and/or FBC; high risk referred to fetal medicine for invasive testing",
+    "Both parents thalassaemia carriers: **1 in 4** chance of an affected child",
+    "Sickle trait (HbAS) carrier rate: **1 in 10** Afro-Caribbean, **1 in 4** West African",
+    "Haemoglobin C trait (HbAC): about **1 in 30**, up to **1 in 6** in Ghanaians",
+    "**HbSS**: most serious; chronic haemolytic anaemia, crises precipitated by **infection**; HbSC slightly milder"
+   ],
+   "table": {
+    "head": [
+     "Alpha genes mutated",
+     "Result"
+    ],
+    "rows": [
+     [
+      "1",
+      "Asymptomatic"
+     ],
+     [
+      "2",
+      "Alpha-thalassaemia trait, mild anaemia"
+     ],
+     [
+      "3",
+      "Haemoglobin H disease, chronic anaemia needing transfusion"
+     ],
+     [
+      "4",
+      "Alpha-thalassaemia major, high rate of intrauterine death"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Infection screen",
+   "points": [
+    "**Rubella** screening stopped in England from **April 2016**; non-immune women get **MMR after delivery**",
+    "**Syphilis** (Treponema pallidum): miscarriage, stillbirth, neonatal disease; treated safely with **penicillin**",
+    "Hepatitis B: without prevention **90%** of babies become chronically infected",
+    "Baby of a mother with active hepatitis B: vaccine plus **immune globulin** within **12 hours**, over **95%** protection; vaccine again at **1 and 6 months**",
+    "**HBsAg**: virus present in blood; **anti-HBs**: immunity; **anti-HBc**: possible previous exposure",
+    "**Hepatitis C**: not routinely screened; offer if high risk (IV drug use, hepatitis B, HIV)",
+    "Hepatitis C vertical transmission about **5%**, up to **36%** with HIV coinfection; test is **IgG antibody**",
+    "HIV prevalence in UK pregnant women **2 per 1,000**; transmission as low as **0.1%** with interventions",
+    "HIV: start **ART by 24 weeks** if naive; elective caesarean if viral load **400 copies/ml or more at 36 weeks**; **exclusive formula feeding**",
+    "Women declining HIV screening: re-offer at **28 weeks**"
+   ]
+  },
+  {
+   "h": "Dating scan and aneuploidy screening",
+   "points": [
+    "Dating scan and first trimester screening: **11+3 to 13+6 weeks**, CRL **45 to 84 mm**; head circumference from 14 to 20 weeks",
+    "First trimester scan also detects multifetal pregnancy and gross anomalies (**anencephaly, cystic hygroma**)",
+    "Combined test: **nuchal translucency**, free **beta-hCG**, **PAPP-A** and maternal age; screens for trisomy **21, 18 and 13**",
+    "Trisomy 21: beta-hCG **high** (about 2 MoM), PAPP-A **low** (about 0.5 MoM)",
+    "Combined test detection about **90%**",
+    "Adding **nasal bone, ductus venosus and tricuspid flow**: detection about **95%**, false positives **3%**",
+    "**Quadruple test** (14 to 20 weeks): **AFP, hCG, unconjugated oestriol, inhibin A**; **80%** detection, **5%** false positive",
+    "**Non-invasive prenatal testing**: sensitivity above **99%**, screen-positive rate below **0.2%**"
+   ]
+  },
+  {
+   "h": "Identifying high-risk women",
+   "points": [
+    "High risk of pre-eclampsia: **aspirin 75 mg** from early pregnancy until delivery",
+    "High risk factors: previous hypertensive pregnancy, **chronic kidney disease**, autoimmune disease (SLE, antiphospholipid), **type 1 or 2 diabetes**, chronic hypertension",
+    "Aspirin also if **two or more moderate** factors: primiparity, age **over 40**, interval **over 10 years**, **BMI 35 or more**, family history, multifetal pregnancy",
+    "Screen everyone for pre-eclampsia at **every visit**: blood pressure and urine protein",
+    "Preterm birth risk: previous preterm birth, late miscarriage, multifetal pregnancy, cone biopsy; offer **cervical length** screening with or without **fetal fibronectin**",
+    "Vitamin D: no routine screening; all pregnant and breastfeeding women take **10 µg daily**; severe deficiency causes **neonatal rickets**"
+   ]
+  },
+  {
+   "h": "Second trimester care",
+   "points": [
+    "**Anomaly scan** at **20 to 22 weeks**: spina bifida, diaphragmatic hernia, renal agenesis, major anomalies",
+    "UK (NICE): **risk-based** GDM screening; USA and Australia screen universally",
+    "GDM diagnosis: fasting glucose **5.6 mmol/l** or above, or 2-hour glucose **7.8 mmol/l** or above",
+    "Risk factors: previous GDM, previous macrosomia (**4.5 kg or more**), **BMI 30 or more**, first-degree relative with diabetes, Asian, black Caribbean or Middle Eastern origin",
+    "Risk factors present: **2-hour 75 g OGTT** at **24 to 28 weeks**",
+    "Previous GDM: first trimester glucose test for **pre-existing diabetes**; OGTT at **16 to 18 weeks**, repeated at 24 to 28 weeks"
+   ]
+  },
+  {
+   "h": "Governance of maternity care",
+   "points": [
+    "**National Screening Committee** sets antenatal screening standards; **group B streptococcus** screening not recommended",
+    "**RCOG** guidelines are reviewed every **3 years**; works with the Royal College of Midwives"
+   ]
+  }
+ ],
+ "traps": [
+  "Aspirin threshold is BMI 35 or more (moderate pre-eclampsia factor); GDM risk factor and 5 mg folic acid use BMI 30",
+  "Thyroid disease is not a pre-eclampsia risk factor; European descent is not a GDM risk factor",
+  "Anaemia cut-offs change by trimester: 110, 105, then 100 g/l postpartum",
+  "Under 12 weeks anti-D is not given for every bleed, only ectopic, molar, termination or heavy, repeated or painful bleeding",
+  "HIV: formula feeding regardless of viral load; caesarean only if viral load 400 or more at 36 weeks",
+  "Booking at 18 weeks worried about Down's syndrome: quadruple test, not the combined test",
+  "Booking BP 140/95 at 8 weeks is chronic hypertension, not pre-eclampsia: start aspirin 75 mg"
+ ]
+}

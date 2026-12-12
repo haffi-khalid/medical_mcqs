@@ -1,0 +1,267 @@
+{
+ "n": 6,
+ "title": "Contraception and abortion",
+ "sections": [
+  {
+   "h": "Burden and effectiveness",
+   "points": [
+    "Unsafe abortion: about **22 million** a year, **47,000 deaths**, 5 million women injured or disabled",
+    "**Perfect use**: directions followed exactly. **Typical use**: real life, includes incorrect or inconsistent use",
+    "**LARC** (UK definition): given less than once a month, that is injectable, implant, intrauterine methods",
+    "LARC: typical failure close to perfect failure; **80% or more** still using implant/IUD at 1 year",
+    "Short-acting methods and injectable: about **half** of users stop by 1 year",
+    "Ovulation inhibitors: CHC, injectable, implant, oral emergency contraception, lactational amenorrhoea",
+    "Contraception is needed until the menopause or age **55**"
+   ],
+   "table": {
+    "head": [
+     "Method",
+     "Typical use %",
+     "Perfect use %"
+    ],
+    "rows": [
+     [
+      "No method",
+      "85",
+      "85"
+     ],
+     [
+      "Fertility awareness",
+      "24",
+      "0.4 to 0.5"
+     ],
+     [
+      "Male condom",
+      "18",
+      "2"
+     ],
+     [
+      "Diaphragm",
+      "12",
+      "6"
+     ],
+     [
+      "Progestogen-only pill",
+      "9",
+      "0.3"
+     ],
+     [
+      "Combined pill, patch, ring",
+      "9",
+      "0.3"
+     ],
+     [
+      "Injectable",
+      "6",
+      "0.2"
+     ],
+     [
+      "Cu-IUD",
+      "0.8",
+      "0.6"
+     ],
+     [
+      "LNG-IUS",
+      "0.2",
+      "0.2"
+     ],
+     [
+      "Implant",
+      "0.05",
+      "0.05"
+     ],
+     [
+      "Female sterilization",
+      "0.5",
+      "0.5"
+     ],
+     [
+      "Vasectomy",
+      "0.15",
+      "0.1"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Medical eligibility and drug interactions",
+   "points": [
+    "**WHO MEC 1**: no restriction. **MEC 2**: advantages generally outweigh risks",
+    "**MEC 3**: risks generally outweigh advantages, needs expert judgement. **MEC 4**: unacceptable health risk",
+    "**MEC 4 for CHC**: smoker over 35, BP over **160/100**, hypertension with vascular disease, current or past DVT, MI or stroke",
+    "Also MEC 4 for CHC: multiple serious cardiovascular risk factors, known **thrombogenic mutations**, **current breast cancer**",
+    "**Enzyme inducers** (cytochrome P450) reduce efficacy of CHC pill, patch, ring, implant and POP",
+    "Inducers: carbamazepine, phenytoin, phenobarbital, topiramate, **rifampicin**, rifabutin, griseofulvin, ritonavir, efavirenz, nevirapine",
+    "Not affected by enzyme inducers: **progestogen-only injectable, Cu-IUD, LNG-IUS**",
+    "Most **broad-spectrum antibiotics** do not reduce COCP effectiveness"
+   ]
+  },
+  {
+   "h": "Side-effects and non-contraceptive benefits",
+   "points": [
+    "No good evidence hormonal methods cause weight gain, except the **injectable in adolescents**",
+    "Unexpected bleeding in **15%** starting COCP; investigate if it persists beyond **3 months**",
+    "Headaches in pill-free week: run packets together. Severe, frequent or migraine headaches: change method",
+    "**CHC benefits**: heavy or irregular menses, hirsutism, acne, PMS; lowers ovarian and endometrial cancer risk",
+    "**LNG-IUS 52 mg benefits**: heavy bleeding, endometriosis, adenomyosis, dysmenorrhoea, endometrial protection",
+    "**DMPA benefits**: heavy menstrual bleeding, endometriosis, dysmenorrhoea"
+   ]
+  },
+  {
+   "h": "Combined hormonal contraception",
+   "points": [
+    "Oestrogen plus progestogen as pill, patch or ring; **inhibit ovulation** by suppressing FSH and LH",
+    "Low-dose COCP: ethinyl oestradiol **15 to 35 micrograms**; usually 21 pills then **7-day** pill-free interval",
+    "Phasic pills have no advantage over monophasic; continuous use (**tricycling**, tailored) is acceptable",
+    "Progestogens: **second generation** levonorgestrel, norethisterone; third gestodene, desogestrel; fourth drospirenone, dienogest",
+    "Third and fourth generation: less androgenic but higher VTE risk, so **second generation first choice**",
+    "**Patch**: worn 7 days, any covered skin except the **breast**; 3 weeks on, 1 week off",
+    "**Ring**: 54 mm, lowest dose combined method, worn 21 days; may be removed for under **3 hours**",
+    "**Two or more missed pills** (over 48 hours late): condoms or abstinence until **7 consecutive** pills taken",
+    "**One missed pill** (up to 48 hours late): take it, continue the pack, no extra cover needed",
+    "Missed in week 1: consider emergency contraception. Missed in week 3: **omit the pill-free interval**",
+    "Extra precautions also if patch off for **48 hours** or ring out over **3 hours**"
+   ]
+  },
+  {
+   "h": "Risks of CHC",
+   "points": [
+    "COCP users: **12%** reduction in cancer death risk; reduced colorectal, endometrial and ovarian cancer",
+    "Ever use: **46%** lower ovarian cancer risk, halved with 10 years use; protection persists over **15 years**",
+    "**Breast cancer** risk raised during use, back to never-user level **10 years** after stopping",
+    "**Cervical cancer** risk raised; HPV vaccine covers subtypes **16 and 18**",
+    "VTE risk relates to **oestrogen dose**, greatest in the **first year**; far lower than in pregnancy",
+    "VTE per 10,000 women: **5** non-users, **10** COCP users, **29 to 400** pregnant or postpartum",
+    "Thrombophilia screening not cost effective; personal or family history of VTE is a contraindication",
+    "CHC contraindicated: **smoker over 35 years**, **migraine with aura** (stroke risk)"
+   ]
+  },
+  {
+   "h": "Progestogen-only methods",
+   "points": [
+    "All thicken **cervical mucus**; injectable, implant and desogestrel POP also inhibit ovulation",
+    "**Desogestrel POP** inhibits ovulation in **99%** of cycles; lower-dose POPs in under half",
+    "POP is taken **continuously**; missed pill needs extra precautions for **48 hours**",
+    "POP side-effects: irregular bleeding, simple ovarian cysts, acne",
+    "**Nexplanon**: single rod, **68 mg etonorgestrel**, lasts **3 years**, subdermal **8 cm** above medial epicondyle, non-dominant arm",
+    "Contains **barium** so visible on X-ray; fertility returns immediately after removal",
+    "**DMPA**: 150 mg intramuscular or 104 mg subcutaneous (Sayana Press), every **12 to 14 weeks**",
+    "DMPA: over 50% amenorrhoea at 1 year; only hormonal method that **delays return of fertility**, up to 1 year",
+    "DMPA: about **5%** lumbar bone density loss in early years; plateaus, reversible, no fracture link"
+   ]
+  },
+  {
+   "h": "Intrauterine contraception",
+   "points": [
+    "**LNG-IUS 52 mg** (Mirena): 5 years; **13.5 mg** (Jaydess): 3 years, smaller, has a silver band",
+    "LNG-IUS: endometrial atrophy and thick mucus; does **not prevent ovulation**; cuts heavy bleeding by **90%** at 12 months",
+    "**Cu-IUD**: 3 to 10 years; inflammatory reaction toxic to sperm and egg, inhibits implantation",
+    "Leave until menopause if Cu-IUD fitted at **40 or over**, or 52 mg LNG-IUS at **45 or over**",
+    "Cu-IUD may cause heavier, more painful periods: NSAID or **tranexamic acid**, or switch to LNG-IUS",
+    "Overall ectopic risk reduced, but a pregnancy with an IUD is relatively more likely ectopic; scan, remove before **12 weeks**",
+    "**Perforation 1 in 1,000**: raised by breastfeeding, under 6 months postpartum, inexperienced clinician",
+    "**Expulsion 1 in 20**, mostly first 3 months. **Pelvic infection 1 in 100** in first 3 weeks",
+    "**Actinomyces-like organisms**: leave IUD if asymptomatic; if symptomatic remove and give penicillin-based antibiotics",
+    "Missing threads: pregnancy, expulsion or perforation; do pregnancy test, speculum, ultrasound",
+    "No delay in return of fertility with either device"
+   ]
+  },
+  {
+   "h": "Barrier methods and sterilization",
+   "points": [
+    "Male condom: only reversible male method, protects against STIs and HIV; quoted typical failure **24%**, diaphragm or cap **18%**",
+    "Spermicide alone not recommended; **nonoxynol 9** avoided in women at high HIV risk",
+    "Laparoscopic sterilization: **Filshie clips**; failure **1 in 200**; visceral or vessel injury 1 in 1,000",
+    "Hysteroscopic (**Essure**): outpatient, tubal fibrosis over **3 months**, failure 1 in 500, cannot be reversed",
+    "Contraception needed until next period (laparoscopic) or 3 months (hysteroscopic)",
+    "Pregnancy after sterilization is more likely **ectopic**; regret commoner if under 30, nulliparous, recent pregnancy",
+    "**Vasectomy**: failure **1 in 2,000**; semen analysis at **12 weeks** to confirm azoospermia"
+   ]
+  },
+  {
+   "h": "Fertility awareness and lactational amenorrhoea",
+   "points": [
+    "Calendar method: first fertile day = shortest cycle minus **20**; last = longest cycle minus **10**",
+    "Basal temperature rises **0.2 to 0.4 C** after ovulation (progesterone)",
+    "**Lactational amenorrhoea**: under 6 months postpartum, amenorrhoeic, fully breastfeeding gives about **2%** pregnancy risk"
+   ]
+  },
+  {
+   "h": "Emergency contraception",
+   "points": [
+    "**Cu-IUD** is most effective (failure 1 in 1,000): up to **5 days** after sex or after predicted ovulation",
+    "**Levonorgestrel 1.5 mg**: up to **96 hours**. **Ulipristal acetate 30 mg**: up to **120 hours**",
+    "Oral methods delay ovulation and prevent only about **two-thirds** of pregnancies",
+    "**LNG-IUS** is not effective as emergency contraception",
+    "Non-breastfeeding women may ovulate by **day 21** postpartum"
+   ]
+  },
+  {
+   "h": "Abortion: law and work-up",
+   "points": [
+    "**1967 Abortion Act**: two registered doctors acting in good faith must agree on a legal ground",
+    "Over **95%** done under **Ground C**; about 1% under Ground E; Act does not apply to **Northern Ireland**",
+    "Upper limit **24 weeks**, except to save the mother's life or for severe fetal abnormality",
+    "Conscientious objectors must still advise, refer promptly and act to save life",
+    "Recommended tests: gestation by ultrasound, **rhesus status** (anti-D if negative). Consider STI screen, full blood count"
+   ],
+   "table": {
+    "head": [
+     "Ground",
+     "Legal basis"
+    ],
+    "rows": [
+     [
+      "A",
+      "Risk to the woman's life greater than if pregnancy were terminated"
+     ],
+     [
+      "B",
+      "Needed to prevent grave permanent injury to her physical or mental health"
+     ],
+     [
+      "C",
+      "Not beyond 24th week; risk to her physical or mental health"
+     ],
+     [
+      "D",
+      "Not beyond 24th week; risk to health of her existing children"
+     ],
+     [
+      "E",
+      "Substantial risk of serious physical or mental abnormality in the child"
+     ],
+     [
+      "F",
+      "To save the woman's life"
+     ],
+     [
+      "G",
+      "To prevent grave permanent injury to her health"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Abortion: methods and aftercare",
+   "points": [
+    "Medical: **mifepristone** (progesterone receptor modulator) then **misoprostol** 24 to 48 hours later",
+    "Up to **9 weeks**: home self-administration possible. After 9 weeks: misoprostol every **3 hours** in a clinical setting",
+    "After **21 weeks 6 days**: feticide with intracardiac potassium chloride or digoxin",
+    "**Vacuum aspiration** up to **14 weeks**; **dilation and evacuation** after 14 weeks; never sharp curettage",
+    "Cervical priming: **misoprostol 400 micrograms sublingually** 1 hour before; always after 12 weeks",
+    "Prophylactic antibiotics for **surgical** abortion, not needed for medical",
+    "Complications: ongoing pregnancy, incomplete abortion needing evacuation, infection, haemorrhage",
+    "No link with infertility, ectopic pregnancy, breast cancer or mental illness",
+    "Most ovulate within a month; over half resume sex by **2 weeks**; start contraception immediately, LARC best"
+   ]
+  }
+ ],
+ "traps": [
+  "LNG-IUS does not inhibit ovulation and cannot be used as emergency contraception; the Cu-IUD can",
+  "Injectable is the only hormonal method delaying fertility return, and the only one linked to weight gain (adolescents)",
+  "Missed COCP needs 7 days of extra cover; missed POP needs 48 hours",
+  "Failure table (US data) differs from figures quoted elsewhere: condom 24%, diaphragm 18%, COCP 12 per 100, vasectomy 1 in 2,000",
+  "Grounds C and D carry the 24 week limit; A, B and E have no gestation limit"
+ ]
+}

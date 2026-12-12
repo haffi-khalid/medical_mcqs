@@ -1,0 +1,231 @@
+{
+ "n": 7,
+ "title": "Subfertility",
+ "sections": [
+  {
+   "h": "Definitions",
+   "points": [
+    "**Subfertility**: failure to conceive after **12 months** of regular unprotected intercourse",
+    "Affects about **1 in 7** heterosexual couples",
+    "**Primary**: couple has never conceived together. **Secondary**: couple has conceived together before",
+    "Assessment and management are always **couple-centred**"
+   ]
+  },
+  {
+   "h": "Natural conception",
+   "points": [
+    "Chance of conception per cycle: **18 to 20%**",
+    "Cumulative: **70%** at 6 months, **80%** at 12 months, **90%** at 24 months",
+    "**Female age** is the most important factor; fertility falls sharply after **36**, again after **40**",
+    "Semen quality falls in men over **50**; intercourse frequency falls over 40",
+    "Intercourse three times a week gives three times the chance of once a week; best is every **alternate day**",
+    "Egg fertilizable for **12 to 24 hours**; sperm survive up to **72 hours**",
+    "Ovulation about **14 days before** menstruation; fertile window days 12 to 15 in a 28-day cycle",
+    "**Smoking** reduces egg and sperm quality and quantity; alcohol and caffeine evidence is controversial",
+    "High and low **BMI** in either partner reduces fertility; stress disturbs the HPO axis",
+    "**Folic acid** for all women trying to conceive (neural tube defects)"
+   ]
+  },
+  {
+   "h": "Causes",
+   "points": [
+    "UK: **30% male**, **30% female**, **25% unexplained**, 15% combined or other",
+    "Commonest female causes: ovulatory disorders, tubal damage, uterine disorders such as fibroids",
+    "**PCOS**: commonest cause of ovulation problems",
+    "Less common anovulation: hypothalamic hypogonadism, hyperprolactinaemia, thyroid disease",
+    "Tubal blockage follows **PID** or endometriosis; **chlamydia** especially, often giving a **hydrosalpinx**",
+    "Previous pelvic or abdominal surgery causes adhesions that impair tubal function",
+    "**Submucosal fibroids** impair implantation; intramural matter if over **5 cm**; subserosal have little effect",
+    "**Asherman's syndrome**: endometrial scarring after surgery or infection, lighter periods, reduced conception",
+    "Diabetes, epilepsy, thyroid and bowel disease also reduce conception"
+   ]
+  },
+  {
+   "h": "Male factor",
+   "points": [
+    "Causes: orchitis, epididymal damage, pelvic radiotherapy, surgery for undescended or torted testes, diabetes, chemical or radiation exposure",
+    "Erectile or ejaculatory problems can occur with normal sperm production",
+    "Commonest sex chromosome aneuploidy: **Klinefelter (XXY)**",
+    "**AZF microdeletions** of the Y chromosome: low sperm count and motility",
+    "History: mumps or measles, testicular trauma or surgery, occupation; examine testicular volume, vas deferens, **varicocele**, scars"
+   ]
+  },
+  {
+   "h": "Female investigations",
+   "points": [
+    "History: age, duration, previous pregnancies, coital frequency, PID, surgery, smears, thyroid disease; pelvic examination for fibroids and adnexal masses",
+    "Start after **1 year**; earlier with amenorrhoea, oligomenorrhoea, PID, low ovarian reserve or known male factor",
+    "Regular cycle: early follicular **FSH, LH, oestradiol**",
+    "**Midluteal progesterone** confirms ovulation",
+    "Irregular cycle: add thyroid function, prolactin, testosterone",
+    "**Chlamydia** test before any uterine instrumentation; HIV, hepatitis B and C screen before ART",
+    "**Transvaginal ultrasound**: pelvic anatomy, fibroids, hydrosalpinges, endometriomas, antral follicle count"
+   ]
+  },
+  {
+   "h": "Ovarian reserve and tubal assessment",
+   "points": [
+    "**Ovarian reserve**: remaining oocyte number; declines after **35**; predicts response to stimulation",
+    "**Antral follicle count**: under **4** predicts low response, over **16** high response",
+    "**AMH**: from granulosa cells, cycle independent, best biochemical marker; measured on any day",
+    "Tubal patency: **HSG** (X-ray), **HyCoSy** (ultrasound) or 3D HyCoSy",
+    "High risk of pelvic pathology: **laparoscopy and dye** with hysteroscopy, diagnostic and therapeutic",
+    "Patency is not function; there is **no test of tubal function**"
+   ]
+  },
+  {
+   "h": "Male investigations",
+   "points": [
+    "**Semen fluid analysis** is the only routine male test; abstain **2 to 4 days** first",
+    "WHO 2010 values are lower reference limits (**5th centile**), not averages",
+    "Abnormal result: repeat after **3 months** (time for spermatogenesis)",
+    "Very low count or azoospermia: FSH, LH, testosterone, **karyotype** and **cystic fibrosis screen**",
+    "Count below **1 million/ml**: test for sex chromosome abnormalities and balanced translocations; absent vas deferens: cystic fibrosis testing",
+    "AZFa and AZFb microdeletions: not treatable, poor prognosis for surgical sperm retrieval"
+   ],
+   "table": {
+    "head": [
+     "Semen parameter",
+     "Lower reference limit"
+    ],
+    "rows": [
+     [
+      "Volume",
+      "1.5 ml"
+     ],
+     [
+      "Sperm concentration",
+      "15 million/ml"
+     ],
+     [
+      "Total sperm number",
+      "39 million per ejaculate"
+     ],
+     [
+      "Progressive motility",
+      "32%"
+     ],
+     [
+      "Normal morphology",
+      "4%"
+     ],
+     [
+      "Vitality (live sperm)",
+      "58%"
+     ],
+     [
+      "pH",
+      "Over 7.2"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Ovulation induction and surgery",
+   "points": [
+    "PCOS anovulation: **ovulation induction first line** if tubes patent and semen normal",
+    "**Clomiphene citrate**: antioestrogen blocking hypothalamic and pituitary oestrogen receptors, raising gonadotrophins",
+    "Clomiphene: about **70%** ovulate, half of these pregnant within 6 months; multiple pregnancy **12%**",
+    "Monitor clomiphene cycles with **ultrasound follicle tracking**",
+    "Clomiphene resistance: add metformin, aromatase inhibitors, gonadotrophins, or **laparoscopic ovarian drilling**",
+    "Hypothalamic anovulation: **injectable gonadotrophins** are more effective",
+    "Laparoscopic ablation of endometriosis improves natural conception",
+    "Removing or disconnecting **hydrosalpinges** improves IVF success",
+    "Submucosal fibroids, polyps, Asherman's and uterine septum: **hysteroscopic** treatment"
+   ],
+   "table": {
+    "head": [
+     "Treatment",
+     "Used for"
+    ],
+    "rows": [
+     [
+      "Ovulation induction (clomifene or FSH)",
+      "Anovulation: PCOS, idiopathic"
+     ],
+     [
+      "IUI with or without FSH",
+      "Unexplained, mild male factor, mild endometriosis, anovulation unresponsive to induction"
+     ],
+     [
+      "Donor insemination",
+      "Azoospermia, single women, same sex couples"
+     ],
+     [
+      "IVF",
+      "Tubal pathology; failure of the above"
+     ],
+     [
+      "Donor egg IVF",
+      "Poor egg quality: older women, premature ovarian failure, ovaries damaged by surgery or chemoradiotherapy"
+     ],
+     [
+      "Operative laparoscopy",
+      "Adhesions, endometriosis, ovarian cyst"
+     ],
+     [
+      "Myomectomy, tubal surgery",
+      "Fibroids; blocked tubes amenable to repair"
+     ],
+     [
+      "Laparoscopic ovarian drilling",
+      "PCOS unresponsive to medical treatment"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Intrauterine insemination",
+   "points": [
+    "Prepared sperm placed in the uterine cavity; success **10 to 20%** per cycle",
+    "Also used where there is no intercourse, or with donor sperm",
+    "Stimulated IUI: daily FSH aiming for **2 to 3** follicles, with ultrasound tracking",
+    "**hCG** injection triggers ovulation by mimicking the LH surge"
+   ]
+  },
+  {
+   "h": "In-vitro fertilization",
+   "points": [
+    "First success **1978** (Steptoe and Edwards), originally for **tubal factor**; UK regulator is the **HFEA**",
+    "Down-regulation: **GnRH agonist** prevents premature LH surge; **antagonist** protocols are shorter with less OHSS",
+    "Stimulation: daily subcutaneous gonadotrophins, ultrasound monitoring, aim about **15 follicles**",
+    "**hCG trigger** for final oocyte maturation; egg collection about **37 hours** later under transvaginal ultrasound",
+    "Conventional IVF: about 100,000 sperm per egg, fertilization **60%**",
+    "**ICSI**: single sperm injected into oocyte for poor sperm or previous poor fertilization, fertilization **70%**",
+    "Transfer on day 2, 3 or 5; **day 5 blastocyst** implants best; **single embryo** transfer reduces multiples",
+    "Transfer under **transabdominal** ultrasound; spare embryos vitrified",
+    "**Luteal support** with progesterone after egg collection; pregnancy test about **14 days** after transfer"
+   ]
+  },
+  {
+   "h": "Outcomes and OHSS",
+   "points": [
+    "Success per cycle: **40 to 45%** under 35, below **15%** over 40",
+    "**OHSS**: most significant risk, **1 to 3%** of cases",
+    "Severe OHSS: ascites, enlarged multifollicular ovaries, pulmonary oedema, coagulopathy; needs admission",
+    "Prevention: low-dose stimulation, ultrasound monitoring, GnRH antagonist protocol, GnRH agonist trigger, freezing embryos"
+   ]
+  },
+  {
+   "h": "Sperm retrieval, PGD, preservation",
+   "points": [
+    "Sperm present but poor quality or number: **ICSI**",
+    "**Surgical sperm retrieval** for azoospermia: needle into epididymis or testis, then ICSI",
+    "**PGD**: cells biopsied at **blastocyst** stage; for monogenic diseases and translocations in fertile carrier couples",
+    "PGD for social sex selection is **illegal in the UK**",
+    "Preservation before chemotherapy or radiotherapy: sperm banking, embryo or oocyte freezing, ovarian cortex cryopreservation"
+   ]
+  }
+ ],
+ "traps": [
+  "Midluteal progesterone confirms ovulation; AMH and antral follicle count measure ovarian reserve",
+  "AMH can be measured on any cycle day; FSH, LH and oestradiol are early follicular",
+  "HSG uses X-ray, HyCoSy uses ultrasound; both show patency, not function",
+  "Suspected endometriosis or pelvic pathology: laparoscopy and dye is the best tubal test",
+  "Low sperm count and motility: IVF with ICSI, not IUI or ovulation induction",
+  "Ovarian drilling only after clomiphene has failed",
+  "hCG acts as the LH surge; GnRH agonist or antagonist prevents the premature surge",
+  "Egg collection is transvaginal; embryo transfer is under transabdominal ultrasound",
+  "Semen reference values are 5th centile lower limits: 15 million/ml, 32% progressive motility, 4% normal forms"
+ ]
+}

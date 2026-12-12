@@ -1,0 +1,232 @@
+{
+ "n": 10,
+ "title": "Medical complications of pregnancy",
+ "sections": [
+  {
+   "h": "Renal disease",
+   "points": [
+    "CKD stages by GFR: 1 **>90**, 2 **60 to 89**, 3 **30 to 59**, 4 **15 to 29**, 5 **<15 or dialysis**",
+    "Good outlook: creatinine **<110 µmol/l**, proteinuria **<1 g/24 h**, controlled BP; above **124 µmol/l** renal decline accelerates",
+    "Risks: **preterm delivery, caesarean, FGR**, pre-eclampsia; hypertension, proteinuria and recurrent UTI add risk",
+    "Give **low-dose aspirin**; anticoagulate if significant proteinuria; uterine artery Doppler **20 to 24 weeks**",
+    "Dialysis: **haemodialysis** more effective than peritoneal; polyhydramnios 30 to 60%, pre-eclampsia 40 to 80%",
+    "Transplant: conceive after the **second year**; acute rejection **2%**; vaginal delivery safe",
+    "Safe: **tacrolimus, azathioprine, ciclosporin, prednisolone**. Avoid **mycophenolate, sirolimus**"
+   ],
+   "table": {
+    "head": [
+     "Prepregnancy creatinine",
+     "<125",
+     "125 to 180",
+     ">180"
+    ],
+    "rows": [
+     [
+      "FGR %",
+      "25",
+      "40",
+      "65"
+     ],
+     [
+      "Preterm %",
+      "30",
+      "60",
+      ">90"
+     ],
+     [
+      "Pre-eclampsia %",
+      "22",
+      "40",
+      "60"
+     ],
+     [
+      "End-stage failure at 1 year %",
+      "0",
+      "2",
+      "35"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Pre-existing diabetes",
+   "points": [
+    "Prepregnancy targets: **HbA1c <42 mmol/mol**, premeal glucose 4 to 7 mmol/l; **folic acid 5 mg**",
+    "HbA1c **>85 mmol/mol**: fetal loss about 30%; organogenesis is the first **42 days**",
+    "Congenital anomalies **2 to 4 times** commoner; threefold excess of **cardiac and neural tube defects**",
+    "Stillbirth **5 times** higher; pre-eclampsia threefold: **aspirin from 12 weeks**",
+    "**Macrosomia** (late second and third trimester): **shoulder dystocia**; antenatal steroids need extra insulin",
+    "Retinal screening: **booking, 16 to 20 weeks, 28 weeks**; retinopathy and nephropathy may worsen",
+    "Pregnancy targets: premeal **<5.3**, 1 hour after meals **<7.8 mmol/l**; test 7 times daily",
+    "Insulin needs rise in the **second half**; fall to prepregnancy levels **immediately after delivery**",
+    "Anomaly scan 19 to 20 weeks with **cardiac outflow tracts**",
+    "Aim vaginal delivery at **38 to 39 weeks**; caesarean rate up to 50%; sliding scale in labour, glucose 4 to 7"
+   ]
+  },
+  {
+   "h": "Gestational diabetes",
+   "points": [
+    "Complicates **10 to 15%** of pregnancies; later risk of **type 2 diabetes**",
+    "Screen high risk: ethnicity, family history, **obesity**, previous large baby; test is **75 g OGTT**",
+    "Treatment: diet and lifestyle, then **metformin and/or insulin**; reduces large for gestational age infants",
+    "Postnatal: fasting glucose or HbA1c at **6 to 13 weeks** to exclude type 2 diabetes"
+   ],
+   "table": {
+    "head": [
+     "Criteria",
+     "Fasting",
+     "1 hour",
+     "2 hour"
+    ],
+    "rows": [
+     [
+      "NICE 2015",
+      "5.6 or more",
+      "not used",
+      "7.8"
+     ],
+     [
+      "WHO 2013",
+      "5.1",
+      "10.0",
+      "8.5"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Thyroid disease",
+   "points": [
+    "Measure **fT4, fT3, TSH**, not totals; first trimester: **TSH falls, fT4 rises**",
+    "Hypothyroidism: about **1%**; commonest cause worldwide **iodine deficiency**, developed world **Hashimoto's**",
+    "Test each trimester; maternal T4 matters most in **first trimester** (developmental delay, pregnancy loss)",
+    "Graves': **2 per 1,000**; lowest dose **carbimazole or PTU**; high doses cause fetal hypothyroidism",
+    "Both drugs cause **agranulocytosis**; **radioactive iodine contraindicated**; beta-blockers initially",
+    "Uncontrolled thyrotoxicosis: miscarriage, preterm delivery, FGR; almost **one-third** can stop treatment in pregnancy",
+    "**TSH receptor antibodies** cross placenta: fetal Graves' after 20 weeks; neonatal review",
+    "Thyroid storm: fatal in **20 to 50%** untreated; mimics imminent eclampsia; **PTU, high-dose steroids, beta-blockers**"
+   ]
+  },
+  {
+   "h": "Other endocrine disorders",
+   "points": [
+    "Hyperparathyroidism: hypercalcaemic crisis, pancreatitis; fetal **neonatal tetany**; severe cases need surgery",
+    "Hypoparathyroidism: usually after **thyroid surgery**; second trimester miscarriage, **neonatal rickets**; give vitamin D and calcium",
+    "Prolactinoma: pituitary enlarges **50%**; stop dopamine agonist in microadenoma, continue in **macroadenoma >1 cm**",
+    "Monitor **visual fields** and headache; serial prolactin unhelpful",
+    "Cushing's in pregnancy: **adrenal causes** more common. Conn's: hypertension with **hypokalaemia**, low renin",
+    "Addison's: continue replacement steroids, **increase at stress** (hyperemesis, delivery)",
+    "Phaeochromocytoma: **paroxysmal hypertension**; 24-hour urine catecholamines; alpha then beta blockade; **caesarean** preferred"
+   ]
+  },
+  {
+   "h": "Heart disease",
+   "points": [
+    "NYHA: 1 no limitation, 2 slight, 3 marked (less than ordinary activity), 4 **symptoms at rest**",
+    "Toronto markers: prior event, **NYHA >II or cyanosis**, left heart obstruction, **EF <40%**; 0 = 5%, 1 = 37%, more = 75%",
+    "High risk: **pulmonary hypertension**, EF <30%, cyanotic disease, aortic root >4 cm, metal valves, previous peripartum cardiomyopathy",
+    "Echocardiogram at **booking and 28 weeks**; anticoagulate pulmonary hypertension, artificial valves, atrial fibrillation",
+    "**Warfarin**: teratogenic in first trimester (nasal hypoplasia), fetal intracranial haemorrhage in third; use **LMWH**",
+    "Labour: await spontaneous onset, epidural, **antibiotic prophylaxis**, avoid supine, **short second stage**",
+    "Caesarean only if too unstable for labour; **avoid ergometrine**; Syntocinon slowly",
+    "MI: peak **third trimester**; postpartum cause **coronary artery dissection**",
+    "Mitral stenosis (**rheumatic**): 40% worsen, pulmonary oedema about **30 weeks**; beta-blockers, diuretics, balloon valvotomy",
+    "Aortic stenosis: usually **congenital**; severe: maternal death **17%**, fetal mortality 30%",
+    "Marfan: autosomal dominant; root **>4 cm** risks dissection, mortality up to 50%; under 4 cm about 1%",
+    "Pulmonary hypertension and Eisenmenger's: maternal mortality **30 to 50%**"
+   ]
+  },
+  {
+   "h": "Respiratory disease",
+   "points": [
+    "**1 in 11** maternal deaths had influenza; offer **seasonal flu vaccine**",
+    "Pneumonia warning signs: respiratory rate **>30**, pO2 <7.9 kPa, **pH <7.3**",
+    "Asthma: **commonest chronic disease** in pregnancy (2 to 4%); exacerbations mostly **24 to 36 weeks**",
+    "Inhaled beta agonists, inhaled steroids, theophylline, montelukast safe; oral steroids: small cleft lip risk",
+    "Labour: steroid cover if on regular steroids; avoid **ergometrine and prostaglandin F2α**; regional preferred",
+    "Life-threatening asthma: PEFR **<35%**, pO2 <8 kPa, pCO2 >4.6 kPa, **silent chest**, bradycardia",
+    "Cystic fibrosis: autosomal recessive, carrier **1 in 25**; prematurity 25%; screen for GDM; test partner",
+    "CF poor prognosis: pulmonary hypertension, **Burkholderia cepacia**, **FEV1 <50%**, pO2 <7.3 kPa",
+    "Sarcoidosis: usually **improves**; corticosteroids; erythema nodosum may confuse diagnosis"
+   ]
+  },
+  {
+   "h": "Neurological disorders",
+   "points": [
+    "Epilepsy: **10-fold** maternal mortality; seizure risk outweighs drug risk",
+    "AEDs: anomaly risk 2 to 3 fold (**5 to 6%**); each extra drug adds about **3%**",
+    "Defects: **neural tube, facial clefts, cardiac**; valproate dose dependent (>1,000 mg/day), avoid",
+    "**Monotherapy**, lowest dose, **folic acid 5 mg** preconception; consider stopping if seizure free 2 years",
+    "**Lamotrigine** levels fall rapidly: dose often increased; breastfeeding encouraged",
+    "Multiple sclerosis: relapses **fall in pregnancy**, rise in first **3 months postpartum**; regional anaesthesia allowed",
+    "Migraine: often **improves**; prevention with **low-dose aspirin or beta-blockers**",
+    "Bell's palsy: **10-fold** increase in third trimester"
+   ]
+  },
+  {
+   "h": "Haematological abnormalities",
+   "points": [
+    "Sickle cell disease: **folate 5 mg**, **aspirin 75 mg**; crises triggered by hypoxia, stress, infection, haemorrhage",
+    "**Acute chest syndrome**: about 25% of deaths; eclampsia risk 3 times; thromboembolism",
+    "**HbSC**: mild anaemia but very severe crises. Trait: more **UTI**",
+    "Beta-thalassaemia minor: mild anaemia, **low MCV**; give iron and folate; screen partner (**1 in 4** major)",
+    "Alpha-thalassaemia major is **lethal**",
+    "Thrombocytopaenia: platelets **<150**; gestational type **7 to 8%**, late pregnancy, diagnosis of exclusion, fetus unaffected",
+    "ITP: **1 in 5,000**; fetal thrombocytopaenia 5 to 10%, not predictable",
+    "ITP: treat if **<50** near 37 weeks; prednisolone takes 2 to 3 weeks; **IV IgG** for rapid rise",
+    "ITP: avoid regional if **<80**; avoid fetal blood sampling and ventouse; neonatal nadir **day 2 to 5**",
+    "**Von Willebrand disease**: commonest inherited bleeding disorder (1%), usually autosomal dominant",
+    "Haemophilia A (VIII) and B (IX): **X-linked**; factor VIII rises in pregnancy, IX only slightly, XI not",
+    "Risk **PPH**; DDAVP best for haemophilia A carriers and type 1 VWD; avoid ventouse, rotational forceps"
+   ]
+  },
+  {
+   "h": "Gastroenterology and liver disease",
+   "points": [
+    "Peptic ulcer **improves** in pregnancy. Untreated **coeliac disease**: miscarriage, FGR; normal outcome on gluten-free diet",
+    "IBD: flare likelier if **active at conception**; **folic acid 5 mg**; **methotrexate contraindicated**",
+    "Caesarean for **active perianal Crohn's** and usually ileoanal pouch",
+    "Pancreatitis: commonest cause **gallstones**, then alcohol; usually third trimester",
+    "**Viral hepatitis**: commonest cause of jaundice in pregnancy worldwide",
+    "**Hepatitis E**: fulminant failure, third trimester, primigravida; 20% mortality in underdeveloped countries",
+    "Fetal transmission: hepatitis B **20 to 30%**, C **5 to 10%**, A rare; A and B vaccines safe",
+    "Gallstones: conservative first; relapse 40 to 90%; cholecystectomy in **second trimester**",
+    "Cirrhosis: variceal bleeding in **25%**; endoscopy from second trimester. PBC: continue **ursodeoxycholic acid**"
+   ]
+  },
+  {
+   "h": "Connective tissue disease",
+   "points": [
+    "SLE: 6 times commoner in women; joints 90%, skin 80%; **anti-dsDNA** most specific; 4 of 11 ACR criteria",
+    "Flares commoner in late second and third trimester; **lupus nephritis** carries greatest risk",
+    "Flare versus pre-eclampsia: **rising anti-DNA, falling complement**, normal uric acid and liver function",
+    "APS: anticardiolipin or lupus anticoagulant positive **twice**, plus thrombosis or pregnancy morbidity",
+    "APS morbidity: fetal death after **10 weeks**, **3 or more** miscarriages before 10 weeks, early delivery for pre-eclampsia or FGR",
+    "Aspirin by **12 weeks**; APS with losses: **aspirin plus LMWH**",
+    "Safe: steroids, azathioprine, sulfasalazine, **hydroxychloroquine**; NSAIDs only until **32 weeks**",
+    "**Anti-Ro/La** (30% of SLE): neonatal lupus 5%; **congenital heart block 2%**, detected 18 to 20 weeks, permanent, perinatal mortality 20%",
+    "Rheumatoid arthritis: **75% improve**, 90% of those flare postpartum; no adverse pregnancy effect",
+    "Scleroderma: may deteriorate rapidly with **pulmonary hypertension** or renal disease"
+   ]
+  },
+  {
+   "h": "Skin disease",
+   "points": [
+    "Pruritus without rash: up to 20%; check **liver function** for obstetric cholestasis",
+    "**Atopic eczema**: commonest pregnancy rash. **Retinoids** and methotrexate contraindicated",
+    "Pemphigoid gestationis: 1 in 60,000; abdominal **blisters sparing face**; direct immunofluorescence; flares postpartum 75%; **recurs**",
+    "Polymorphic eruption: 1 in 160; **primigravida**, third trimester; starts in striae, **spares umbilicus**; no recurrence",
+    "Prurigo: 1 in 300; excoriated papules on extensors at **25 to 30 weeks**; atopy"
+   ]
+  }
+ ],
+ "traps": [
+  "NICE and WHO GDM cut-offs differ: fasting 5.6 versus 5.1; 2 hour 7.8 versus 8.5",
+  "Women with epilepsy not taking AEDs have no increased risk of congenital abnormality",
+  "Ergometrine is avoided in both cardiac disease and severe asthma",
+  "MS and rheumatoid arthritis improve in pregnancy but flare postpartum; SLE flares during pregnancy",
+  "Pemphigoid gestationis recurs and spares the face; polymorphic eruption does not recur and spares the umbilicus",
+  "Gestational thrombocytopaenia does not affect the fetus; ITP can, so avoid ventouse",
+  "Raised TSH in early pregnancy after thyroidectomy: start thyroxine"
+ ]
+}
